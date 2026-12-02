@@ -171,10 +171,14 @@ jobs:
                       acts.append(nd); used.add(id(nd)); st["nuevas"] += 1
               fechas = sorted(x["start"][:10] for x in ev)
               lo, hi = fechas[0], (dt.date.fromisoformat(fechas[-1]) - dt.timedelta(days=45)).isoformat()
+              # Eventos que ya no estan en Outlook (movidos o borrados): se quitan del cronograma.
+              # Los cancelados de verdad siguen en el ICS con STATUS:CANCELLED y se muestran tachados.
+              quitar = set()
               for a in outl:
-                  if id(a) in used or a.get("cancelada"): continue
+                  if id(a) in used: continue
                   if lo <= a.get("fecha", "") <= hi:
-                      a["cancelada"] = True; a["updatedAt"] = NOW; st["canceladas"] += 1
+                      quitar.add(id(a)); st["canceladas"] += 1
+              if quitar: acts[:] = [a for a in acts if id(a) not in quitar]
               acts.sort(key=lambda a: (a.get("fecha", ""), a.get("hora", "")))
               st.update(eventos=len(ev), actividades=len(acts))
               return st
