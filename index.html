@@ -1617,8 +1617,7 @@ VIEWS.oraciones = function(){
   let ti=S.f.oraSel===sel.id&&S.f.oraTab!=null?S.f.oraTab:(sel.id==="angelus"&&oraIsPascua()?1:0); if(ti>=sel.t.length) ti=0;
   const tab=sel.t[ti];
   const grupos=[...new Set(ORACIONES.map(o=>o.g))];
-  const lista=grupos.map(g=>`<p class="ora-g">${esc(g)}</p>`+ORACIONES.filter(o=>o.g===g).map(o=>`<button class="ora-item" data-act="oraSel" data-v="${o.id}" aria-pressed="${o.id===sel.id}"><span class="t">${esc(o.n)}</span><span class="s">${esc(o.w)}</span></button>`).join("")).join("")
-    +`<p class="ora-g">En la fuente original</p>`+ORA_LINKS.map(([id,n,w])=>`<a class="ora-item" href="${ORA_FUENTE}#${id}" target="_blank" rel="noopener"><span class="t">${esc(n)} ${svg("ext")}</span><span class="s">${esc(w)}</span></a>`).join("");
+  const lista=grupos.map(g=>`<p class="ora-g">${esc(g)}</p>`+ORACIONES.filter(o=>o.g===g).map(o=>`<button class="ora-item" data-act="oraSel" data-v="${o.id}" aria-pressed="${o.id===sel.id}"><span class="t">${esc(o.n)}</span><span class="s">${esc(o.w)}</span></button>`).join("")).join("");
   const blk=([r,tx])=>{
     if(r==="#") return `<h3 class="ora-h">${esc(tx)}</h3>`;
     if(r.startsWith("T>")){ const id=r.slice(2), o=ORACIONES.find(x=>x.id===id); return `<p class="ora-l"><span class="ora-r">T.</span><span>${esc(tx)} ${o?`<button class="ora-ref" data-act="oraSel" data-v="${id}">Ver la oración completa</button>`:""}</span></p>`; }
