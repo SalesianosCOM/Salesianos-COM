@@ -420,6 +420,24 @@ th{border-top:0;font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;c
 .banner-empty:hover{border-color:var(--accent)}
 .banner-empty:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .obra-filter{max-width:100%;min-width:0;flex:1 1 220px}
+.push-card{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--accent-soft);border-radius:var(--r);padding:12px 14px;margin:0 0 14px}
+.push-card>svg{width:26px;height:26px;color:var(--accent);flex:none}
+.push-card>div{flex:1 1 200px;display:flex;flex-direction:column;gap:2px;line-height:1.3}
+.push-card>div span{font-size:.88rem;color:var(--muted)}
+.msel{position:relative;flex:1 1 220px;min-width:0;max-width:100%}
+.msel>summary{list-style:none;cursor:pointer;display:flex;align-items:center;min-height:40px;padding-right:34px;position:relative;white-space:nowrap;user-select:none}
+.msel>summary::-webkit-details-marker{display:none}
+.msel>summary span{overflow:hidden;text-overflow:ellipsis}
+.msel>summary:after{content:"";position:absolute;right:14px;top:50%;width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-70%) rotate(45deg)}
+.msel[open]>summary:after{transform:translateY(-30%) rotate(-135deg)}
+.msel.on>summary{border-color:var(--accent);background:var(--accent-soft);color:var(--ink);font-weight:600}
+.msel-pop{position:absolute;z-index:60;top:calc(100% + 6px);left:0;right:0;width:auto;max-height:min(60vh,440px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 12px 32px rgba(45,45,45,.18);padding:6px}
+.msel-top{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:6px 8px 8px;border-bottom:1px solid var(--line);margin-bottom:4px;position:sticky;top:-6px;background:var(--surface)}
+.msel-grp{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding:10px 8px 4px}
+.msel-opt{display:flex;gap:10px;align-items:flex-start;padding:8px;border-radius:8px;cursor:pointer;font-size:.92rem;line-height:1.3}
+.msel-opt:hover{background:var(--sunk)}
+.msel-opt input{accent-color:var(--accent);width:17px;height:17px;margin:1px 0 0;flex:none}
+
 .home-banner{position:relative;overflow:hidden;border-radius:18px;background:#E10613;color:#fff;display:flex;align-items:center;gap:22px;min-height:150px;padding-block:18px;padding-inline:20px 28px}
 :root[data-theme="dark"] .home-banner{background:#B00A10}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .home-banner{background:#B00A10}}
@@ -718,10 +736,11 @@ const NAV = [
 ];
 const VIEW_TITLES = {inicio:"Inicio",mapa:"Mapa de obras salesianas",cronograma:"Cronograma",cumpleanos:"Cumpleaños de los salesianos",salesianos:"Salesianos",colaboradores:"Colaboradores",obras:"Directorio telefónico de obras",infocom:"InfoCom",boletin:"Boletín Salesiano",evangelio:"Evangelio del día",ans:"Noticias salesianas del mundo · ANS",admin:"Administración",consejo:"Consejo General",oracion:"Unidos en oración",oraciones:"Oraciones salesianas",santidad:"Calendario de santidad salesiana",sgi:"Sistema de Gestión",familia:"Familia Salesiana"};
 
+function lsArr(k){ const v=ls(k,""); if(Array.isArray(v)) return v.filter(x=>typeof x==="string"); return v&&typeof v==="string"?[v]:[]; }
 const S = {
   db:null,user:null,assets:null,downloads:null,uid:null,me:null,role:"member",member:null,
   data:{actividades:[],salesianos:[],colaboradores:[],obras:[],boletines:[],evangelio:[],members:[],bloqueados:[],subs:[],correos:[],consejo:[],familia:[],formandos:[],necrologio:[],sgi:[],config:[],noticias:[]},
-  loaded:{}, view:"inicio", q:{}, f:{cronVista:ls("cronVista","lista"),mes:"",dia:"",obraF:ls("obraF",""),inclInsp:ls("inclInsp","")==="1",areaF:(v=>({"Pastoral Juvenil":"Pastoral Juvenil y MJS"})[v]||v)(ls("areaF","")),cron:"proximas",cat:"",insp:"",tipo:"",adminTab:"miembros"},
+  loaded:{}, view:"inicio", q:{}, f:{cronVista:ls("cronVista","lista"),mes:"",dia:"",obraF:lsArr("obraF"),inclInsp:ls("inclInsp","")==="1",areaF:lsArr("areaF").map(v=>({"Pastoral Juvenil":"Pastoral Juvenil y MJS"})[v]||v),cron:"proximas",cat:lsArr("catF"),mselOpen:"",insp:"",tipo:"",adminTab:"miembros"},
   profiles:{}, telKey:null, telCache:new Map(), alertsOpen:false, prevVisit:null, writeChain:Promise.resolve()
 };
 
@@ -786,6 +805,30 @@ function errMsg(e){
 }
 
 /* ---------- boot ---------- */
+/* ---------- Notificaciones (solo en la versión de GitHub Pages, con OneSignal) ---------- */
+const PUSH={ok:false,sub:false,supported:false,os:null};
+function pushIOSNeedsInstall(){ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1); const standalone=navigator.standalone===true||matchMedia("(display-mode: standalone)").matches; return ios&&!standalone; }
+async function pushInit(){
+  if(!/\.github\.io$/.test(location.hostname)) return;
+  let cfg=null; try{ cfg=await (await fetch("push.json",{cache:"no-store"})).json(); }catch(e){ return; }
+  if(!cfg||!cfg.appId) return;
+  window.OneSignalDeferred=window.OneSignalDeferred||[];
+  const sc=document.createElement("script"); sc.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"; sc.defer=true; document.head.appendChild(sc);
+  window.OneSignalDeferred.push(async OS=>{
+    try{
+      await OS.init({appId:cfg.appId,serviceWorkerPath:"OneSignalSDKWorker.js",serviceWorkerParam:{scope:location.pathname.replace(/[^/]*$/,"")},notifyButton:{enable:false},welcomeNotification:{disable:false,title:"Salesianos COM",message:"Listo: recibirás avisos de boletines y del cronograma."}});
+      PUSH.os=OS; PUSH.ok=true; PUSH.supported=OS.Notifications.isPushSupported(); PUSH.sub=!!OS.User.PushSubscription.optedIn;
+      OS.User.PushSubscription.addEventListener("change",ev=>{ PUSH.sub=!!(ev.current&&ev.current.optedIn); if(S.view==="inicio") render(); });
+      if(S.view==="inicio") render();
+    }catch(e){ console.warn("notificaciones",e); }
+  });
+}
+function pushCard(){
+  if(!PUSH.ok||PUSH.sub) return "";
+  if(pushIOSNeedsInstall()) return `<div class="push-card">${svg("bell")}<div><b>Avisos en tu iPhone</b><span>Para recibir avisos de boletines y del cronograma, primero agrega la app a inicio (Compartir → «Agregar a inicio») y ábrela desde el icono.</span></div></div>`;
+  if(!PUSH.supported) return "";
+  return `<div class="push-card">${svg("bell")}<div><b>Recibe avisos en tu celular</b><span>Nuevos boletines y novedades del cronograma.</span></div><button class="btn primary" data-act="pushOn">Activar notificaciones</button></div>`;
+}
 async function boot(){
   if(PUBLIC_MODE) return publicBoot();
   if(!window.claude||!window.claude.use){ return gate("Abre esta aplicación desde Claude","Esta app guarda la información en Claude y reconoce a cada persona por su cuenta. Ábrela desde el enlace que te compartieron."); }
@@ -818,6 +861,7 @@ async function boot(){
 }
 
 async function publicBoot(){
+  pushInit();
   S.role="public"; S.uid="public"; S.me={name:"",avatarUrl:""}; S.member=null;
   S.prevVisit = ls("lastVisit", new Date(Date.now()-7*864e5).toISOString()); lsSet("lastVisit", nowISO());
   let d;
@@ -1026,6 +1070,7 @@ VIEWS.inicio = function(){
       <figure class="db-quote"><blockquote>«${esc(fraseDelDia(t))}»</blockquote><figcaption>San Juan Bosco · frase del día</figcaption></figure>
       ${(()=>{ const n=necToday(); return n.length?`<p><span class="eyebrow">Unidos en oración</span><br>Hoy recordamos a <b>${n.map(p=>esc(p.nombre)+(p.an.y?" (†"+p.an.y+")":"")).join(", ")}</b>. <button class="link-btn" data-act="go" data-view="oracion">Ver</button></p>`:""; })()}
       <nav class="home-quick" aria-label="Secciones">${NAV.flatMap(g=>g.items).filter(([v])=>v!=="inicio").map(([v,l,i])=>`<button class="hq-btn" data-act="go" data-view="${v}">${svg(i)}<span>${esc(l)}</span></button>`).join("")}</nav>
+      ${pushCard()}
       <p class="muted">${fiesta?`Próxima fecha salesiana: <b style="color:var(--ink)">${esc(fiesta.name)}</b>, ${esc(fmtLong(fiesta.date))}.`:""}</p></div>
   </section>
   ${globalSearchBox()}${gq.length>=2?globalResults(gq):`
@@ -1139,15 +1184,26 @@ function areasDe(a){
   if(r.includes("Educación en la fe")){ const i=r.indexOf("Educación"); if(i>=0&&!/\b(cie|rectores|bilinguismo|docentes)\b/.test(t)) r.splice(i,1); }
   _areasCache.set(key,r); return r;
 }
-function actForArea(a,area){ return !area||areasDe(a).includes(area); }
-function areaSelect(id){ const cur=S.f.areaF||""; return `<select class="input obra-filter" id="${id}" data-act-area="1" aria-label="Filtrar por delegación o área"><option value="">Todas las áreas y delegaciones</option>${AREA_NAMES.map(n=>`<option ${cur===n?"selected":""}>${esc(n)}</option>`).join("")}</select>`; }
+function actForArea(a,sel){ if(!sel||!sel.length) return true; const r=areasDe(a); return sel.some(x=>r.includes(x)); }
+function areaSelect(id){ return msel(id,"areaF","Todas las áreas y delegaciones","áreas",AREA_NAMES.map(n=>[n,n])); }
 function areaChips(a){ return areasDe(a).slice(0,2).map(n=>`<span class="chip">${esc(n)}</span>`).join(""); }
-function actForObra(a,obra){ if(!obra) return true; const o=obrasDe(a); if(obra==="__insp") return !o.length; return o.includes(obra)||(!!S.f.inclInsp&&!o.length); }
+function actForObra(a,sel){ if(!sel||!sel.length) return true; const o=obrasDe(a); if(!o.length) return sel.includes("__insp")||(!!S.f.inclInsp&&sel.some(x=>x!=="__insp")); return sel.some(x=>o.includes(x)); }
 function obraSelect(id){
-  const cur=S.f.obraF||"";
   const groups={}; S.data.obras.forEach(o=>{ (groups[o.ciudad||"Otras"]=groups[o.ciudad||"Otras"]||[]).push(o); });
   const cities=Object.keys(groups).sort((a,b)=>a.localeCompare(b,"es"));
-  return `<select class="input obra-filter" id="${id}" data-act-obra="1" aria-label="Filtrar por obra"><option value="">Todas las obras</option><option value="__insp" ${cur==="__insp"?"selected":""}>Toda la inspectoría (inspectoriales)</option>${cities.map(c=>`<optgroup label="${esc(c)}">${groups[c].sort((a,b)=>a.nombre.localeCompare(b.nombre,"es")).map(o=>`<option value="${esc(o.id)}" ${cur===o.id?"selected":""}>${esc(o.nombre)}</option>`).join("")}</optgroup>`).join("")}</select>${cur&&cur!=="__insp"?`<label class="incl-insp"><input type="checkbox" data-act-incl="1" ${S.f.inclInsp?"checked":""}> + actividades de toda la inspectoría</label>`:""}`;
+  const opts=[["__insp","Toda la inspectoría (inspectoriales)"]];
+  cities.forEach(c=>{ opts.push([null,c]); groups[c].sort((a,b)=>a.nombre.localeCompare(b.nombre,"es")).forEach(o=>opts.push([o.id,o.nombre])); });
+  const sel=S.f.obraF||[];
+  return msel(id,"obraF","Todas las obras","obras",opts)+(sel.some(x=>x!=="__insp")&&!sel.includes("__insp")?`<label class="incl-insp"><input type="checkbox" data-act-incl="1" ${S.f.inclInsp?"checked":""}> + actividades de toda la inspectoría</label>`:"");
+}
+/* lista desplegable con casillas para elegir varias opciones */
+function msel(id,key,todas,plural,opts){
+  const sel=S.f[key]||[]; const names=opts.filter(o=>o[0]&&sel.includes(o[0])).map(o=>o[1]);
+  const label=!names.length?todas:(names.length===1?names[0]:`${names.length} ${plural} seleccionadas`);
+  return `<details class="msel${names.length?" on":""}" id="${id}" data-msel-box="${key}" ${S.f.mselOpen===id?"open":""}><summary class="input" aria-label="${esc(todas)}"><span>${esc(label)}</span></summary><div class="msel-pop" role="group" aria-label="${esc(todas)}">
+    <div class="msel-top"><b>${esc(todas.replace(/^Todas las /,"").replace(/^./,c=>c.toUpperCase()))}</b>${names.length?`<button class="link-btn" data-act="mselClear" data-k="${key}" data-box="${id}">Quitar selección</button>`:""}</div>
+    ${opts.map(([v,n])=>v===null?`<div class="msel-grp">${esc(n)}</div>`:`<label class="msel-opt"><input type="checkbox" data-msel="${key}" data-box="${id}" value="${esc(v)}" ${sel.includes(v)?"checked":""}><span>${esc(n)}</span></label>`).join("")}
+  </div></details>`;
 }
 function obraChips(a){
   const o=obrasDe(a);
@@ -1161,7 +1217,7 @@ function obraChips(a){
 VIEWS.cronograma = function(){
   const t=today(), subs=mySubs(), f=S.f, q=norm(S.q.cronograma);
   let base=S.data.actividades.slice();
-  if(f.cat) base=base.filter(a=>a.categoria===f.cat);
+  if(f.cat&&f.cat.length) base=base.filter(a=>f.cat.includes(a.categoria));
   if(S.f.obraF) base=base.filter(a=>actForObra(a,S.f.obraF));
   if(S.f.areaF) base=base.filter(a=>actForArea(a,S.f.areaF));
   if(q) base=base.filter(a=>qMatch([a.titulo,a.lugar,a.responsable,a.descripcion,a._orig].join(" "),S.q.cronograma));
@@ -1175,7 +1231,7 @@ VIEWS.cronograma = function(){
     <div class="seg" role="group" aria-label="Vista"><button data-act="cronVista" data-v="lista" aria-pressed="${vista==="lista"}">${svg("list")} Lista</button><button data-act="cronVista" data-v="mes" aria-pressed="${vista==="mes"}">${svg("cal")} Mes completo</button></div>
     <div class="seg" role="group" aria-label="Mostrar" ${vista==="mes"?"hidden":""}>${(PUBLIC_MODE?[["proximas","Próximas"],["pasadas","Pasadas"]]:[["proximas","Próximas"],["mias",`Mis suscripciones (${nMine})`],["pasadas","Pasadas"]]).map(([k,l])=>`<button data-act="cron" data-v="${k}" aria-pressed="${f.cron===k}">${l}</button>`).join("")}</div>
     ${obraSelect("f_obraCron")}${areaSelect("f_areaCron")}
-    <select class="input" id="f_cat" data-filter="cat" aria-label="Categoría"><option value="">Todas las categorías</option>${CATEGORIAS.map(c=>`<option ${f.cat===c?"selected":""}>${c}</option>`).join("")}</select>
+    ${msel("f_cat","cat","Todas las categorías","categorías",CATEGORIAS.map(c=>[c,c]))}
     <div class="grow"><input class="search" id="s_cronograma" data-search="cronograma" placeholder="Buscar actividad, lugar o responsable" value="${esc(S.q.cronograma||"")}" aria-label="Buscar"></div>
   </div>
   <div class="toolbar">${isAdmin()?`<button class="btn primary" data-act="new" data-col="actividades">Nueva actividad</button>`:""}
@@ -1884,7 +1940,7 @@ document.addEventListener("click", async e=>{
   else if(a==="seenAll"){ markAllSeen(); render(); }
   else if(a==="cron"){ S.f.cron=t.dataset.v; render(); }
   else if(a==="gsOpen"){ const col=t.dataset.col, q=t.dataset.q||""; S.view=t.dataset.view;
-    if(col==="actividades"){ S.q.cronograma=q; S.f.cronVista="lista"; S.f.cron=(t.dataset.fecha&&t.dataset.fecha<today())?"pasadas":"proximas"; S.f.cat=""; S.f.obraF=""; S.f.areaF=""; }
+    if(col==="actividades"){ S.q.cronograma=q; S.f.cronVista="lista"; S.f.cron=(t.dataset.fecha&&t.dataset.fecha<today())?"pasadas":"proximas"; S.f.cat=[]; S.f.obraF=[]; S.f.areaF=[]; }
     else if(col==="formandos"){ S.f.salTab="form"; S.q.formandos=q; S.q.salesianos=q; }
     else if(col==="salesianos"){ S.f.salTab="sdb"; S.q.salesianos=q; S.f.com=""; S.f.salObra=""; }
     else if(col==="consejo"){ S.f.cg="consejo"; S.q.consejo=q; }
@@ -1910,6 +1966,8 @@ document.addEventListener("click", async e=>{
   else if(a==="unlockTelForm"){ const ed=editing; unlockDialog(()=>openForm(ed.col,ed.id)); }
   else if(a==="lockTel"){ S.telKey=null; S.telCache.clear(); if(PUBLIC_MODE){ S.privOpen=false; ["formandos"].forEach(k=>S.data[k]=[]); shell(); } toast(PUBLIC_MODE?"Datos ocultos":"Teléfonos ocultos"); render(); }
   else if(a==="goFormandos"){ S.view="consejo"; S.f.cg="formandos"; render(); window.scrollTo(0,0); }
+  else if(a==="pushOn"){ if(PUSH.os){ try{ await PUSH.os.User.PushSubscription.optIn(); }catch(e){ toast("No se pudieron activar las notificaciones"); } } }
+  else if(a==="mselClear"){ const k=t.dataset.k; S.f[k]=[]; lsSet(k==="cat"?"catF":k,[]); S.f.mselOpen=t.dataset.box||""; render(); }
   else if(a==="calHelp"){ showDialog(`<div class="dlg"><div class="dlg-head"><h2>Suscribirte al calendario</h2><button type="button" class="icon-btn" data-act="closeDlg" aria-label="Cerrar">${svg("x")}</button></div><div class="dlg-body">
     <p>Primero toca <b>Copiar enlace de suscripción</b>. Después:</p>
     <p><b>Outlook (web o computador):</b> Calendario → Agregar calendario → Suscribirse desde la web → pega el enlace → Importar.</p>
@@ -1954,7 +2012,9 @@ document.addEventListener("click", async e=>{
   }
 });
 document.addEventListener("input", e=>{ const t=e.target; if(t.dataset&&t.dataset.search!==undefined){ S.q[t.dataset.search]=t.value; schedule(); } });
-document.addEventListener("change", e=>{ const t=e.target; if(t.dataset&&t.dataset.act==="ansPais"){ S.f.ansPais=t.value; render(); return; } if(t.dataset&&t.dataset.actIncl){ S.f.inclInsp=t.checked; lsSet("inclInsp",t.checked?"1":""); render(); return; } if(t.dataset&&t.dataset.actObra){ S.f.obraF=t.value; lsSet("obraF",t.value); render(); return; } if(t.dataset&&t.dataset.actArea){ S.f.areaF=t.value; lsSet("areaF",t.value); render(); return; } if(t.dataset&&t.dataset.filter){ S.f[t.dataset.filter]=t.value; render(); } if(t.id==="csvFile"&&t.files[0]) importCSV(t.dataset.col,t.files[0]); if(t.id==="bannerFile"&&t.files[0]) uploadBanner(t.dataset.tipo,t.files[0]); });
+document.addEventListener("toggle", e=>{ const d=e.target; if(!(d instanceof HTMLDetailsElement)||!d.classList.contains("msel")) return; if(d.open){ S.f.mselOpen=d.id; document.querySelectorAll("details.msel[open]").forEach(x=>{ if(x!==d) x.open=false; }); } else if(S.f.mselOpen===d.id) S.f.mselOpen=""; }, true);
+document.addEventListener("pointerdown", e=>{ document.querySelectorAll("details.msel[open]").forEach(d=>{ if(!d.contains(e.target)) d.open=false; }); });
+document.addEventListener("change", e=>{ const t=e.target; if(t.dataset&&t.dataset.act==="ansPais"){ S.f.ansPais=t.value; render(); return; } if(t.dataset&&t.dataset.actIncl){ S.f.inclInsp=t.checked; lsSet("inclInsp",t.checked?"1":""); render(); return; } if(t.dataset&&t.dataset.msel){ const k=t.dataset.msel; const cur=new Set(S.f[k]||[]); t.checked?cur.add(t.value):cur.delete(t.value); S.f[k]=[...cur]; lsSet(k==="cat"?"catF":k,S.f[k]); S.f.mselOpen=t.dataset.box; render(); return; } if(t.dataset&&t.dataset.filter){ S.f[t.dataset.filter]=t.value; render(); } if(t.id==="csvFile"&&t.files[0]) importCSV(t.dataset.col,t.files[0]); if(t.id==="bannerFile"&&t.files[0]) uploadBanner(t.dataset.tipo,t.files[0]); });
 async function uploadBanner(tipo,file){
   if(!S.assets){ toast("Necesitas permiso de Editor para subir imágenes."); return; }
   if(file.size>20*1024*1024){ toast("La imagen supera 20 MB. Redúcela e inténtalo de nuevo."); return; }
