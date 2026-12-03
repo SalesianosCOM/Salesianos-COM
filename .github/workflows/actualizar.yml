@@ -24,6 +24,8 @@ jobs:
           python-version: "3.12"
       - name: Instalar dependencias
         run: pip install icalendar recurring_ical_events
+      - name: Guardar estado anterior (para los avisos)
+        run: cp data.json /tmp/prev_data.json
       - name: Actualizar data.json (cronograma Outlook, noticias ANS, InfoCOM y Boletín Salesiano)
         run: |
           cat > /tmp/actualizar.py <<'PY'
@@ -420,3 +422,73 @@ jobs:
             curl -s -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github+json" \
               "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true
           fi
+      - name: Enviar notificaciones (OneSignal)
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+        run: |
+          cat > /tmp/notify.py <<'PY'
+          #!/usr/bin/env python3
+          # Salesianos COM - avisos por OneSignal: nuevos boletines y novedades del cronograma.
+          # Uso: python notify.py <data.json anterior> <data.json nuevo>
+          # Necesita el secreto ONESIGNAL_API_KEY y el appId en push.json; si falta alguno, no hace nada.
+          import json, os, sys, datetime as dt, urllib.request
+          from zoneinfo import ZoneInfo
+          SITE = "https://salesianoscom.github.io/Salesianos-COM/"
+          ORIGEN = "Cronograma Inspectorial (Outlook)"
+          MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+          key = os.environ.get("ONESIGNAL_API_KEY", "").strip()
+          try: app = json.load(open("push.json", encoding="utf-8")).get("appId", "").strip()
+          except Exception: app = ""
+          if not key or not app:
+              print("Notificaciones sin configurar (falta appId en push.json o el secreto ONESIGNAL_API_KEY)."); sys.exit(0)
+          try: prev = json.load(open(sys.argv[1], encoding="utf-8"))["pub"]
+          except Exception as ex: print("Sin estado anterior:", ex); sys.exit(0)
+          new = json.load(open(sys.argv[2], encoding="utf-8"))["pub"]
+          today = dt.datetime.now(ZoneInfo("America/Bogota")).date().isoformat()
+          hace14 = (dt.date.fromisoformat(today) - dt.timedelta(days=14)).isoformat()
+          def fecha(f):
+              try: d = dt.date.fromisoformat(f[:10]); return f"{d.day} {MESES[d.month-1]}"
+              except Exception: return f or ""
+          def enviar(titulo, texto, url, tema):
+              body = {"app_id": app, "target_channel": "push", "included_segments": ["Total Subscriptions"],
+                      "headings": {"en": titulo, "es": titulo}, "contents": {"en": texto, "es": texto},
+                      "url": url, "web_push_topic": tema}
+              req = urllib.request.Request("https://api.onesignal.com/notifications?c=push", data=json.dumps(body).encode(),
+                                           headers={"Authorization": "Key " + key, "Content-Type": "application/json; charset=utf-8"})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r: print("enviado:", titulo, "|", r.status, r.read()[:200])
+              except Exception as ex:
+                  print("no enviado:", titulo, "|", ex, getattr(ex, "read", lambda: b"")()[:300])
+          # Boletines nuevos (solo ediciones recientes, para no avisar de ediciones antiguas recuperadas)
+          pb = {b.get("id") for b in prev.get("boletines", [])}
+          nuevos = [b for b in new.get("boletines", []) if b.get("id") not in pb and str(b.get("fecha", ""))[:10] >= hace14]
+          for b in nuevos[:3]:
+              nombre = "Nuevo InfoCOM" if b.get("tipo") == "infocom" else "Nuevo Boletín Salesiano"
+              t = b.get("titulo") or nombre
+              if b.get("numero") and str(b["numero"]) not in t: t += f" · n.º {b['numero']}"
+              enviar(nombre, t, b.get("enlace") or SITE, "boletines")
+          # Cronograma: actividades próximas nuevas o con cambios (fecha, hora, lugar, título o cancelación)
+          pa = {a["id"]: a for a in prev.get("actividades", []) if a.get("origen") == ORIGEN}
+          alta, cambio = [], []
+          for a in new.get("actividades", []):
+              if a.get("origen") != ORIGEN or (a.get("fechaFin") or a.get("fecha", "")) < today: continue
+              o = pa.get(a["id"])
+              if o is None: alta.append(a)
+              elif any((a.get(k) or None) != (o.get(k) or None) for k in ("titulo", "fecha", "fechaFin", "hora", "lugar", "cancelada")): cambio.append(a)
+          n = len(alta) + len(cambio)
+          if n:
+              if n == 1:
+                  a = (alta or cambio)[0]
+                  if a.get("cancelada"): t, c = "Actividad cancelada", f"{a.get('titulo')} · {fecha(a.get('fecha'))}"
+                  elif alta: t, c = "Nueva actividad en el cronograma", f"{a.get('titulo')} · {fecha(a.get('fecha'))}"
+                  else: t, c = "Cambio en el cronograma", f"{a.get('titulo')} · ahora el {fecha(a.get('fecha'))}" + (f", {a['hora']}" if a.get("hora") else "")
+              else:
+                  partes = []
+                  if alta: partes.append(f"{len(alta)} actividad{'es' if len(alta) > 1 else ''} nueva{'s' if len(alta) > 1 else ''}")
+                  if cambio: partes.append(f"{len(cambio)} cambio{'s' if len(cambio) > 1 else ''}")
+                  prox = sorted(alta + cambio, key=lambda r: r.get("fecha", ""))[0]
+                  t, c = "Novedades en el cronograma", " y ".join(partes) + f". Próxima: {prox.get('titulo')} ({fecha(prox.get('fecha'))})."
+              enviar(t, c, SITE, "cronograma")
+          print(json.dumps({"boletines_nuevos": len(nuevos), "actividades_nuevas": len(alta), "actividades_cambiadas": len(cambio)}, ensure_ascii=False))
+          PY
+          python /tmp/notify.py /tmp/prev_data.json data.json || true
