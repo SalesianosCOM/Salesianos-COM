@@ -371,7 +371,14 @@ select.input,.input{box-sizing:border-box;padding:8px 10px;border:1px solid var(
 
 /* gospel page */
 .gospel-page{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;align-items:start}
-.reflexion{font-size:1.12rem;font-weight:500;line-height:1.55;white-space:pre-line;max-width:62ch}
+.reflexion{font-size:1.08rem;font-weight:500;line-height:1.6;max-width:66ch}.reflexion p{margin:0 0 .85em}
+.ev-tit{font-size:1.3rem;margin:4px 0 10px;color:var(--accent)}
+.ev-sec{margin-top:14px}.ev-sec h4{margin:0 0 6px;font-size:1rem;color:var(--accent)}
+.ev-preg{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px;font-size:1.02rem}
+.ev-nota{margin:16px 0 0;font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+.ev-lects{display:flex;flex-direction:column;gap:10px}.ev-l{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--surface)}.ev-l summary{cursor:pointer;display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;min-height:28px}.ev-l summary span{font-size:.8rem;color:var(--muted);min-width:9.5em}.ev-txt{margin-top:10px;font-size:1.04rem;line-height:1.65;max-width:66ch}.ev-txt sup{font-size:.68em;color:var(--accent);font-weight:700;margin-right:2px}
+.ev-lect{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:8px}
+.ev-lect li{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline}.ev-lect span{font-size:.8rem;color:var(--muted);min-width:9.5em}
 
 /* admin */
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
@@ -1093,16 +1100,19 @@ VIEWS.inicio = function(){
   ${newsSection()}`}`;
 };
 
+function gospelLink(ev,t){ const d=parse(ev&&ev.fecha||t||today()); if(!d) return "https://www.vaticannews.va/es/evangelio-de-hoy.html"; const p=n=>String(n).padStart(2,"0"); return `https://www.vaticannews.va/es/evangelio-de-hoy/${d.getFullYear()}/${p(d.getMonth()+1)}/${p(d.getDate())}.html`; }
 function gospelCard(ev){
-  return `<section class="gospel" aria-label="Evangelio del día"><p class="eyebrow">Evangelio del día</p>
+  const lect=(ev&&Array.isArray(ev.lecturas))?ev.lecturas:[];
+  const evg=lect.find(l=>/evangelio/i.test(l.tipo||""));
+  const cita=(evg&&evg.cita)||(ev&&ev.cita)||"";
+  return `<section class="gospel" aria-label="Evangelio del día"><p class="eyebrow">Evangelio del día${ev&&ev.dia?" · "+esc(ev.dia):""}</p>
     ${ev&&ev.frase?`<q>${esc(ev.frase)}</q>`:`<q>Lee y medita la Palabra de hoy.</q>`}
-    ${ev&&ev.cita?`<div class="cita">${esc(ev.cita)}</div>`:""}
+    ${cita?`<div class="cita">${esc(cita)}</div>`:""}
     <div class="links">
-      <a class="btn small" href="https://www.vaticannews.va/es/evangelio-de-hoy.html" target="_blank" rel="noopener">Leer en Vatican News</a>
-      <a class="btn small" href="https://evangeli.net/evangelio" target="_blank" rel="noopener">Leer en evangeli.net</a>
-      <button class="btn small" data-act="go" data-view="evangelio">Reflexión</button>
+      <button class="btn small" data-act="go" data-view="evangelio">Lecturas y ${ev&&ev.tipo==="lectio"?"lectio divina":"reflexión"}</button>
     </div></section>`;
 }
+function paras(txt){ return String(txt||"").split(/\n\s*\n/).map(p=>p.trim()).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join(""); }
 const skel = ()=>`<div style="display:flex;flex-direction:column;gap:10px;padding:6px 0"><div class="skeleton" style="width:70%"></div><div class="skeleton" style="width:50%"></div><div class="skeleton" style="width:62%"></div></div>`;
 const emptyBox = (t,s,btn)=>`<div class="empty"><b>${esc(t)}</b><span>${esc(s)}</span>${btn||""}</div>`;
 const DIA3=["DOM","LUN","MAR","MIÉ","JUE","VIE","SÁB"];
@@ -1723,15 +1733,26 @@ VIEWS.santidad = function(){
 VIEWS.evangelio = function(){
   const t=today(), ev=S.data.evangelio.find(e=>e.fecha===t);
   const prev=S.data.evangelio.filter(e=>e.fecha<t).slice(0,10);
+  const lect=(ev&&Array.isArray(ev.lecturas))?ev.lecturas:[];
+  const secs=(ev&&Array.isArray(ev.secciones))?ev.secciones:[];
+  const preg=(ev&&Array.isArray(ev.preguntas))?ev.preguntas:[];
+  const body = !ev ? `<p class="muted">${isAdmin()?"Todavía no se ha publicado la reflexión de hoy. Se genera sola cada madrugada; también puedes escribirla tú.":"Hoy todavía no hay una reflexión publicada. Puedes leer las lecturas en el enlace de arriba."}</p>`
+    : `${ev.titulo?`<h3 class="ev-tit">${esc(ev.titulo)}</h3>`:""}
+       <div class="reflexion">${paras(ev.reflexion)}</div>
+       ${secs.map(s=>`<div class="ev-sec"><h4>${esc(s.titulo||"")}</h4><div class="reflexion">${paras(s.texto)}</div></div>`).join("")}
+       ${preg.length?`<div class="ev-sec"><h4>Preguntas para la reflexión</h4><ol class="ev-preg">${preg.map(q=>`<li>${esc(q)}</li>`).join("")}</ol></div>`:""}
+       ${ev.nota?`<p class="ev-nota">${esc(ev.nota)}</p>`:""}`;
   return `<div class="gospel-page">
     <div style="display:flex;flex-direction:column;gap:18px;min-width:0">
       ${gospelCard(ev)}
-      <section class="panel"><div class="panel-head"><h2>Reflexión de hoy</h2>${isAdmin()?`<button class="btn small" data-act="gospelEdit">${ev?"Editar":"Escribir"} la de hoy</button>`:""}</div>
+      ${lect.length?`<section class="panel"><h3>Lecturas de hoy</h3><div class="ev-lects">${lect.map(l=>{ const tx=Array.isArray(l.texto)?l.texto:[]; return `<details class="ev-l" ${/evangelio/i.test(l.tipo||"")?"open":""}><summary><span>${esc(l.tipo||"")}</span><b>${esc(l.cita||"")}</b></summary>${tx.length?`<div class="ev-txt">${tx.map(x=>`<sup>${esc(x.n||"")}</sup>${esc(x.t||"")} `).join("")}</div>${l.aviso?`<p class="ev-nota">${esc(l.aviso)}</p>`:""}`:`<p class="muted">El texto de esta lectura no está disponible hoy.</p>`}</details>`; }).join("")}</div>
+        ${lect.some(l=>Array.isArray(l.texto)&&l.texto.length)?`<p class="ev-nota">Texto bíblico: Sagrada Biblia, traducción de Félix Torres Amat (1825), de dominio público, con su lenguaje original.</p>`:""}</section>`:""}
+      <section class="panel"><div class="panel-head"><h2>${ev&&ev.tipo==="lectio"?"Lectio divina":"Reflexión de hoy"}</h2>${isAdmin()?`<button class="btn small" data-act="gospelEdit">${ev?"Editar":"Escribir"} la de hoy</button>`:""}</div>
         <p class="eyebrow">${esc(fmtLong(t,true))}</p>
-        ${ev&&ev.reflexion?`<p class="reflexion">${esc(ev.reflexion)}</p>`:`<p class="muted">${isAdmin()?"Añade la cita del día y una breve reflexión para la comunidad. Las lecturas completas se abren en las fuentes enlazadas.":"Hoy no hay una reflexión publicada. Puedes leer las lecturas completas en los enlaces de arriba."}</p>`}
+        ${body}
       </section>
     </div>
-    <section class="panel"><h3>Días anteriores</h3>${prev.length?`<div class="mini-list">${prev.map(e=>`<div class="mini-item"><div class="grow"><div class="t">${esc(e.cita||"Sin cita")}</div><div class="s">${esc(fmtLong(e.fecha))}</div>${e.reflexion?`<div style="font-size:.88rem;margin-top:2px">${esc(e.reflexion.slice(0,140))}${e.reflexion.length>140?"…":""}</div>`:""}</div></div>`).join("")}</div>`:'<p class="muted">Aquí se guardarán las reflexiones de días anteriores.</p>'}</section>
+    <section class="panel"><h3>Días anteriores</h3>${prev.length?`<div class="mini-list">${prev.map(e=>{ const g=(Array.isArray(e.lecturas)?e.lecturas:[]).find(l=>/evangelio/i.test(l.tipo||"")); const r=String(e.reflexion||""); return `<div class="mini-item"><div class="grow"><div class="t">${esc(e.titulo||(g&&g.cita)||e.cita||"Sin cita")}</div><div class="s">${esc(fmtLong(e.fecha))}${g?" · "+esc(g.cita):""}</div>${r?`<div style="font-size:.88rem;margin-top:2px">${esc(r.slice(0,140))}${r.length>140?"…":""}</div>`:""}</div></div>`; }).join("")}</div>`:'<p class="muted">Aquí se guardarán las reflexiones de días anteriores.</p>'}</section>
   </div>`;
 };
 
@@ -1842,7 +1863,7 @@ function gospelForm(){
     <div class="field"><label for="g_ref">Reflexión</label><textarea class="input" id="g_ref" style="min-height:160px">${esc(ev.reflexion||"")}</textarea></div><p class="err" id="g_err" hidden></p></div>
     <div class="dlg-foot"><button type="button" class="btn" data-act="closeDlg">Cancelar</button><button class="btn primary" type="submit">Publicar</button></div></form>`);
   $("#gForm").addEventListener("submit", async e=>{ e.preventDefault();
-    const data={fecha:t,cita:$("#g_cita").value.trim(),frase:$("#g_frase").value.trim(),reflexion:$("#g_ref").value.trim(),updatedAt:nowISO()};
+    const data=Object.assign({},ev,{fecha:t,cita:$("#g_cita").value.trim(),frase:$("#g_frase").value.trim(),reflexion:$("#g_ref").value.trim(),updatedAt:nowISO()}); delete data.id;
     try{ await serial(()=>S.db.doc("evangelio/"+t).set(data)); toast("Evangelio publicado"); closeDialog(); }catch(er){ const g=$("#g_err"); g.textContent=errMsg(er); g.hidden=false; } });
 }
 async function mailPrefs(){
