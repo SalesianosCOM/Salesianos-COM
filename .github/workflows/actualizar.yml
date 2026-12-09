@@ -403,6 +403,17 @@ jobs:
                   rep["boletines"] = sync_boletines(pub, items); rep["boletines"]["portadas_nuevas"] = nport
               except Exception as ex:
                   rep["boletines"] = {"error": str(ex)}; ok = False
+              try:
+                  # Fraterna memoria (necrologio.json) y Evangelio del día (evangelio.json), si existen en el repositorio
+                  if os.path.exists("necrologio.json"):
+                      pub["necrologio"] = json.load(open("necrologio.json", encoding="utf-8"))
+                  if os.path.exists("evangelio.json"):
+                      evs = {e["id"]: e for e in pub.get("evangelio", []) if isinstance(e, dict) and e.get("id")}
+                      for e in json.load(open("evangelio.json", encoding="utf-8")):
+                          if isinstance(e, dict) and e.get("id"): evs[e["id"]] = e
+                      pub["evangelio"] = sorted(evs.values(), key=lambda e: str(e.get("fecha", "")), reverse=True)[:30]
+              except Exception as ex:
+                  rep["extras"] = {"error": str(ex)}
               data["generado"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
               json.dump(data, open(DATA, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
               json.dump(pub.get("noticias", []), open("noticias.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
