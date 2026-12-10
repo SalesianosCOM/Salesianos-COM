@@ -376,6 +376,8 @@ select.input,.input{box-sizing:border-box;padding:8px 10px;border:1px solid var(
 .ev-sec{margin-top:14px}.ev-sec h4{margin:0 0 6px;font-size:1rem;color:var(--accent)}
 .ev-preg{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px;font-size:1.02rem}
 .ev-nota{margin:16px 0 0;font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+.lh-dia{display:flex;flex-direction:column;gap:2px;margin:8px 0 2px;font-size:.86rem;line-height:1.35}.lh-dia b{color:var(--accent);font-weight:700;letter-spacing:.01em}.lh-cel{font-weight:600}
+.lh-box{border:1px solid var(--line);border-radius:12px;padding:10px 12px 12px;margin-bottom:12px;background:var(--surface)}.lh-box .ora-g{margin-top:0}.lh-btns{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}.lh-s{margin:0;font-size:.8rem;color:var(--muted)}
 .ev-lects{display:flex;flex-direction:column;gap:10px}.ev-l{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--surface)}.ev-l summary{cursor:pointer;display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;min-height:28px}.ev-l summary span{font-size:.8rem;color:var(--muted);min-width:9.5em}.ev-txt{margin-top:10px;font-size:1.04rem;line-height:1.65;max-width:66ch}.ev-txt sup{font-size:.68em;color:var(--accent);font-weight:700;margin-right:2px}
 .ev-lect{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:8px}
 .ev-lect li{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline}.ev-lect span{font-size:.8rem;color:var(--muted);min-width:9.5em}
@@ -1685,6 +1687,7 @@ const ORA_FUENTE = "https://www.quierosersanto.com/oraciones-sdb/";
 const ORA_LINKS = [["preces","Preces vocacionales","De lunes a domingo"],["otras-bendiciones","Otras bendiciones","Agua, mesa, personas, casas, vehículos, comercios y parejas"],["enfermos","Enfermos","Comunión al enfermo y unción"],["difuntos","Difuntos","Responso, visita breve y en el cementerio"]];
 const ORA_ROL = {P:"P.",T:"T.",S:"S.",B:"T."};
 function oraIsPascua(){ const y=new Date().getFullYear(), a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+c-Math.floor(c/4)-2*e-2*(c%4)+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1; const ini=new Date(y,mo-1,da), fin=new Date(y,mo-1,da+49), n=new Date(); n.setHours(0,0,0,0); return n>=ini&&n<=fin; }
+function lhUrl(hora){ const d=parse(today()); const M=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"]; return d?`https://liturgiadelashoras.github.io/sync/${d.getFullYear()}/${M[d.getMonth()]}/${String(d.getDate()).padStart(2,"0")}/${hora}.htm`:"https://liturgiadelashoras.github.io/"; }
 VIEWS.oraciones = function(){
   const sel=ORACIONES.find(o=>o.id===S.f.oraSel)||ORACIONES[0];
   let ti=S.f.oraSel===sel.id&&S.f.oraTab!=null?S.f.oraTab:(sel.id==="angelus"&&oraIsPascua()?1:0); if(ti>=sel.t.length) ti=0;
@@ -1698,7 +1701,7 @@ VIEWS.oraciones = function(){
     return `<p class="ora-l${r.endsWith("*")?" ora-i":""}${rol?"":" ora-c"}">${rol?`<span class="ora-r">${rol}</span>`:""}<span>${esc(tx).replace(/\n/g,"<br>")}</span></p>`;
   };
   return `<div class="ora-page">
-    <nav class="panel ora-list" aria-label="Oraciones">${lista}</nav>
+    <nav class="panel ora-list" aria-label="Oraciones"><div class="lh-box"><p class="ora-g">Liturgia de las Horas</p><p class="lh-s">${esc(fmtLong(today(),true))}</p>${(()=>{ const ev=S.data.evangelio.find(e=>e.fecha===today()), h=ev&&ev.horas; if(!h||!h.tiempo) return ""; return `<div class="lh-dia"><b>${esc(h.tiempo)}</b><b>${esc(h.dia||"")}</b>${h.celebracion?`<span class="lh-cel">${esc(h.celebracion)}${h.grado?` <i>(${esc(h.grado)})</i>`:""}</span>`:""}${h.propio?`<span>${esc(h.propio)}</span>`:""}</div>`; })()}<div class="lh-btns">${[["laudes","Laudes"],["visperas","Vísperas"],["completas","Completas"],["oficio","Oficio de lectura"]].map(([k,n])=>`<a class="btn small${k==="laudes"||k==="visperas"?" primary":""}" href="${esc(lhUrl(k))}" target="_blank" rel="noopener">${n}</a>`).join("")}</div><p class="lh-s">Se abre en liturgiadelashoras.github.io</p></div>${lista}</nav>
     <article class="panel ora-read">
       <p class="eyebrow">${esc(sel.g)}</p><h2 class="ora-title">${esc(sel.n)}</h2>
       ${sel.t.length>1?`<div class="seg" role="group" aria-label="Partes">${sel.t.map((t,i)=>`<button data-act="oraTab" data-v="${i}" aria-pressed="${i===ti}">${esc(t.l)}</button>`).join("")}</div>`:""}
