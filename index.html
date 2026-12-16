@@ -1537,15 +1537,16 @@ const COM_ANIM=[["Animación inspectorial",[["Inspector","P. José Ariel Guerrer
  ["Delegados inspectoriales",[["Formación","P. Jorge Arley Escobar Arias"],["Pastoral Juvenil","P. Hernán Darío Carmona López"],["Comunicaciones","P. Simón Martínez López"],["Misiones","P. Edward Manuel Páez Llinás"],["Familia Salesiana","P. Hernán Darío Cardona Ramírez"]]],
  ["Coordinadores inspectoriales",[["Educación","C. José Luis Jiménez Martínez"],["Evangelización y catequesis","P. Ricardo Antonio Villanueva Plata"],["Parroquias","P. José Antonio Santís Pinedo"],["Vocacional y Formación Conjunta","P. Jorge Alberto Valencia López"],["Opción preferencial","P. Adolfo Enrique Romero Vera"],["Derechos Humanos","C. Juan Carlos Echavarría Zúñiga"]]],
  ["Grupos de la Familia Salesiana",[["Delegado FS · SSCC","P. Hernán Darío Cardona R."],["Voluntarias de Don Bosco","P. Jorge Arley Escobar A."],["ADMA","P. Jairo Arcos Lame"],["Exalumnos","P. Mario Restrepo Botero"],["Damas Salesianas","P. Diego León Patiño P."],["Asociación Mamá Margarita","P. Johny A. Arias Cadavid"]]]];
-const COM_NOTAS={"Copacabana – Posnoviciado":"Vicario y coordinador de pastoral: un salesiano de la Inspectoría COB, por confirmar."};
+const COM_NOTAS={};
 function comAnimPanel(){ return `<details class="panel com-card com-anim"><summary><div><p class="eyebrow">Inspectoría San Luis Beltrán</p><h3>Animación inspectorial 2027</h3><p class="muted">Consejo, delegados, coordinadores y encargados de la Familia Salesiana</p></div></summary><div class="com-anim-grid">${COM_ANIM.map(([t,l])=>`<div><p class="ora-g">${esc(t)}</p><dl>${l.map(([r,n])=>`<dt>${esc(r)}</dt><dd>${esc(n)}</dd>`).join("")}</dl></div>`).join("")}</div></details>`; }
 function comRank(p){ const c=p.cargo||""; if(/^Inspector\b/.test(c)) return 0; if(/(^|– )Director\b/.test(c)) return 1; if(/Vicario de la comunidad/.test(c)) return 2; if(/(^|– )Ecónomo\b/.test(c)) return 3; if(/(Coordinador|Animador) de Pastoral|(^|– )Pastoral\b/.test(c)) return 4; if(isFormando(p)) return 7; if(/(^|– )Cs\b/.test(c)) return 5; return 6; }
 const COM_ROLES=["Inspector","Director","Vicario","Ecónomo","Animación pastoral","Consejero","",""];
 function comAbrev(p){ const m=/\(([^)]+)\)/.exec(p.condicion||""); return m?m[1]:""; }
 function comunidades2027(){
   const g={}; S.data.salesianos.forEach(p=>{ const k=p.comunidad; if(!k) return; (g[k]=g[k]||[]).push(p); });
-  const names=new Set(S.data.salesianos.map(p=>norm(p.nombre)));
-  (S.data.formandos||[]).forEach(f=>{ if(!f.casa||names.has(norm(f.nombre))) return; const nc=norm(f.casa); let mo=null; const k=Object.keys(g).find(k=>k!==COM_OTROS&&k!==COM_PERM&&g[k].some(p=>{ if(p.obra&&nc.includes(norm(p.obra))){ mo=p; return true; } return false; })); if(k) g[k].push({...f,condicion:f.condicion||"Salesiano en formación (S.)",cargo:f.cargo||f.etapa||"",obra:mo.obra,ciudad:mo.ciudad}); });
+  const nn=x=>norm(String(x||"").replace(/\s*\([^)]*\)\s*/g," ").trim());
+  const names=new Set(S.data.salesianos.map(p=>nn(p.nombre)));
+  (S.data.formandos||[]).forEach(f=>{ if(!f.casa||names.has(nn(f.nombre))) return; const nc=norm(f.casa); let mo=null; const k=Object.keys(g).find(k=>k!==COM_OTROS&&k!==COM_PERM&&g[k].some(p=>{ if(p.obra&&nc.includes(norm(p.obra))){ mo=p; return true; } return false; })); if(k) g[k].push({...f,condicion:f.condicion||"Salesiano en formación (S.)",cargo:f.cargo||f.etapa||"",obra:mo.obra,ciudad:mo.ciudad}); });
   const ord=k=>{ if(k===COM_OTROS) return 900; if(k===COM_PERM) return 901; const i=COMUNIDADES.findIndex(c=>c===k||norm(c).startsWith(norm(k)+" ")); return i<0?500:i; };
   return Object.keys(g).sort((a,b)=>(ord(a)-ord(b))||a.localeCompare(b,"es")).map(k=>{
     const m=g[k].slice().sort((a,b)=>(comRank(a)-comRank(b))||String(a.nombre).localeCompare(String(b.nombre),"es"));
