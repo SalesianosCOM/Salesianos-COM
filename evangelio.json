@@ -1,110 +1,183 @@
 [
  {
-  "fecha": "2026-12-18",
-  "dia": "II Feria Mayor de Adviento (18 de diciembre)",
+  "fecha": "2026-12-19",
+  "dia": "III Feria Mayor de Adviento (19 de diciembre)",
   "tipo": "diaria",
   "lecturas": [
    {
     "tipo": "Primera lectura",
-    "cita": "Jeremías 23, 5-8",
+    "cita": "Jueces 13, 2-7. 24-25a",
     "texto": [
      {
+      "n": "2",
+      "t": "En esta sazón había un hombre natural de Saraa y de la tribu de Dan, llamado Manué, cuya mujer era estéril."
+     },
+     {
+      "n": "3",
+      "t": "A la cual se apareció el Ángel del Señor, y le dijo: Tú eres estéril, y sin hijos; pero concebirás, y parirás un hijo."
+     },
+     {
+      "n": "4",
+      "t": "Mira, pues, que no bebas vino, ni sidra, ni comas cosa alguna inmunda:"
+     },
+     {
       "n": "5",
-      "t": "Mirad que viene el tiempo, dice el Señor, en que yo haré nacer de David un vástago, un Descendiente justo, el cual reinará como Rey, y será sabio, y gobernará la tierra con rectitud y justicia."
+      "t": "Porque has de concebir y parir un hijo, a cuya cabeza no tocará navaja; pues ha de ser Nazareo, o consagrado a Dios, desde su infancia, y desde el vientre de su madre: y él ha de comenzar a libertar a Israel del poder de los Philisteos."
      },
      {
       "n": "6",
-      "t": "En aquellos días suyos, Judá será salvo, e Israel vivirá tranquilamente; y el nombre con que será llamado aquel Rey, es el de Justo Señor o Dios nuestro."
+      "t": "Ella fue a contárselo a su marido, diciendo: Un varón de Dios ha venido a mí, el cual tenía rostro de ángel, sumamente respetable, a quien preguntando yo quién era, de dónde venía, y cómo se llamaba, no ha querido decírmelo;"
      },
      {
       "n": "7",
-      "t": "Por eso vendrá tiempo, dice el Señor, en que ya no dirán: Vive el Señor, que sacó a los hijos de Israel de la tierra de Egypto;"
+      "t": "Solamente me ha respondido: Sábete que concebirás, y parirás un hijo: mira que no bebas vino ni sidra, ni comas cosa alguna inmunda: por cuanto el niño ha de ser Nazareo o consagrado a Dios desde su infancia, desde el vientre de su madre hasta el día de su muerte."
      },
      {
-      "n": "8",
-      "t": "sino: Vive el Señor que ha sacado y traído el linaje de la casa de Israel del país del Norte, y de todas las regiones a donde los había yo arrojado; y habitarán en su propia tierra."
+      "n": "24",
+      "t": "[…]"
+     },
+     {
+      "n": "25a",
+      "t": "Y el espíritu del Señor empezó a manifestarse en él."
      }
-    ]
+    ],
+    "aviso": "Faltan versículos en la fuente digital de esta traducción."
    },
    {
     "tipo": "Salmo",
-    "cita": "Salmo 71, 1-2. 12-13. 18-19",
+    "cita": "Salmo 70, 3-4a. 5-6ab. 16-17",
     "texto": [
      {
-      "n": "1",
-      "t": "Da, oh Dios, al rey tus leyes para juzgar, da al hijo del rey tu justicia;"
+      "n": "3",
+      "t": "Seas para mí un Dios protector, y un seguro asilo para ponerme en salvo: ya que tú eres mi fortaleza y mi refugio."
      },
      {
-      "n": "2",
-      "t": "a fin de que él juzgue con rectitud a tu pueblo, y a tus pobres según la equidad."
+      "n": "4a",
+      "t": "Dios mío, líbrame de las manos del pecador."
      },
      {
-      "n": "12",
-      "t": "Porque librará del poderoso al pobre, y al desvalido que no tiene quien le valga."
+      "n": "5",
+      "t": "Pues tú eres, Señor, la expectación mía; tú, oh Señor, mi esperanza desde mi juventud."
      },
      {
-      "n": "13",
-      "t": "Apiadarse ha del pobre y del desvalido; y pondrá en salvo las almas de los pobres."
+      "n": "6ab",
+      "t": "En ti me he apoyado desde el vientre de mi madre: desde que estaba en sus entrañas eres tú mi protector."
      },
      {
-      "n": "18",
-      "t": "Bendito sea el Señor Dios de Israel; solo él hace maravillas."
+      "n": "16",
+      "t": "Me internaré en la consideración de las obras del Señor: de sola tu justicia, oh Señor, haré yo memoria."
      },
      {
-      "n": "19",
-      "t": "Y bendito el Nombre de su majestad eternamente. De su majestad y gloria quedará llena toda la tierra. ¡Así sea! ¡Así sea!"
+      "n": "17",
+      "t": "Tú, oh Dios, fuiste mi maestro desde mi tierna edad; y yo publicaré tus maravillas que he experimentado hasta ahora."
      }
     ]
    },
    {
     "tipo": "Evangelio",
-    "cita": "Mateo 1, 18-24",
+    "cita": "Lucas 1, 5-25",
     "texto": [
      {
+      "n": "5",
+      "t": "Siendo Herodes rey de Judea, hubo un sacerdote llamado Zacharías, de la familia sacerdotal de Abia, una de aquellas que servían por turno en el templo, cuya mujer, llamada Elisabeth, era igualmente del linaje de Aarón."
+     },
+     {
+      "n": "6",
+      "t": "Ambos eran justos a los ojos de Dios, guardando, como guardaban, todos los mandamientos y leyes del Señor irreprensiblemente."
+     },
+     {
+      "n": "7",
+      "t": "Y no tenían hijos, porque Elisabeth era estéril, y ambos de avanzada edad."
+     },
+     {
+      "n": "8",
+      "t": "Sucedió pues, que sirviendo él las funciones del sacerdocio en orden al culto divino, por su turno, que era el de Abia, le cupo en suerte,"
+     },
+     {
+      "n": "9",
+      "t": "según el estilo que había entre los sacerdotes, entrar en el templo del Señor o lugar llamado Santo,"
+     },
+     {
+      "n": "10",
+      "t": "a ofrecer el incienso: y todo el concurso del pueblo estaba orando de parte de afuera en el atrio durante la oblación del incienso."
+     },
+     {
+      "n": "11",
+      "t": "Entonces se le apareció a Zacharías un Ángel del Señor, puesto en pie a la derecha del altar del incienso."
+     },
+     {
+      "n": "12",
+      "t": "Con cuya vista se estremeció Zacharías, y quedó sobrecogido de espanto."
+     },
+     {
+      "n": "13",
+      "t": "Mas el Ángel le dijo: No temas, Zacharías, pues tu oración ha sido bien despachada, verás al Mesías: y tu mujer Elisabeth te parirá un hijo que será su precursor, a quien pondrás por nombre Juan,"
+     },
+     {
+      "n": "14",
+      "t": "el cual será para ti objeto de gozo y de júbilo, y muchos se regocijarán en su nacimiento."
+     },
+     {
+      "n": "15",
+      "t": "Porque ha de ser grande en la presencia del Señor; no beberá vino ni cosa que pueda embriagar, y será lleno del Espíritu Santo ya desde el seno de su madre."
+     },
+     {
+      "n": "16",
+      "t": "Y convertirá a muchos de los hijos de Israel al Señor Dios suyo,"
+     },
+     {
+      "n": "17",
+      "t": "delante del cual irá él, revestido del espíritu y de la virtud o celo de Elías: para reunir los corazones de los padres o patriarcas con los de los hijos, y conducir los incrédulos a la prudencia y fe de los antiguos justos, a fin de preparar al Señor un pueblo perfecto."
+     },
+     {
       "n": "18",
-      "t": "Pero el nacimiento de Christo fue de esta manera: Estando desposada su madre María con Joseph, sin que antes hubiesen estado juntos, se halló que había concebido en su seno por obra del Espíritu Santo."
+      "t": "Pero Zacharías respondió al Ángel: ¿Por dónde podré yo certificarme de eso? porque ya soy yo viejo, y mi mujer de edad muy avanzada."
      },
      {
       "n": "19",
-      "t": "Mas Joseph su esposo, siendo, como era, justo, y no queriendo infamarla, deliberó dejarla secretamente."
+      "t": "El Ángel replicándole dijo: Yo soy Gabriel, que asisto al trono de Dios, de quien he sido enviado a hablarte, y a traerte esta feliz nueva."
      },
      {
       "n": "20",
-      "t": "Estando él en este pensamiento, he aquí que un Ángel del Señor le apareció en sueños, diciendo: Joseph hijo de David, no tengas recelo en recibir a María tu esposa en tu casa: porque lo que se ha engendrado en su vientre, es obra del Espíritu Santo."
+      "t": "Y desde ahora quedarás mudo, y no podrás hablar, hasta el día en que sucedan estas cosas, por cuanto no has creído a mis palabras, las cuales se cumplirán a su tiempo."
      },
      {
       "n": "21",
-      "t": "Así que parirá un hijo a quien pondrás por nombre JESÚS: pues él es el que ha de salvar a su pueblo o librarle de sus pecados."
+      "t": "Entre tanto estaba el pueblo esperando a Zacharías, y maravillándose de que se detuviese tanto en el templo."
      },
      {
       "n": "22",
-      "t": "Todo lo cual se hizo en cumplimiento de lo que pronunció el Señor por el Profeta que dice:"
+      "t": "Salido en fin, no podía hablarles palabra, de donde conocieron que había tenido en el templo alguna visión. Él procuraba explicarse por señas, y permaneció mudo y sordo."
      },
      {
       "n": "23",
-      "t": "Sabed que una virgen concebirá y parirá un hijo: a quien pondrán por nombre Emmanuel, que traducido significa Dios con nosotros."
+      "t": "Cumplidos los días de su ministerio, volvió a su casa."
      },
      {
       "n": "24",
-      "t": "Con eso Joseph, al despertarse, hizo lo que le mandó el Ángel del Señor, y recibió a su esposa."
+      "t": "Poco después Elisabeth su esposa concibió, y estuvo cinco meses ocultando el preñado, diciendo para consigo:"
+     },
+     {
+      "n": "25",
+      "t": "Esto ha hecho el Señor conmigo, ahora que ha tenido a bien borrar mi oprobio de delante de los hombres."
      }
     ]
    }
   ],
-  "cita": "Mateo 1, 18-24",
-  "frase": "José, el justo que sabe recibir",
-  "titulo": "José, el justo que sabe recibir",
-  "reflexion": "A una semana de la Navidad, el evangelio nos pone delante a José en el momento más difícil de su vida. Sus planes se derrumban y no entiende lo que está pasando. Mateo no recoge ni una sola palabra suya; solo nos dice que era justo y que no quería exponer a María a la vergüenza. Su justicia no es la del que aplica la ley con frialdad, sino la del que busca, incluso en medio del desconcierto, el bien del otro. Es la justicia que anuncia Jeremías para el Descendiente de David y que el salmo pide para el rey: la que se pone del lado del pobre y del que no tiene quien le valga.\n\nDios le habla a José en sueños, y José se despierta y obedece. Los salesianos conocemos bien este lenguaje: Don Bosco también recibió en sueños luces sobre su misión, y aprendió a leerlas con humildad, con discernimiento y con los pies en la tierra del oratorio. José no se queda en lo que entiende o no entiende; actúa. Recibe a María en su casa y, con ella, recibe a Jesús. Así el Emmanuel, el Dios con nosotros, encuentra un hogar concreto, con un padre que trabaja, protege y acompaña.\n\nEn la casa salesiana también se trata de recibir. Cada joven que llega, a veces con una historia que desconcierta, nos pide la justicia de José: no juzgar deprisa, no exponer a nadie, buscar el modo de cuidar. Hoy te invito a hacer un gesto concreto de acogida: escucha con calma a alguien que normalmente pasa desapercibido en tu comunidad, tu familia o tu grupo, y pregúntale cómo está viviendo este Adviento.",
+  "cita": "Lucas 1, 5-25",
+  "frase": "Cuando Dios responde tarde",
+  "titulo": "Cuando Dios responde tarde",
+  "reflexion": "Zacarías llevaba años rezando por un hijo, y es probable que hubiera dejado de esperarlo. Por eso, cuando por fin llega la respuesta, la recibe con desconfianza: «¿Por dónde podré yo certificarme de eso?». No es un hombre malo; el evangelio lo llama justo. Es, sencillamente, alguien a quien el cansancio le ha enseñado a no ilusionarse. Muchos de nosotros nos parecemos a él más de lo que quisiéramos: servimos con fidelidad, cumplimos los turnos, pero en el fondo ya no esperamos que Dios haga algo nuevo.\n\nEl silencio que recibe Zacarías no es tanto un castigo como una escuela. Durante meses no podrá hablar; tendrá que mirar, escuchar y acompañar en silencio cómo crece en Isabel lo que él no supo creer. Don Bosco conocía bien esta pedagogía. Ante un joven que parecía perdido, prefería callar sus juicios y esperar con paciencia, convencido de que en cada muchacho hay un punto accesible al bien. El educador salesiano aprende a no dar por cerrada ninguna historia: ni la de un alumno difícil, ni la de una comunidad cansada, ni la propia.\n\nEn estos últimos días de Adviento, Isabel nos muestra el otro lado: la alegría discreta de quien reconoce que Dios ha mirado su vida. No hace anuncios; guarda el don y da gracias. Hoy te invito a hacer un pequeño ejercicio: piensa en una persona o en una situación por la que hayas dejado de esperar algo bueno, y dedícale un momento de oración en silencio, sin dar explicaciones a Dios. Después, busca un gesto concreto de amabilidad hacia esa persona. Puede ser el comienzo de una respuesta que llega a su tiempo.",
   "horas": {
    "tiempo": "TIEMPO DE ADVIENTO",
-   "dia": "VIERNES DE LA SEMANA III",
+   "dia": "SÁBADO DE LA SEMANA III",
    "propio": "Del Propio del día - Salterio III",
    "celebracion": "",
    "grado": ""
   },
   "nota": "Reflexión preparada con apoyo de IA para Salesianos COM.",
   "generadoPor": "tarea-evangelio",
-  "updatedAt": "2026-12-18T09:22:18Z",
-  "id": "2026-12-18"
+  "updatedAt": "2026-12-19T09:22:25Z",
+  "id": "2026-12-19"
  }
 ]
