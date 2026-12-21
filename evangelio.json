@@ -1,209 +1,122 @@
 [
  {
-  "fecha": "2026-12-20",
-  "dia": "IV Domingo de Adviento",
-  "tipo": "lectio",
+  "fecha": "2026-12-21",
+  "dia": "Lunes de la IV semana de Adviento",
+  "tipo": "diaria",
   "lecturas": [
    {
     "tipo": "Primera lectura",
-    "cita": "2 Samuel 7, 1-5. 8b-12. 14a. 16",
+    "cita": "Cantar de los Cantares 2, 8-14",
     "texto": [
      {
-      "n": "1",
-      "t": "Estando ya el rey David de asiento en su casa, y habiéndole concedido el Señor paz por todas partes con todos sus enemigos,"
-     },
-     {
-      "n": "2",
-      "t": "dijo al profeta Nathán: ¿No reparas que yo habito en una casa de cedro, mientras el Arca de Dios está debajo de pieles?"
-     },
-     {
-      "n": "3",
-      "t": "No te detengas, respondió el profeta Nathán al rey: Haz lo que te dicta tu corazón, pues el Señor está contigo."
-     },
-     {
-      "n": "4",
-      "t": "Mas aquella misma noche he aquí que el Señor habló a Nathán, diciéndole:"
-     },
-     {
-      "n": "5",
-      "t": "Anda y dile a mi siervo David: Esto dice el Señor: ¿Con que tú piensas edificarme casa para mi habitación?"
-     },
-     {
-      "n": "8b",
-      "t": "Esto dice el Señor de los ejércitos: Yo te saqué de las dehesas donde apacentabas el ganado, a fin de que fueses el caudillo de mi pueblo de Israel."
+      "n": "8",
+      "t": "Esposa. Paréceme que oigo la voz de mi amado. Vedle cómo viene saltando por los montes, y brincando por los collados."
      },
      {
       "n": "9",
-      "t": "Por todas partes donde has andado he estado contigo: he exterminado delante de ti a todos tus enemigos, y hecho tu nombre tan célebre como el de los grandes de la tierra."
+      "t": "Al ligero gamo y al cervatillo se parece mi amado. Vedle ya cómo se pone detrás de la pared nuestra, cómo mira por las ventanas, cómo está atisbando por las celosías."
      },
      {
       "n": "10",
-      "t": "También colocaré en un lugar estable a mi pueblo de Israel, le estableceré en él, y en él habitará, sin ser inquietado más; ni los hijos de iniquidad volverán a humillarle como lo hacían antes,"
+      "t": "He aquí que me habla mi amado y dice: Levántate, apresúrate, amiga mía, paloma mía, hermosa mía, y vente al campo."
      },
      {
       "n": "11",
-      "t": "desde el tiempo en que constituí jueces sobre mi pueblo de Israel; y yo te daré la paz con todos tus enemigos. Además el Señor es el que te promete desde ahora que él mismo dará un firme estar a tu casa."
+      "t": "Pues pasó ya el invierno, disipáronse y cesaron las lluvias."
      },
      {
       "n": "12",
-      "t": "Y cuando hayas terminado tus días, e ido a descansar con tus padres, yo levantaré después de ti a un hijo tuyo, que nacerá de ti, y consolidaré su reino."
+      "t": "Despuntan las flores en nuestra tierra; llegó el tiempo de la poda; el arrullo de la tórtola se ha oído ya en nuestros campos."
      },
      {
-      "n": "14a",
-      "t": "Yo seré su padre, y él será mi hijo."
+      "n": "13",
+      "t": "La higuera arroja sus brevas; esparcen su olor las florecientes viñas. Levántate pues, amiga mía, beldad mía, y vente."
      },
      {
-      "n": "16",
-      "t": "Antes tu casa será estable, y verás permanecer eternamente tu reino, y tu trono será firme para siempre."
+      "n": "14",
+      "t": "Oh casta paloma mía, tú que anidas en los agujeros de las peñas, en las concavidades de las murallas, muéstrame tu rostro, suene tu voz en mis oídos; pues tu voz es dulce, y lindo tu rostro."
      }
     ]
    },
    {
     "tipo": "Salmo",
-    "cita": "Salmo 88, 2-3. 4-5. 27 y 29",
+    "cita": "Salmo 32, 2-3. 11-12. 20-21",
     "texto": [
      {
       "n": "2",
-      "t": "Cantando me estaré eternamente las misericordias del Señor. A hijos y nietos haré notoria por mi boca tu fidelidad."
+      "t": "Alabad al Señor con la cítara; cantadle himnos tañendo el salterio de diez cuerdas."
      },
      {
       "n": "3",
-      "t": "Porque tú dijiste: La misericordia estará eternamente firme en los cielos, y en ellos tendrá seguro apoyo tu veracidad."
+      "t": "Entonad un cántico nuevo; cantadle a coros suaves himnos."
      },
      {
-      "n": "4",
-      "t": "Tengo hecha alianza, dijiste, con mis escogidos; he jurado a David siervo mío, diciendo:"
+      "n": "11",
+      "t": "Mas los designios del Señor permanecen eternamente: las disposiciones de su voluntad subsisten por toda la serie de las generaciones."
      },
      {
-      "n": "5",
-      "t": "Apoyaré eternamente tu descendencia, y haré estable tu trono de generación en generación."
+      "n": "12",
+      "t": "Feliz la nación cuyo Dios es el Señor: el pueblo a quien escogió por herencia propia suya."
      },
      {
-      "n": "27",
-      "t": "Él me invocará, diciéndome: Tú eres mi padre, mi Dios, y el autor de mi salud."
+      "n": "20",
+      "t": "Así nuestra alma espera con paciencia al Señor; porque él es nuestro amparo y protector."
      },
      {
-      "n": "29",
-      "t": "Eternamente le conservaré mi misericordia: y la alianza mía con él será estable."
-     }
-    ]
-   },
-   {
-    "tipo": "Segunda lectura",
-    "cita": "Romanos 16, 25-27",
-    "texto": [
-     {
-      "n": "25",
-      "t": "Gloria a aquel que es poderoso para fortaleceros en mi Evangelio, y en la doctrina de Jesu-Christo que yo predico, según la revelación del misterio de la redención: misterio que después de haber permanecido oculto en todos los siglos pasados,"
-     },
-     {
-      "n": "26",
-      "t": "acaba de ser descubierto por los oráculos de los profetas, conforme al decreto del Dios eterno, y ha venido a noticia de todos los pueblos, para que obedezcan a la fe;"
-     },
-     {
-      "n": "27",
-      "t": "a Dios, digo, que es el solo sabio, a él la honra, y la gloria por Jesu-Christo en los siglos de los siglos. Amén."
+      "n": "21",
+      "t": "En él hallará nuestro corazón su alegría, y en su santo Nombre tenemos puesta la esperanza."
      }
     ]
    },
    {
     "tipo": "Evangelio",
-    "cita": "Lucas 1, 26-38",
+    "cita": "Lucas 1, 39-45",
     "texto": [
      {
-      "n": "26",
-      "t": "Estando ya Elisabeth en su sexto mes, envió Dios al Ángel Gabriel a Nazareth, ciudad de Galilea,"
+      "n": "39",
+      "t": "Por aquellos días partió María y se fue apresuradamente a las montañas de Judea, a una ciudad de la tribu de Judá."
      },
      {
-      "n": "27",
-      "t": "a una Virgen desposada con cierto varón de la casa de David, llamado Joseph, y el nombre de la Virgen era María."
+      "n": "40",
+      "t": "Y habiendo entrado en la casa de Zacharías, saludó a Elisabeth."
      },
      {
-      "n": "28",
-      "t": "Y habiendo entrado el Ángel a donde ella estaba, le dijo: Dios te salve, ¡oh llena de gracia!, el Señor es contigo: bendita tú eres entre todas las mujeres."
+      "n": "41",
+      "t": "Lo mismo fue oír Elisabeth la salutación de María, que la criatura o el niño Juan dio saltos de placer en su vientre; y Elisabeth se sintió llena del Espíritu Santo."
      },
      {
-      "n": "29",
-      "t": "Al oír tales palabras la Virgen se turbó, y púsose a considerar qué significaría una tal salutación."
+      "n": "42",
+      "t": "Y exclamando en alta voz, dijo a María: Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre."
      },
      {
-      "n": "30",
-      "t": "Mas el Ángel le dijo: ¡Oh María!, no temas, porque has hallado gracia en los ojos de Dios."
+      "n": "43",
+      "t": "Y ¿de dónde a mí tanto bien, que venga la madre de mi Señor a visitarme?"
      },
      {
-      "n": "31",
-      "t": "Sábete que has de concebir en tu seno, y parirás un hijo, a quien pondrás por nombre JESÚS."
+      "n": "44",
+      "t": "Pues lo mismo fue penetrar la voz de tu salutación en mis oídos, que dar saltos de júbilo la criatura en mi vientre."
      },
      {
-      "n": "32",
-      "t": "Este será grande, y será llamado Hijo del Altísimo, al cual el Señor Dios dará el trono de su padre David;"
-     },
-     {
-      "n": "33",
-      "t": "y reinará en la casa de Jacob eternamente, y su reino no tendrá fin."
-     },
-     {
-      "n": "34",
-      "t": "Pero María dijo al Ángel: ¿Cómo ha de ser eso?, pues yo no conozco ni jamás conoceré varón alguno."
-     },
-     {
-      "n": "35",
-      "t": "El Ángel en respuesta le dijo: El Espíritu Santo descenderá sobre ti, y la virtud del Altísimo te cubrirá con su sombra o fecundará. Por cuya causa el fruto santo que de ti nacerá, será llamado Hijo de Dios."
-     },
-     {
-      "n": "36",
-      "t": "Y ahí tienes a tu parienta Elisabeth, que en su vejez ha concebido también un hijo: y la que se llamaba estéril, hoy cuenta ya el sexto mes;"
-     },
-     {
-      "n": "37",
-      "t": "porque para Dios nada es imposible."
-     },
-     {
-      "n": "38",
-      "t": "Entonces dijo María: He aquí la esclava del Señor, hágase en mí según tu palabra. Y en seguida el Ángel desapareciendo se retiró de su presencia."
+      "n": "45",
+      "t": "¡Oh bienaventurada tú que has creído!, porque se cumplirán sin falta las cosas que se te han dicho de parte del Señor."
      }
     ]
    }
   ],
-  "cita": "Lucas 1, 26-38",
-  "frase": "Una casa para Dios en un sí sencillo",
-  "titulo": "Una casa para Dios en un sí sencillo",
-  "reflexion": "Estamos a las puertas de la Navidad. Las calles se llenan de luces, los colegios cierran el año, las familias se preparan para reunirse y, en medio de tanto movimiento, la liturgia de este cuarto domingo de Adviento nos lleva a un lugar silencioso: una casa pobre de Nazareth donde una joven escucha a Dios. David quería construirle un templo al Señor; Dios, en cambio, prefirió hacerse una casa en el corazón disponible de María. Este domingo es una invitación a preparar esa misma casa en nosotros, con calma y con confianza.",
-  "secciones": [
-   {
-    "titulo": "Lectio: ¿qué dice el texto?",
-    "texto": "El rey David, ya en paz en su palacio de cedro, siente que no es justo que el Arca de Dios siga bajo una tienda, y quiere construirle una casa. Pero Dios le da la vuelta a la propuesta: no será David quien edifique una casa para el Señor, sino el Señor quien dará a David una casa, una descendencia y un reino estable para siempre. El salmo canta esa fidelidad que no se cansa.\n\nEn el evangelio, la promesa encuentra su cumplimiento de forma inesperada. El ángel Gabriel no va a Jerusalén ni al templo, sino a un pueblo pequeño de Galilea, a una joven desposada con José, de la casa de David. María se turba, pregunta con sencillez cómo será aquello, escucha que para Dios nada es imposible y responde: «He aquí la esclava del Señor, hágase en mí según tu palabra». San Pablo, en la segunda lectura, lo llama el misterio escondido durante siglos y ahora revelado a todos los pueblos."
-   },
-   {
-    "titulo": "Meditatio: ¿qué me dice a mí?",
-    "texto": "Muchas veces nos parecemos a David: queremos hacer grandes cosas para Dios, proyectos visibles, obras que se noten. No está mal, pero el evangelio nos recuerda que lo primero es dejar que Dios haga su obra en nosotros. María no organiza nada; se deja sorprender, pregunta con honestidad y se fía. Su sí no elimina la turbación, pero la pone en manos de Dios.\n\nDon Bosco vivió así. Su gran obra nació de un sueño que no entendía del todo a los nueve años, y de la presencia de María como Maestra que lo fue guiando «a su tiempo». Él repetía que todo lo había hecho Ella. Para quienes acompañamos a los jóvenes, esto es una buena noticia: no se trata de cargarlo todo sobre nuestros hombros, sino de ser casas abiertas donde Dios pueda entrar y, desde ahí, ofrecer a los muchachos un hogar donde se sientan acogidos, escuchados y queridos."
-   },
-   {
-    "titulo": "Oratio: ¿qué le digo a Dios?",
-    "texto": "Señor, Dios fiel, que prefieres habitar en corazones sencillos antes que en palacios de cedro: gracias por María, la joven de Nazareth que te dijo sí sin tenerlo todo claro. Cuando me turbe ante lo que me pides, dame su confianza para preguntar sin miedo y para fiarme de ti. Haz de mi vida, de mi comunidad y de nuestras casas salesianas un lugar donde tu Hijo pueda nacer y donde los jóvenes encuentren tu alegría. María Auxiliadora, enséñanos a decir: hágase en mí según tu palabra. Amén."
-   },
-   {
-    "titulo": "Contemplatio y actio: ¿a qué me compromete?",
-    "texto": "Antes de seguir con la agenda de estos días, vale la pena quedarse un momento en silencio, como María en su casa de Nazareth, y repetir despacio su respuesta: «hágase en mí». Contemplar no es huir de las tareas, sino mirarlas con los ojos de Dios.\n\nEsta semana, el compromiso puede ser muy concreto: preparar «la casa» para Jesús en algo pequeño y real. Reconciliarme con alguien antes de Navidad, dedicar tiempo sin prisa a un joven o a un familiar que está solo, o decir un sí generoso a un servicio que venía aplazando en la comunidad. Que la Navidad nos encuentre disponibles, alegres y con la puerta abierta."
-   }
-  ],
-  "preguntas": [
-   "¿En qué se parece mi manera de servir a Dios a la de David, que quería hacer cosas grandes para él? ¿Qué me enseña la respuesta del Señor?",
-   "¿Qué me turba hoy, como a María, ante lo que Dios parece pedirme? ¿Me atrevo a preguntarle con sencillez?",
-   "¿Qué significa para mí que «para Dios nada es imposible» en una situación concreta de mi vida o de mi comunidad?",
-   "¿Cómo podemos hacer de nuestra casa salesiana un hogar donde los jóvenes se sientan acogidos esta Navidad?",
-   "¿Qué sí concreto voy a dar esta semana para preparar la llegada de Jesús?"
-  ],
+  "cita": "Lucas 1, 39-45",
+  "frase": "Una visita que hace saltar de alegría",
+  "titulo": "Una visita que hace saltar de alegría",
+  "reflexion": "A cuatro días de la Navidad, el Evangelio nos muestra a María de camino. Acaba de recibir la noticia más grande de su vida y, en lugar de encerrarse a cuidarla, sale deprisa hacia la montaña para estar junto a su pariente Isabel. Lleva a Jesús dentro de sí, y lo primero que hace con ese regalo es ponerlo al servicio de otra. El Cantar de los Cantares lo dice con imágenes de primavera: «Levántate y vente». Dios no espera a que todo esté en orden; viene saltando por los montes y nos invita a salir.\n\nEl encuentro de las dos mujeres está lleno de alegría: el niño salta en el vientre de Isabel y ella, llena del Espíritu Santo, bendice a María por haber creído. Don Bosco entendió bien esta lógica. Decía que no basta con amar a los jóvenes: es necesario que ellos se sientan amados. Por eso salía a buscarlos en las calles, los talleres y las plazas de Turín, y su sola presencia despertaba confianza. La asistencia salesiana es eso: una visita que no vigila ni juzga, sino que acompaña y hace nacer la alegría en el otro.\n\nEn estos días de preparativos, prisas y compras, María nos enseña a darle otro sentido a la prisa: la prisa de ir hacia quien nos necesita. Quizá en casa, en el colegio, en la parroquia o en el oratorio hay alguien que espera una palabra amable, una llamada o un rato de compañía. Hoy, antes de que termine el día, haz una visita concreta, en persona o por teléfono, a alguien que esté solo o pasando un momento difícil, y lleva contigo la alegría sencilla de quien sabe que Dios está cerca.",
   "horas": {
    "tiempo": "TIEMPO DE ADVIENTO",
-   "dia": "DOMINGO DE LA SEMANA IV",
+   "dia": "LUNES DE LA SEMANA IV",
    "propio": "Del Propio del día - Salterio IV",
    "celebracion": "",
    "grado": ""
   },
   "nota": "Reflexión preparada con apoyo de IA para Salesianos COM.",
   "generadoPor": "tarea-evangelio",
-  "updatedAt": "2026-12-20T09:22:55Z",
-  "id": "2026-12-20"
+  "updatedAt": "2026-12-21T09:22:17Z",
+  "id": "2026-12-21"
  }
 ]
