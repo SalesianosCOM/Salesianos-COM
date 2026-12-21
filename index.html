@@ -691,10 +691,10 @@ const SCHEMAS = {
     {k:"descripcion",l:"Descripción",type:"textarea"},
     {k:"cancelada",l:"Actividad cancelada",type:"check"}
   ]},
-  sgi: { title:"Sistema de Gestión", single:"archivo", fields:[
+  sgi: { title:"Documentos inspectoriales", single:"archivo", fields:[
     {k:"codigo",l:"Código",hint:"Ej.: F-COM-001 o P-CAL-003."},
     {k:"nombre",l:"Nombre del archivo",req:true},
-    {k:"proceso",l:"Proceso o carpeta",type:"select",opts:PROCESOS_SGI},
+    {k:"proceso",l:"Proceso (solo gestión de calidad)",type:"select",opts:PROCESOS_SGI},
     {k:"version",l:"Versión"},
     {k:"fecha",l:"Fecha de vigencia",type:"date"},
     {k:"descripcion",l:"Descripción o uso",type:"textarea"},
@@ -743,9 +743,9 @@ const NAV = [
   {g:"Congregación", items:[["consejo","Consejo General","globe"],["oracion","Unidos en oración","candle"],["oraciones","Oraciones","cross"],["santidad","Calendario de santidad","star"]]},
   {g:"Directorios", items:[["salesianos","Salesianos","sdb"],["colaboradores","Colaboradores","colab"],["obras","Directorio de obras","phone"],["familia","Familia Salesiana","sdb"]]},
   {g:"Comunicación", items:[["infocom","InfoCom","news"],["boletin","Boletín Salesiano","news"],["evangelio","Evangelio del día","book"],["ans","Noticias ANS","globe"]]},
-  {g:"Institucional", items:[["vexcom","VEX COM","folder"],["sgi","Sistema de Gestión","folder"]]}
+  {g:"Institucional", items:[["vexcom","VEX COM","folder"],["sgi","Documentos inspectoriales","folder"]]}
 ];
-const VIEW_TITLES = {inicio:"Inicio",vexcom:"VEX COM",comunidades:"Comunidades 2027",mapa:"Mapa de obras salesianas",cronograma:"Cronograma",cumpleanos:"Cumpleaños de los salesianos",salesianos:"Salesianos",colaboradores:"Colaboradores",obras:"Directorio telefónico de obras",infocom:"InfoCom",boletin:"Boletín Salesiano",evangelio:"Evangelio del día",ans:"Noticias salesianas del mundo · ANS",admin:"Administración",consejo:"Consejo General",oracion:"Unidos en oración",oraciones:"Oraciones salesianas",santidad:"Calendario de santidad salesiana",sgi:"Sistema de Gestión",familia:"Familia Salesiana"};
+const VIEW_TITLES = {inicio:"Inicio",vexcom:"VEX COM",comunidades:"Comunidades 2027",mapa:"Mapa de obras salesianas",cronograma:"Cronograma",cumpleanos:"Cumpleaños de los salesianos",salesianos:"Salesianos",colaboradores:"Colaboradores",obras:"Directorio telefónico de obras",infocom:"InfoCom",boletin:"Boletín Salesiano",evangelio:"Evangelio del día",ans:"Noticias salesianas del mundo · ANS",admin:"Administración",consejo:"Consejo General",oracion:"Unidos en oración",oraciones:"Oraciones salesianas",santidad:"Calendario de santidad salesiana",sgi:"Documentos inspectoriales",familia:"Familia Salesiana"};
 
 function lsArr(k){ const v=ls(k,""); if(Array.isArray(v)) return v.filter(x=>typeof x==="string"); return v&&typeof v==="string"?[v]:[]; }
 const S = {
@@ -969,7 +969,7 @@ function computeAlerts(){
       items.push({key:"new:"+a.id,kind:"Nueva actividad",text:`${a.titulo} · ${fmtLong(a.fecha)}. Suscríbete para recibir recordatorios.`,when:a.fecha,view:"cronograma"});
     }
   }
-  for(const d of S.data.sgi){ if(d.updatedAt && d.updatedAt>S.prevVisit) items.push({key:`sgi:${d.id}:${d.updatedAt}`,kind:"Sistema de Gestión",text:`${d.createdAt===d.updatedAt?"Nuevo":"Actualizado"} ${d.tipo==="formato"?"formato":"documento"}: ${d.codigo?d.codigo+" · ":""}${d.nombre}${d.version?" (v. "+d.version+")":""}`,view:"sgi"}); }
+  for(const d of S.data.sgi){ if(d.updatedAt && d.updatedAt>S.prevVisit) items.push({key:`sgi:${d.id}:${d.updatedAt}`,kind:"Documentos inspectoriales",text:`${d.createdAt===d.updatedAt?"Nuevo":"Actualizado"} ${d.tipo==="formato"?"formato":"documento"}: ${d.codigo?d.codigo+" · ":""}${d.nombre}${d.version?" (v. "+d.version+")":""}`,view:"sgi"}); }
   for(const b of S.data.boletines){
     if(b.createdAt && b.createdAt>S.prevVisit) items.push({key:"bol:"+b.id,kind:b.tipo==="infocom"?"InfoCom":"Boletín Salesiano",text:`Nueva edición: ${b.titulo}`,view:b.tipo==="infocom"?"infocom":"boletin"});
   }
@@ -1800,25 +1800,28 @@ VIEWS.oracion = function(){
   return html+`<section style="display:flex;flex-direction:column;gap:12px"><h2>Necrologio del año</h2><div class="months">${order.map(m=>`<div class="month ${m===cm?"now":""}"><h3><span>${MESES[m]}</span><span class="count">${byMonth[m].length}</span></h3>${byMonth[m].length?byMonth[m].map(p=>`<div class="bd ${m===cm&&p.an.d===cd?"is-today":""}"><span class="day">${p.an.d}</span><span>${esc(p.nombre)} ${p.an.y?`<span class="muted mono" style="font-size:.8rem">†${p.an.y}</span>`:""}</span></div>`).join(""):'<span class="hint">Sin aniversarios</span>'}</div>`).join("")}</div></section>`;
 };
 
-/* sistema de gestión */
+/* documentos inspectoriales */
 VIEWS.sgi = function(){
-  const tab=S.f.sgi||"formato", lbl=tab==="formato"?"formatos":"documentos";
-  const all=S.data.sgi.filter(d=>(d.tipo||"documento")===tab);
-  const counts={formato:S.data.sgi.filter(d=>d.tipo==="formato").length,documento:S.data.sgi.filter(d=>d.tipo!=="formato").length};
-  const sel=`<select class="input" id="f_proc" data-filter="proc" aria-label="Proceso"><option value="">Todos los procesos</option>${PROCESOS_SGI.map(g=>`<option ${S.f.proc===g?"selected":""}>${g}</option>`).join("")}</select>`;
-  let html=`<div class="sgi-tabs">${[["formato","Formatos","Plantillas para diligenciar: actas, registros, solicitudes."],["documento","Documentos","Manuales, procedimientos, políticas e instructivos."]].map(([k,l,d])=>`<button class="sgi-folder" data-act="sgiTab" data-v="${k}" aria-pressed="${tab===k}">${svg("folder")}<span><b>${l}</b><small>${d}</small></span><span class="count">${counts[k]}</span></button>`).join("")}</div>
-  <div class="toolbar"><div class="grow"><input class="search" id="s_sgi" data-search="sgi" placeholder="Buscar por código, nombre o proceso" value="${esc(S.q.sgi||"")}" aria-label="Buscar"></div>${sel}</div>
-  ${isAdmin()?`<div class="toolbar"><button class="btn primary" data-act="new" data-col="sgi" data-tipo="${tab}">Agregar ${tab==="formato"?"formato":"documento"}</button><span class="hint">Los formatos en Word o Excel se agregan con su enlace de SharePoint u OneDrive; los PDF se pueden subir directamente.</span></div>`:""}`;
+  const FOLD=[["calidad","Documentos y formatos de gestión de calidad","Formatos, manuales, procedimientos y políticas del sistema de calidad."],["inspectorial","Documentos inspectoriales","Proyectos, directorios y orientaciones de la Inspectoría."],["congregacional","Documentos congregacionales","Constituciones, aguinaldos y documentos de la Congregación."],["pastoral","Documentos de pastoral","Abre la carpeta de Pastoral en OneDrive.","https://piasociedadsalesianos-my.sharepoint.com/personal/recursoscom_salesianos_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Frecursoscom%5Fsalesianos%5Fedu%5Fco%2FDocuments%2FRecursos%20COM%2FPastoral&viewid=76d5308a%2D1701%2D4f97%2Da6ed%2D49f6c98a3adb&ga=1"]];
+  const kindOf=d=>(["inspectorial","congregacional","pastoral"].includes(d.tipo)?d.tipo:"calidad");
+  const tab=FOLD.some(f=>f[0]===S.f.sgi&&!f[3])?S.f.sgi:"calidad", cal=tab==="calidad";
+  const all=S.data.sgi.filter(d=>kindOf(d)===tab);
+  const counts={}; FOLD.forEach(([k])=>counts[k]=S.data.sgi.filter(d=>kindOf(d)===k).length);
+  const sel=cal?`<select class="input" id="f_proc" data-filter="proc" aria-label="Proceso"><option value="">Todos los procesos</option>${PROCESOS_SGI.map(g=>`<option ${S.f.proc===g?"selected":""}>${g}</option>`).join("")}</select>`:"";
+  let html=`<div class="sgi-tabs">${FOLD.map(([k,l,d,u])=>u?`<a class="sgi-folder" href="${esc(u)}" target="_blank" rel="noopener">${svg("folder")}<span><b>${l}</b><small>${d}</small></span><span class="count" aria-hidden="true">↗</span></a>`:`<button class="sgi-folder" data-act="sgiTab" data-v="${k}" aria-pressed="${tab===k}">${svg("folder")}<span><b>${l}</b><small>${d}</small></span><span class="count">${counts[k]}</span></button>`).join("")}</div>
+  <div class="toolbar"><div class="grow"><input class="search" id="s_sgi" data-search="sgi" placeholder="${cal?"Buscar por código, nombre o proceso":"Buscar por nombre o código"}" value="${esc(S.q.sgi||"")}" aria-label="Buscar"></div>${sel}</div>
+  ${isAdmin()?`<div class="toolbar">${cal?`<button class="btn primary" data-act="new" data-col="sgi" data-tipo="formato">Agregar formato</button><button class="btn" data-act="new" data-col="sgi" data-tipo="documento">Agregar documento</button>`:`<button class="btn primary" data-act="new" data-col="sgi" data-tipo="${tab}">Agregar documento</button>`}<span class="hint">Los archivos en Word o Excel se agregan con su enlace de SharePoint u OneDrive; los PDF se pueden subir directamente.</span></div>`:""}`;
   if(!S.loaded.sgi) return html+skel();
-  if(!all.length) return html+emptyBox(`Aún no hay ${lbl}`, isAdmin()?`Agrega el primero con su código, proceso y versión vigente.`:`El equipo de calidad publicará aquí los ${lbl} vigentes.`);
-  let arr=filterQ("sgi",all); if(S.f.proc) arr=arr.filter(d=>d.proceso===S.f.proc);
-  html+=`<p class="count">${arr.length} de ${all.length} ${lbl}</p>`;
-  if(!arr.length) return html+emptyBox("Sin resultados","Prueba con otro código o quita el filtro de proceso.");
-  const row=d=>`<div class="row sgi-row"><div class="doc-ico" aria-hidden="true">${esc(d.archivo&&!d.enlace?"PDF":(tab==="formato"?"F":"D"))}</div>
+  if(!all.length) return html+emptyBox("Aún no hay documentos en esta carpeta", isAdmin()?"Agrega el primero con su nombre y su enlace o PDF.":"Aquí se publicarán los documentos vigentes.");
+  let arr=filterQ("sgi",all); if(cal&&S.f.proc) arr=arr.filter(d=>d.proceso===S.f.proc);
+  html+=`<p class="count">${arr.length} de ${all.length} documentos</p>`;
+  if(!arr.length) return html+emptyBox("Sin resultados",cal?"Prueba con otro código o quita el filtro de proceso.":"Prueba con otra búsqueda.");
+  const row=d=>`<div class="row sgi-row"><div class="doc-ico" aria-hidden="true">${esc(d.archivo&&!d.enlace?"PDF":(d.tipo==="formato"?"F":"D"))}</div>
     <div style="min-width:0"><div class="name">${d.codigo?`<span class="mono code">${esc(d.codigo)}</span> `:""}${esc(d.nombre)}</div>${d.descripcion?`<div class="sub">${esc(d.descripcion)}</div>`:""}
-    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px">${d.version?`<span class="chip">Versión ${esc(d.version)}</span>`:""}${d.fecha?`<span class="chip">Vigente desde ${esc(fmtShort(d.fecha))}</span>`:""}${d.updatedAt&&d.updatedAt>S.prevVisit?'<span class="chip gold">Nuevo o actualizado</span>':""}</div></div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px">${cal&&d.tipo==="formato"?'<span class="chip">Formato</span>':""}${d.version?`<span class="chip">Versión ${esc(d.version)}</span>`:""}${d.fecha?`<span class="chip">Vigente desde ${esc(fmtShort(d.fecha))}</span>`:""}${d.updatedAt&&d.updatedAt>S.prevVisit?'<span class="chip gold">Nuevo o actualizado</span>':""}</div></div>
     <div class="row-actions">${d.enlace?`<a class="btn small primary" href="${esc(safeUrl(d.enlace))}" target="_blank" rel="noopener">Abrir</a>`:""}${d.archivo?`<a class="btn small ${d.enlace?"":"primary"}" href="${esc(blobSrc(d.archivo))}" target="_blank" rel="noopener">Ver PDF</a>`:""}${!d.enlace&&!d.archivo?'<span class="hint">Sin archivo</span>':""}</div>
     ${isAdmin()?`<div class="row-actions"><button class="btn small" data-act="edit" data-col="sgi" data-id="${esc(d.id)}">Editar</button><button class="btn small danger" data-act="del" data-col="sgi" data-id="${esc(d.id)}">Eliminar</button></div>`:"<div></div>"}</div>`;
+  if(!cal) return html+`<div class="dir">${arr.slice().sort((a,b)=>String(a.nombre||"").localeCompare(String(b.nombre||""),"es")).map(row).join("")}</div>`;
   return html+`<div class="dir">${grouped(arr,d=>d.proceso,PROCESOS_SGI,row)}</div>`;
 };
 
