@@ -1,131 +1,131 @@
 [
  {
-  "fecha": "2026-12-22",
-  "dia": "Martes de la IV semana de Adviento (feria mayor, 22 de diciembre)",
+  "fecha": "2026-12-23",
+  "dia": "Miércoles de la IV semana de Adviento (Feria mayor, 23 de diciembre)",
   "tipo": "diaria",
   "lecturas": [
    {
     "tipo": "Primera lectura",
-    "cita": "1 Samuel 1, 24-28",
-    "texto": [
-     {
-      "n": "24",
-      "t": "Y destetado, llevóle consigo, con tres becerros, y tres modios de harina, y un cántaro de vino a la Casa del Señor en Silo. El niño era todavía pequeñito."
-     },
-     {
-      "n": "25",
-      "t": "Y sacrificaron un becerro; y presentaron el niño a Helí,"
-     },
-     {
-      "n": "26",
-      "t": "diciendo Anna: Óyeme, señor mío, por vida tuya: Yo soy, mi señor, aquella mujer que estuve aquí orando al Señor delante de ti."
-     },
-     {
-      "n": "27",
-      "t": "Por este niño oré, y el Señor otorgóme la súplica que le hice."
-     },
-     {
-      "n": "28",
-      "t": "Por tanto, se lo tengo ofrecido, a fin de que le sirva mientras viva. Con esto, adoraron allí al Señor; y Anna, estando orando, prorumpió en este cántico:"
-     }
-    ]
-   },
-   {
-    "tipo": "Salmo",
-    "cita": "1 Samuel 2, 1. 4-5. 6-7. 8abcd",
+    "cita": "Malaquías 3, 1-4. 23-24",
     "texto": [
      {
       "n": "1",
+      "t": "He aquí que yo envío mi Ángel, el cual preparará el camino delante de mí. Y luego vendrá a su templo el Dominador a quien buscáis vosotros, y el Ángel del Testamento de vosotros tan deseado. Vedle ahí que viene, dice el Señor de los ejércitos."
+     },
+     {
+      "n": "2",
+      "t": "¿Y quién podrá pensar en lo que sucederá el día de su venida? ¿Y quién podrá pararse a mirarle? Porque él será como un fuego que derrite, y como la yerba jabonera de los bataneros."
+     },
+     {
+      "n": "3",
       "t": "[…]"
      },
      {
       "n": "4",
-      "t": "Quebróse el arco o la fortaleza de los fuertes, y los flacos han sido revestidos de vigor."
+      "t": "Y entonces será grato al Señor el sacrificio de Judá y de Jerusalem, como en los siglos primeros y tiempos antiguos."
      },
      {
-      "n": "5",
-      "t": "Los que estaban antes colmados de bienes, se han alquilado por un pedazo de pan; y los que se hallaban acosados de la hambre han sido plenamente saciados. La que era estéril ha venido a ser madre de muchos hijos: y la que estaba rodeada de ellos, perdió todos sus bríos."
+      "n": "23",
+      "t": "He aquí que yo os enviaré el Profeta Elías, antes que venga el día grande y tremendo del Señor."
      },
      {
-      "n": "6",
-      "t": "Porque el Señor es el que da la muerte y da la vida: el que conduce al sepulcro y libra de él."
-     },
-     {
-      "n": "7",
-      "t": "El Señor el que empobrece y enriquece: el que abate y ensalza."
-     },
-     {
-      "n": "8abcd",
-      "t": "Levanta del polvo al mendigo, y del estiércol ensalza al pobre, para que se siente entre los príncipes, y ocupe un trono de gloria."
+      "n": "24",
+      "t": "Y él reunirá el corazón de los padres con el de los hijos, y el de los hijos con el de sus padres; a fin de que yo en viniendo no hiera la tierra con anathema."
      }
     ],
     "aviso": "Faltan versículos en la fuente digital de esta traducción."
    },
    {
-    "tipo": "Evangelio",
-    "cita": "Lucas 1, 46-56",
+    "tipo": "Salmo",
+    "cita": "Salmo 24, 4-5ab. 8-9. 10 y 14",
     "texto": [
      {
-      "n": "46",
-      "t": "Entonces María dijo: Mi alma glorifica al Señor,"
+      "n": "4",
+      "t": "Muéstrame, oh Señor, tus caminos, y enséñame tus senderos."
      },
      {
-      "n": "47",
-      "t": "y mi espíritu está trasportado de gozo en el Dios salvador mío."
+      "n": "5ab",
+      "t": "Encamíname según tu verdad, e instrúyeme; pues tú eres el Dios Salvador mío."
      },
      {
-      "n": "48",
-      "t": "Porque ha puesto los ojos en la bajeza de su esclava: por tanto ya desde ahora me llamarán bienaventurada todas las generaciones."
+      "n": "8",
+      "t": "El Señor es bondadoso y justo: por lo mismo dirigirá a los pecadores por el camino que deben seguir."
      },
      {
-      "n": "49",
-      "t": "Porque ha hecho en mí cosas grandes aquel que es todopoderoso, cuyo nombre es santo,"
+      "n": "9",
+      "t": "Dirigirá a los humildes por la vía de justicia: enseñará sus caminos a los apacibles."
      },
      {
-      "n": "50",
-      "t": "y cuya misericordia se derrama de generación en generación sobre los que le temen."
+      "n": "10",
+      "t": "Todos los caminos del Señor son misericordia y verdad para los que buscan su santa alianza y sus mandamientos."
      },
      {
-      "n": "51",
-      "t": "Hizo alarde del poder de su brazo: deshizo las miras del corazón de los soberbios."
+      "n": "14",
+      "t": "El Señor es firme apoyo de los que le temen, y a ellos revela sus secretos o misterios."
+     }
+    ]
+   },
+   {
+    "tipo": "Evangelio",
+    "cita": "Lucas 1, 57-66",
+    "texto": [
+     {
+      "n": "57",
+      "t": "Entretanto le llegó a Elisabeth el tiempo de su alumbramiento, y dio a luz un hijo."
      },
      {
-      "n": "52",
-      "t": "Derribó del solio a los poderosos, y ensalzó a los humildes."
+      "n": "58",
+      "t": "Supieron sus vecinos y parientes la gran misericordia que Dios le había hecho, y se congratulaban con ella."
      },
      {
-      "n": "53",
-      "t": "Colmó de bienes a los hambrientos: y a los ricos los despidió sin nada."
+      "n": "59",
+      "t": "El día octavo vinieron a la circuncisión del niño, y llamábanle Zacharías, del nombre de su padre."
      },
      {
-      "n": "54",
-      "t": "Acordándose de su misericordia, acogió a Israel su siervo,"
+      "n": "60",
+      "t": "Pero su madre, oponiéndose, dijo: No por cierto, sino que se ha de llamar Juan."
      },
      {
-      "n": "55",
-      "t": "según la promesa que hizo a nuestros padres, a Abraham y a su descendencia por los siglos de los siglos."
+      "n": "61",
+      "t": "Dijéronle: ¿No ves que nadie hay en tu familia que tenga ese nombre?"
      },
      {
-      "n": "56",
-      "t": "Y detúvose María con Elisabeth cosa de tres meses: y después se volvió a su casa."
+      "n": "62",
+      "t": "Al mismo tiempo preguntaban por señas al padre del niño cómo quería que se le llamase."
+     },
+     {
+      "n": "63",
+      "t": "Y él pidiendo la tablilla o recado de escribir, escribió así: Juan es su nombre. Lo que llenó a todos de admiración."
+     },
+     {
+      "n": "64",
+      "t": "Y al mismo tiempo recobró el habla, y usó de la lengua, y empezó a bendecir a Dios."
+     },
+     {
+      "n": "65",
+      "t": "Con lo que un santo temor se apoderó de todas las gentes comarcanas: y divulgáronse todos estos sucesos por todo el país de las montañas de Judea."
+     },
+     {
+      "n": "66",
+      "t": "Y cuantos los oían, los meditaban en su corazón, diciéndose unos a otros: ¿Quién pensáis ha de ser este niño? Porque verdaderamente la mano del Señor estaba con él."
      }
     ]
    }
   ],
-  "cita": "Lucas 1, 46-56",
-  "frase": "Un canto que nace de la gratitud",
-  "titulo": "Un canto que nace de la gratitud",
-  "reflexion": "A tres días de la Navidad, la liturgia pone en labios de María el Magníficat. No es un discurso preparado ni una teoría sobre Dios: es la alegría de una joven que se descubre mirada con cariño. Unos siglos antes, Ana había subido al templo de Silo con su hijo Samuel para devolver a Dios lo que de Él había recibido. Las dos mujeres se parecen: reconocen el don, lo agradecen y lo entregan. Y las dos cantan que el Señor levanta al pequeño, sacia al que tiene hambre y no se deja impresionar por el poder ni por las apariencias.\n\nDon Bosco aprendió de su madre, Mamá Margarita, a leer la vida con esta misma mirada. En el oratorio de Valdocco, los muchachos que nadie quería —aprendices explotados, chicos de la calle, jóvenes recién salidos de la cárcel— eran para él los preferidos de Dios. El Sistema Preventivo es, en el fondo, un Magníficat hecho pedagogía: creer que en cada joven hay un bien escondido que espera ser despertado, y acompañarlo con razón, religión y amabilidad hasta que pueda decir también él: «el Señor ha hecho en mí cosas grandes». La alegría salesiana no es ruido ni simple buen humor; es la gratitud de quien sabe que su vida está en buenas manos.\n\nEn estos días de prisa, compras y cierre de año, es fácil que el corazón se llene de cosas y se vacíe de gratitud. María nos enseña a hacer una pausa y a nombrar lo recibido. Hoy, antes de acostarte, escribe o di en voz alta tres «cosas grandes» que Dios ha hecho en tu vida este año, y piensa en un joven o en una persona sencilla a quien puedas hacer sentir, con un gesto concreto, que también es mirada con amor.",
+  "cita": "Lucas 1, 57-66",
+  "frase": "¿Quién ha de ser este niño?",
+  "titulo": "¿Quién ha de ser este niño?",
+  "reflexion": "En casa de Zacarías e Isabel todos daban por hecho cómo se llamaría el niño: como su padre, como siempre se había hecho. Pero Isabel dice que no, y Zacarías, que llevaba meses en silencio, lo confirma por escrito: «Juan es su nombre». Ese nombre, que significa «Dios es misericordioso», no sale de la costumbre familiar, sino del regalo que Dios ha hecho. Y en el mismo momento en que Zacarías obedece, se le suelta la lengua, y lo primero que hace con ella es bendecir.\n\nLos vecinos se quedan con una pregunta que vale la pena guardar: «¿Quién ha de ser este niño?». Es la pregunta que Don Bosco se hacía ante cada muchacho que llegaba a Valdocco. No miraba lo que el barrio decía de él, sino lo que Dios podía hacer en su vida. Nosotros, en cambio, a veces les ponemos a los jóvenes nombres viejos: «el problemático», «el que no rinde», «el de siempre». El Sistema Preventivo empieza justamente aquí: creer que en cada uno hay un punto accesible al bien y acompañarlo con paciencia, razón y cariño. Malaquías anuncia a un mensajero que vendrá a reconciliar el corazón de los padres con el de los hijos; esa es también la tarea de toda casa salesiana.\n\nA dos días de la Navidad, el silencio de Zacarías nos enseña a callar un poco para escuchar, y a hablar luego solo para bendecir. Hoy elige a una persona, un joven de tu grupo, un compañero de trabajo o alguien de tu comunidad, a quien quizá tengas encasillado. Dile una palabra concreta que reconozca algo bueno que Dios está haciendo en él, y por la noche reza por su nombre.",
   "horas": {
    "tiempo": "TIEMPO DE ADVIENTO",
-   "dia": "MARTES DE LA SEMANA IV",
+   "dia": "MIÉRCOLES DE LA SEMANA IV",
    "propio": "Del Propio del día - Salterio IV",
    "celebracion": "",
    "grado": ""
   },
   "nota": "Reflexión preparada con apoyo de IA para Salesianos COM.",
   "generadoPor": "tarea-evangelio",
-  "updatedAt": "2026-12-22T09:22:29Z",
-  "id": "2026-12-22"
+  "updatedAt": "2026-12-23T09:22:36Z",
+  "id": "2026-12-23"
  }
 ]
