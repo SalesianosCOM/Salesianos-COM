@@ -1,131 +1,172 @@
 [
  {
-  "fecha": "2026-12-23",
-  "dia": "Miércoles de la IV semana de Adviento (Feria mayor, 23 de diciembre)",
+  "fecha": "2026-12-24",
+  "dia": "Natividad del Señor (Misa de Nochebuena)",
   "tipo": "diaria",
   "lecturas": [
    {
     "tipo": "Primera lectura",
-    "cita": "Malaquías 3, 1-4. 23-24",
+    "cita": "Isaías 9, 1-6",
     "texto": [
      {
-      "n": "1",
-      "t": "He aquí que yo envío mi Ángel, el cual preparará el camino delante de mí. Y luego vendrá a su templo el Dominador a quien buscáis vosotros, y el Ángel del Testamento de vosotros tan deseado. Vedle ahí que viene, dice el Señor de los ejércitos."
-     },
-     {
       "n": "2",
-      "t": "¿Y quién podrá pensar en lo que sucederá el día de su venida? ¿Y quién podrá pararse a mirarle? Porque él será como un fuego que derrite, y como la yerba jabonera de los bataneros."
+      "t": "El pueblo que andaba entre tinieblas vio una gran luz: amaneció el día a los que moraban en la sombría región de la muerte."
      },
      {
       "n": "3",
-      "t": "[…]"
+      "t": "Multiplicaste la nación; mas no aumentaste la alegría. Sin embargo alegrarse han algún día delante de ti, como los que se alegran en la siega, o como se huelgan los vencedores con el botín que cogieron, al repartirse los despojos."
      },
      {
       "n": "4",
-      "t": "Y entonces será grato al Señor el sacrificio de Judá y de Jerusalem, como en los siglos primeros y tiempos antiguos."
+      "t": "Porque su pesado yugo y la vara que hería sus espaldas, y el bastón de su exactor o tirano, tú los hiciste pedazos, como en la jornada de Madián."
      },
      {
-      "n": "23",
-      "t": "He aquí que yo os enviaré el Profeta Elías, antes que venga el día grande y tremendo del Señor."
+      "n": "5",
+      "t": "Porque todo despojo hecho con violencia y tumulto, y los vestidos manchados de sangre serán quemados y hechos pábulo del fuego."
      },
      {
-      "n": "24",
-      "t": "Y él reunirá el corazón de los padres con el de los hijos, y el de los hijos con el de sus padres; a fin de que yo en viniendo no hiera la tierra con anathema."
+      "n": "6",
+      "t": "Ahora que ha nacido un PARVULITO para nosotros, y se nos ha dado un hijo, el cual lleva sobre sus hombros el principado, o la divisa del rey, y tendrá por nombre el Admirable, el Consejero, Dios, el Fuerte, el Padre del siglo venidero, el Príncipe de paz."
+     },
+     {
+      "n": "7",
+      "t": "Su imperio será amplificado, y la paz no tendrá fin: sentaráse sobre el solio de David, y poseerá su reino para afianzarle y consolidarle haciendo reinar la equidad y la justicia desde ahora, y para siempre. El celo del Señor de los ejércitos es el que hará estas cosas."
      }
-    ],
-    "aviso": "Faltan versículos en la fuente digital de esta traducción."
+    ]
    },
    {
     "tipo": "Salmo",
-    "cita": "Salmo 24, 4-5ab. 8-9. 10 y 14",
+    "cita": "Salmo 95, 1-2a. 2b-3. 11-12. 13",
     "texto": [
      {
-      "n": "4",
-      "t": "Muéstrame, oh Señor, tus caminos, y enséñame tus senderos."
+      "n": "1",
+      "t": "Cantad al Señor un cántico nuevo: regiones todas de la tierra, cantad al Señor."
      },
      {
-      "n": "5ab",
-      "t": "Encamíname según tu verdad, e instrúyeme; pues tú eres el Dios Salvador mío."
+      "n": "2a",
+      "t": "Cantad al Señor, y bendecid su Nombre:"
      },
      {
-      "n": "8",
-      "t": "El Señor es bondadoso y justo: por lo mismo dirigirá a los pecadores por el camino que deben seguir."
+      "n": "2b",
+      "t": "anunciad todos los días la salvación que de él viene."
      },
      {
-      "n": "9",
-      "t": "Dirigirá a los humildes por la vía de justicia: enseñará sus caminos a los apacibles."
+      "n": "3",
+      "t": "Predicad entre las naciones su gloria, y sus maravillas en todos los pueblos."
      },
      {
-      "n": "10",
-      "t": "Todos los caminos del Señor son misericordia y verdad para los que buscan su santa alianza y sus mandamientos."
+      "n": "11",
+      "t": "Alégrense los cielos, y salte de gozo la tierra, conmuévase el mar, y cuanto en sí contiene."
+     },
+     {
+      "n": "12",
+      "t": "Muestren su júbilo los campos, y todas las cosas que hay en ellos. Los árboles todos de las selvas manifiesten su alborozo"
+     },
+     {
+      "n": "13",
+      "t": "a la vista del Señor, porque viene: viene, sí, a gobernar la tierra. Gobernará la redondez de la tierra con justicia: gobernará a los pueblos con su verdad."
+     }
+    ]
+   },
+   {
+    "tipo": "Segunda lectura",
+    "cita": "Tito 2, 11-14",
+    "texto": [
+     {
+      "n": "11",
+      "t": "Porque la gracia del Dios Salvador nuestro ha iluminado a todos los hombres,"
+     },
+     {
+      "n": "12",
+      "t": "enseñándonos, que renunciando a la impiedad, y a las pasiones mundanas, vivamos sobria, justa y religiosamente en este siglo,"
+     },
+     {
+      "n": "13",
+      "t": "aguardando la bienaventuranza esperada, y la venida gloriosa del gran Dios, y Salvador nuestro Jesu-Christo,"
      },
      {
       "n": "14",
-      "t": "El Señor es firme apoyo de los que le temen, y a ellos revela sus secretos o misterios."
+      "t": "el cual se dio a sí mismo por nosotros, para redimirnos de todo pecado, purificarnos, y hacer de nosotros un pueblo particularmente consagrado a su servicio, y fervoroso en el bien obrar."
      }
     ]
    },
    {
     "tipo": "Evangelio",
-    "cita": "Lucas 1, 57-66",
+    "cita": "Lucas 2, 1-14",
     "texto": [
      {
-      "n": "57",
-      "t": "Entretanto le llegó a Elisabeth el tiempo de su alumbramiento, y dio a luz un hijo."
+      "n": "1",
+      "t": "Por aquellos días se promulgó un edicto de César Augusto, mandando empadronar a todo el mundo."
      },
      {
-      "n": "58",
-      "t": "Supieron sus vecinos y parientes la gran misericordia que Dios le había hecho, y se congratulaban con ella."
+      "n": "2",
+      "t": "Este fue el primer empadronamiento hecho por Cyrino, que después fue gobernador de la Syria."
      },
      {
-      "n": "59",
-      "t": "El día octavo vinieron a la circuncisión del niño, y llamábanle Zacharías, del nombre de su padre."
+      "n": "3",
+      "t": "Y todos iban a empadronarse, cada cual a la ciudad de su estirpe."
      },
      {
-      "n": "60",
-      "t": "Pero su madre, oponiéndose, dijo: No por cierto, sino que se ha de llamar Juan."
+      "n": "4",
+      "t": "Joseph pues, como era de la casa y familia de David, vino desde Nazareth, ciudad de Galilea, a la ciudad de David llamada Bethlehem, en Judea,"
      },
      {
-      "n": "61",
-      "t": "Dijéronle: ¿No ves que nadie hay en tu familia que tenga ese nombre?"
+      "n": "5",
+      "t": "para empadronarse con María su esposa, la cual estaba en cinta."
      },
      {
-      "n": "62",
-      "t": "Al mismo tiempo preguntaban por señas al padre del niño cómo quería que se le llamase."
+      "n": "6",
+      "t": "Y sucedió que hallándose allí, le llegó la hora del parto."
      },
      {
-      "n": "63",
-      "t": "Y él pidiendo la tablilla o recado de escribir, escribió así: Juan es su nombre. Lo que llenó a todos de admiración."
+      "n": "7",
+      "t": "Y parió a su Hijo primogénito, y envolvióle en pañales, y recostóle en un pesebre: porque no hubo lugar para ellos en el mesón."
      },
      {
-      "n": "64",
-      "t": "Y al mismo tiempo recobró el habla, y usó de la lengua, y empezó a bendecir a Dios."
+      "n": "8",
+      "t": "Estaban velando en aquellos contornos unos pastores, y haciendo centinela de noche sobre su grey,"
      },
      {
-      "n": "65",
-      "t": "Con lo que un santo temor se apoderó de todas las gentes comarcanas: y divulgáronse todos estos sucesos por todo el país de las montañas de Judea."
+      "n": "9",
+      "t": "cuando de improviso un Ángel del Señor apareció junto a ellos, y cercólos con su resplandor una luz divina, lo cual los llenó de sumo temor."
      },
      {
-      "n": "66",
-      "t": "Y cuantos los oían, los meditaban en su corazón, diciéndose unos a otros: ¿Quién pensáis ha de ser este niño? Porque verdaderamente la mano del Señor estaba con él."
+      "n": "10",
+      "t": "Díjoles entonces el Ángel: No tenéis que temer: pues vengo a daros una nueva de grandísimo gozo para todo el pueblo:"
+     },
+     {
+      "n": "11",
+      "t": "y es, que hoy os ha nacido en la ciudad de David el Salvador, que es el Christo o Mesías, el Señor nuestro."
+     },
+     {
+      "n": "12",
+      "t": "Y sírvaos de seña, que hallaréis al niño envuelto en pañales, y reclinado en un pesebre."
+     },
+     {
+      "n": "13",
+      "t": "Al punto mismo se dejó ver con el Ángel un ejército numeroso de la milicia celestial, alabando a Dios, y diciendo:"
+     },
+     {
+      "n": "14",
+      "t": "Gloria a Dios en lo más alto de los cielos, y paz en la tierra a los hombres de buena voluntad."
      }
     ]
    }
   ],
-  "cita": "Lucas 1, 57-66",
-  "frase": "¿Quién ha de ser este niño?",
-  "titulo": "¿Quién ha de ser este niño?",
-  "reflexion": "En casa de Zacarías e Isabel todos daban por hecho cómo se llamaría el niño: como su padre, como siempre se había hecho. Pero Isabel dice que no, y Zacarías, que llevaba meses en silencio, lo confirma por escrito: «Juan es su nombre». Ese nombre, que significa «Dios es misericordioso», no sale de la costumbre familiar, sino del regalo que Dios ha hecho. Y en el mismo momento en que Zacarías obedece, se le suelta la lengua, y lo primero que hace con ella es bendecir.\n\nLos vecinos se quedan con una pregunta que vale la pena guardar: «¿Quién ha de ser este niño?». Es la pregunta que Don Bosco se hacía ante cada muchacho que llegaba a Valdocco. No miraba lo que el barrio decía de él, sino lo que Dios podía hacer en su vida. Nosotros, en cambio, a veces les ponemos a los jóvenes nombres viejos: «el problemático», «el que no rinde», «el de siempre». El Sistema Preventivo empieza justamente aquí: creer que en cada uno hay un punto accesible al bien y acompañarlo con paciencia, razón y cariño. Malaquías anuncia a un mensajero que vendrá a reconciliar el corazón de los padres con el de los hijos; esa es también la tarea de toda casa salesiana.\n\nA dos días de la Navidad, el silencio de Zacarías nos enseña a callar un poco para escuchar, y a hablar luego solo para bendecir. Hoy elige a una persona, un joven de tu grupo, un compañero de trabajo o alguien de tu comunidad, a quien quizá tengas encasillado. Dile una palabra concreta que reconozca algo bueno que Dios está haciendo en él, y por la noche reza por su nombre.",
+  "cita": "Lucas 2, 1-14",
+  "frase": "Un lugar para el Niño",
+  "titulo": "Un lugar para el Niño",
+  "reflexion": "Esta noche la Iglesia vuelve a Belén. Lucas cuenta el nacimiento de Jesús con una sobriedad que sorprende: un edicto imperial, un viaje largo, una mujer a punto de dar a luz y una frase que pesa como una puerta cerrada: \"no hubo lugar para ellos en el mesón\". El Hijo de Dios entra en la historia por el lado de los que no caben, y los primeros en saberlo no son los poderosos, sino unos pastores que velaban de noche sobre su rebaño. Isaías lo había anunciado: el pueblo que andaba entre tinieblas vio una gran luz.\n\nDon Bosco conoció bien lo que es no tener lugar. Durante años su oratorio anduvo errante, con muchachos que nadie quería recibir. Cuando por fin consiguió el cobertizo Pinardi, pobre y húmedo, lo recibió como un regalo de Dios, y allí comenzó una casa para jóvenes sin casa. El carisma salesiano nace, como la Navidad, en un lugar humilde donde alguien decide abrir la puerta. Eso es, en el fondo, el Sistema Preventivo: hacer sitio al joven antes de que la vida lo deje fuera, con razón, con fe y con un cariño que se note.\n\nLa señal que reciben los pastores es sencilla: un niño envuelto en pañales y reclinado en un pesebre. Dios no se impone; se deja encontrar en lo pequeño. La alegría de esta noche no depende de que todo salga perfecto, sino de que haya espacio para Él y para los demás. Hoy, entre los preparativos, haz un lugar concreto: invita a tu mesa o llama a alguien que pasa esta Navidad solo, y antes de la cena lee en familia o en comunidad el relato de Lucas, para que el \"No tenéis que temer\" del ángel resuene en tu casa.",
   "horas": {
    "tiempo": "TIEMPO DE ADVIENTO",
-   "dia": "MIÉRCOLES DE LA SEMANA IV",
+   "dia": "JUEVES DE LA SEMANA IV",
    "propio": "Del Propio del día - Salterio IV",
    "celebracion": "",
    "grado": ""
   },
   "nota": "Reflexión preparada con apoyo de IA para Salesianos COM.",
   "generadoPor": "tarea-evangelio",
-  "updatedAt": "2026-12-23T09:22:36Z",
-  "id": "2026-12-23"
+  "updatedAt": "2026-12-24T09:22:59Z",
+  "id": "2026-12-24"
  }
 ]
