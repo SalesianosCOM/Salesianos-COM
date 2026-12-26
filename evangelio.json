@@ -1,189 +1,127 @@
 [
  {
-  "fecha": "2026-12-25",
-  "dia": "Natividad del Señor",
+  "fecha": "2026-12-26",
+  "dia": "San Esteban, protomártir",
   "tipo": "diaria",
   "lecturas": [
    {
     "tipo": "Primera lectura",
-    "cita": "Isaías 52, 7-10",
+    "cita": "Hechos de los Apóstoles 6, 8-10; 7, 54-59",
     "texto": [
      {
-      "n": "7",
-      "t": "¡Oh cuán hermosos son los pies de aquel que sobre los montes de Israel anuncia y predica la paz!, ¡de aquel que anuncia la buena nueva, de aquel que pregona la salud, y dice ya a Sion: Reinará luego el Dios tuyo, y tú con él!"
-     },
-     {
-      "n": "8",
+      "n": "6,8",
       "t": "[…]"
      },
      {
       "n": "9",
-      "t": "Regocijaos y a una cantad alabanzas al Señor, oh desiertos de Jerusalem: pues ha consolado el Señor a su pueblo, ha rescatado a Jerusalem."
+      "t": "Levantáronse pues algunos de la sinagoga llamada de los Libertinos o Libertos, y de las sinagogas de los Cirenéos, de los Alejandrinos, de los Cilicianos y de los Asiáticos, y trabaron disputas con Esteban;"
      },
      {
       "n": "10",
-      "t": "Ha revelado el Señor a la vista de todas las naciones la gloria de su santo brazo, y todas las regiones del mundo verán al Salvador que envía nuestro Dios."
+      "t": "pero no podían contrarrestar a la sabiduría, y al Espíritu que hablaba en él."
+     },
+     {
+      "n": "7,54",
+      "t": "Al oír tales cosas, ardían en cólera sus corazones, y crujían los dientes contra él."
+     },
+     {
+      "n": "55",
+      "t": "Mas Esteban estando lleno del Espíritu Santo, y fijando los ojos en el cielo, vio la gloria de Dios, y a Jesús que estaba a la diestra de Dios."
+     },
+     {
+      "n": "56",
+      "t": "Y dijo: Estoy viendo ahora los cielos abiertos, y al Hijo del hombre sentado a la diestra de Dios."
+     },
+     {
+      "n": "57",
+      "t": "Entonces clamando ellos con gran gritería se taparon los oídos: y después todos a una arremetieron contra él."
+     },
+     {
+      "n": "58",
+      "t": "Y arrojándole fuera de la ciudad le apedrearon: y los testigos depositaron sus vestidos a los pies de un mancebo, que se llamaba Saulo."
+     },
+     {
+      "n": "59",
+      "t": "Y apedreaban a Esteban, el cual estaba orando, y diciendo: Señor Jesús, recibe mi espíritu."
      }
     ],
     "aviso": "Faltan versículos en la fuente digital de esta traducción."
    },
    {
     "tipo": "Salmo",
-    "cita": "Salmo 97, 1bcde. 2-3ab. 3cd-4. 5-6",
+    "cita": "Salmo 30, 3cd-4. 6 y 8ab. 16bc-17",
     "texto": [
-     {
-      "n": "1bcde",
-      "t": "Cantad al Señor un cántico nuevo; porque ha hecho maravillas. Su diestra misma, y su santo brazo han obrado su salvación."
-     },
-     {
-      "n": "2",
-      "t": "El Señor ha hecho conocer su Salvador: ha manifestado su justicia a los ojos de las naciones."
-     },
-     {
-      "n": "3ab",
-      "t": "Ha tenido presente su misericordia, y la verdad de sus promesas a favor de la casa de Israel."
-     },
      {
       "n": "3cd",
-      "t": "Todos los términos de la tierra han visto la salvación que nuestro Dios nos ha enviado."
+      "t": "Sé para mí un Dios tutelar, y un alcázar de refugio para ponerme en salvo."
      },
      {
       "n": "4",
-      "t": "Cantad pues festivos himnos a Dios todas las regiones de la tierra: cantad y saltad de alegría, y salmead."
-     },
-     {
-      "n": "5",
-      "t": "Salmead a gloria del Señor con la cítara, con la cítara y con voces armoniosas,"
+      "t": "Porque tú eres mi fortaleza y mi asilo; y por honra de tu Nombre me guiarás y sustentarás."
      },
      {
       "n": "6",
-      "t": "al eco de las trompetas de metal, y al sonido de bocinas. Mostrad vuestro alborozo en la presencia de este Rey, que es el Señor."
-     }
-    ]
-   },
-   {
-    "tipo": "Segunda lectura",
-    "cita": "Hebreos 1, 1-6",
-    "texto": [
-     {
-      "n": "1",
-      "t": "Dios, que en otro tiempo habló a nuestros padres en diferentes ocasiones, y de muchas maneras por los profetas,"
+      "t": "En tus manos encomiendo mi espíritu: tú me has redimido, oh Señor Dios de la verdad."
      },
      {
-      "n": "2",
-      "t": "nos ha hablado últimamente en estos días por medio de su Hijo Jesu-Christo, a quien constituyó heredero universal de todas las cosas, por quien crio también los siglos y cuanto ha existido en ellos."
+      "n": "8ab",
+      "t": "En tu misericordia me regocijaré, y saltaré de gozo."
      },
      {
-      "n": "3",
-      "t": "El cual, siendo como es el resplandor de su gloria, vivo retrato de su sustancia o persona, y sustentándolo y rigiéndolo todo con sola su poderosa palabra, después de habernos purificado de nuestros pecados, está sentado a la diestra de la majestad en lo más alto de los cielos;"
+      "n": "16bc",
+      "t": "Líbrame del poder de mis enemigos, y de aquellos que me persiguen."
      },
      {
-      "n": "4",
-      "t": "hecho tanto más superior y excelente que los ángeles, cuanto es más aventajado el nombre que recibió por herencia o naturaleza."
-     },
-     {
-      "n": "5",
-      "t": "Porque ¿a cuál de los ángeles dijo jamás: Hijo mío eres tú, yo te he engendrado hoy? Y asimismo: ¿Yo seré Padre suyo, y él será Hijo mío?"
-     },
-     {
-      "n": "6",
-      "t": "Y otra vez, al introducir a su Primogénito en el mundo, dice: Adórenle todos los ángeles de Dios."
+      "n": "17",
+      "t": "Derrama sobre tu siervo la luz de tu rostro: sálvame por tu misericordia."
      }
     ]
    },
    {
     "tipo": "Evangelio",
-    "cita": "Juan 1, 1-18",
+    "cita": "Mateo 10, 17-22",
     "texto": [
      {
-      "n": "1",
-      "t": "En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios."
-     },
-     {
-      "n": "2",
-      "t": "Él estaba en el principio en Dios."
-     },
-     {
-      "n": "3",
-      "t": "Por él fueron hechas todas las cosas: y sin él no se ha hecho cosa alguna de cuantas han sido hechas."
-     },
-     {
-      "n": "4",
-      "t": "En él estaba la vida, y la vida era la luz de los hombres."
-     },
-     {
-      "n": "5",
-      "t": "Y esta luz resplandece en medio de las tinieblas, y las tinieblas no la han recibido."
-     },
-     {
-      "n": "6",
-      "t": "Hubo un hombre enviado de Dios, que se llamaba Juan."
-     },
-     {
-      "n": "7",
-      "t": "Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen."
-     },
-     {
-      "n": "8",
-      "t": "No era él la luz, sino enviado para dar testimonio de aquel que era la luz."
-     },
-     {
-      "n": "9",
-      "t": "El Verbo era la luz verdadera, que en cuanto es de sí alumbra a todo hombre que viene a este mundo."
-     },
-     {
-      "n": "10",
-      "t": "En el mundo estaba, y el mundo fue por él hecho, y con todo el mundo no le conoció."
-     },
-     {
-      "n": "11",
-      "t": "Vino a su propia casa, y los suyos no le recibieron,"
-     },
-     {
-      "n": "12",
-      "t": "pero a todos los que le recibieron, que son los que creen en su nombre, dioles poder de llegar a ser hijos de Dios,"
-     },
-     {
-      "n": "13",
-      "t": "los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios por la gracia."
-     },
-     {
-      "n": "14",
-      "t": "Y para eso el Verbo se hizo carne, y habitó en medio de nosotros: y nosotros hemos visto su gloria, gloria cual el Unigénito debía recibir del Padre, lleno de gracia y de verdad."
-     },
-     {
-      "n": "15",
-      "t": "De él da testimonio Juan, y clama, diciendo: He aquí aquel de quien yo os decía: El que ha de venir después de mí, ha sido preferido a mí: por cuanto era antes que yo."
-     },
-     {
-      "n": "16",
-      "t": "De la plenitud de este hemos participado todos nosotros, y recibido una gracia por otra gracia."
-     },
-     {
       "n": "17",
-      "t": "Porque la Ley fue dada por Moysés, mas la gracia y la verdad fue traída por Jesu-Christo."
+      "t": "Recataos empero de los tales hombres. Pues os delatarán a los tribunales, y os azotarán en sus sinagogas;"
      },
      {
       "n": "18",
-      "t": "A Dios nadie le ha visto jamás: el Hijo unigénito, existente ab eterno en el seno del Padre, él mismo en persona es quien le ha hecho conocer a los hombres."
+      "t": "y por mi causa seréis conducidos ante los gobernadores y los reyes, para dar testimonio de mí a ellos, y a las naciones."
+     },
+     {
+      "n": "19",
+      "t": "Si bien cuando os hicieren comparecer, no os dé cuidado el cómo o lo que habéis de hablar: porque os será dado en aquella misma hora lo que hayáis de decir."
+     },
+     {
+      "n": "20",
+      "t": "Puesto que no sois vosotros quien habla entonces, sino el Espíritu de vuestro Padre, el cual habla por vosotros."
+     },
+     {
+      "n": "21",
+      "t": "Entonces un hermano entregará a su hermano a la muerte, y el padre al hijo: y los hijos se levantarán contra los padres, y los harán morir."
+     },
+     {
+      "n": "22",
+      "t": "Y vosotros vendréis a ser odiados de todos por causa de mi nombre: pero quien perseverare hasta el fin, este se salvará."
      }
     ]
    }
   ],
-  "cita": "Juan 1, 1-18",
-  "frase": "La Palabra puso su tienda entre nosotros",
-  "titulo": "La Palabra puso su tienda entre nosotros",
-  "reflexion": "Esta noche y este día la Iglesia no nos cuenta la escena del pesebre, sino que nos invita a mirarla por dentro. San Juan dice algo tan sencillo como asombroso: el Verbo, por quien todo fue hecho, «se hizo carne y habitó en medio de nosotros». Dios no envió un mensaje desde lejos; vino en persona, pequeño, necesitado de cuidados, en una familia pobre. La Navidad es la noticia de que Dios no se avergüenza de nuestra fragilidad y quiere compartir nuestra casa, nuestros horarios y nuestras preguntas.\n\nDon Bosco entendió esto con el corazón de un educador. Sabía que a los jóvenes no se les salva con discursos, sino con presencia: estar en el patio, conocer sus nombres, compartir su juego y su trabajo. Esa es la lógica de la Encarnación, y por eso el Sistema Preventivo nace del mismo misterio que hoy celebramos. La razón busca la verdad del Verbo; la religión nos abre a recibirlo como hijos de Dios; la amabilidad hace visible su ternura. El evangelio advierte que «los suyos no le recibieron». También hoy hay jóvenes que viven esta fiesta con la casa vacía, con tristeza o sin nadie que los espere. La luz que brilla en las tinieblas nos pide ser casa para ellos.\n\nEn este día de alegría y de mesa compartida, pidamos al Niño de Belén que nos dé su manera de estar: cercana, humilde, sin prisa. Que nuestra comunidad, nuestra familia y nuestra obra sean lugares donde cualquiera pueda decir «aquí me recibieron». Hoy, antes de terminar el día, busca a una persona que esté sola o lejos —un joven, un vecino, un hermano mayor— y regálale tu tiempo con una visita o una llamada sin apuro.",
+  "cita": "Mateo 10, 17-22",
+  "frase": "Un testigo que perdona",
+  "titulo": "Un testigo que perdona",
+  "reflexion": "Ayer contemplábamos al Niño en el pesebre y hoy la Iglesia nos pone delante a Esteban, el primer mártir. El contraste parece duro, pero no lo es: la luz de Belén no es un adorno de temporada, es una vida que se entrega. Esteban era un joven diácono dedicado a servir las mesas de los pobres, y por eso mismo habló con libertad. El evangelio de hoy nos recuerda que el discípulo no se salva de la contradicción, pero tampoco queda solo: «No sois vosotros quien habla, sino el Espíritu de vuestro Padre».\n\nLo más sorprendente de Esteban no es su valentía, sino su manera de morir: con los ojos en el cielo y el perdón en los labios. Así se reconoce a quien ha conocido de verdad a Jesús. Don Bosco pedía a sus muchachos una santidad sencilla, hecha de deberes bien cumplidos, alegría y confianza; y sabía que la prueba de fuego de esa santidad aparece cuando alguien nos hiere. En el patio, en la casa o en la comunidad, perdonar sin rencor es una forma cotidiana de martirio, un testimonio que convence más que muchos discursos. Y junto a la escena aparece un joven, Saulo, que todavía no comprende nada: la oración de Esteban sembró en él una semilla que daría fruto más tarde.\n\nEducar desde el Sistema Preventivo es también eso: creer que ningún joven está perdido, ni siquiera el que hoy nos rechaza, y perseverar «hasta el fin» en la paciencia y el cariño. En esta Navidad, pidamos al Espíritu palabras justas y un corazón sin cuentas pendientes. Invitación para hoy: piensa en una persona con la que tienes una herida abierta y reza por ella por su nombre; si puedes, dale un gesto sencillo de cercanía antes de que termine el día.",
   "horas": {
    "tiempo": "TIEMPO DE NAVIDAD",
-   "dia": "SOLEMNIDAD DE LA NATIVIDAD DEL SEÑOR",
-   "propio": "Del Propio de la solemnidad. Día de precepto.",
-   "celebracion": "",
+   "dia": "SÁBADO - INFRAOCTAVA DE NAVIDAD",
+   "propio": "Del Propio.",
+   "celebracion": "SAN ESTEBAN, protomártir (FIESTA)",
    "grado": ""
   },
   "nota": "Reflexión preparada con apoyo de IA para Salesianos COM.",
   "generadoPor": "tarea-evangelio",
-  "updatedAt": "2026-12-25T09:23:02Z",
-  "id": "2026-12-25"
+  "updatedAt": "2026-12-26T09:22:31Z",
+  "id": "2026-12-26"
  }
 ]
