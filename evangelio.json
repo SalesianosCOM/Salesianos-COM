@@ -1,238 +1,122 @@
 [
  {
-  "fecha": "2026-12-27",
-  "dia": "La Sagrada Familia de Jesús, María y José",
-  "tipo": "lectio",
+  "fecha": "2026-12-28",
+  "dia": "Santos Inocentes, mártires (Octava de Navidad)",
+  "tipo": "diaria",
   "lecturas": [
    {
     "tipo": "Primera lectura",
-    "cita": "Eclesiástico 3, 2-6.12-14",
+    "cita": "1 Juan 1, 5 – 2, 2",
     "texto": [
      {
-      "n": "3",
-      "t": "Porque Dios quiso que el padre sea honrado de los hijos, y vindica y confirma la autoridad de la madre sobre ellos."
-     },
-     {
-      "n": "4",
-      "t": "Quien ama a Dios alcanzará el perdón de los pecados, y se abstendrá de ellos; y será oído siempre que le ruegue."
-     },
-     {
-      "n": "5",
-      "t": "Como quien acumula tesoros, así es el que tributa honor a su madre."
+      "n": "1,5",
+      "t": "Y la nueva, que oímos del mismo Jesu-Christo, y os anunciamos es: Que Dios es luz, y en él no hay tinieblas ningunas."
      },
      {
       "n": "6",
-      "t": "Quien honra a su padre, tendrá consuelo en sus hijos, y al tiempo de su oración será oído."
+      "t": "Si dijéremos que tenemos unión con él, y andamos entre las tinieblas del pecado, mentimos, y no tratamos verdad."
      },
      {
       "n": "7",
-      "t": "El que honra a su padre, vivirá larga vida; y da consuelo a la madre quien al padre obedece."
+      "t": "Pero si caminamos a la luz de la fe y santidad, como él está asimismo en la luz; síguese de ahí que tenemos nosotros una común y mutua unión, y la sangre de Jesu-Christo, su Hijo, nos purifica de todo pecado."
      },
      {
-      "n": "14",
-      "t": "Hijo, alivia la vejez de tu padre, y no le des pesadumbre en su vida."
+      "n": "8",
+      "t": "Si dijéremos que no tenemos pecado; nosotros mismos nos engañamos, y no hay verdad en nosotros."
      },
      {
-      "n": "15",
-      "t": "Y si llegare a volverse como un niño, compadécele, y jamás le desprecies por tener tú más vigor que él; porque la beneficencia o caridad con el padre no quedará en olvido."
+      "n": "9",
+      "t": "Pero si confesamos humildemente nuestros pecados; fiel, y justo es él, para perdonárnoslos, y lavarnos de toda iniquidad según su promesa."
+     },
+     {
+      "n": "10",
+      "t": "Si dijéremos que no hemos pecado; le hacemos a él mentiroso, y su palabra no está en nosotros."
+     },
+     {
+      "n": "2,1",
+      "t": "Hijos míos, estas cosas os escribo, a fin de que no pequéis. Pero aun cuando alguno por desgracia pecare, no desespere, pues tenemos por abogado para con el Padre, a Jesu-Christo justo y santo."
+     },
+     {
+      "n": "2",
+      "t": "Y él mismo es la víctima de propiciación por nuestros pecados; y no tan solo por los nuestros, sino también por los de todo el mundo."
      }
     ]
    },
    {
     "tipo": "Salmo",
-    "cita": "Salmo 127, 1-2. 3. 4-5",
+    "cita": "Salmo 123, 2-3. 4-5. 7b-8",
     "texto": [
      {
-      "n": "1",
-      "t": "Cántico gradual. Bienaventurados todos aquellos que temen al Señor, que andan por sus santos caminos."
-     },
-     {
       "n": "2",
-      "t": "Dichoso tú, oh justo; porque comerás en paz el fruto del trabajo de tus manos: dichoso serás, y todo te irá bien."
+      "t": "A no haber estado el Señor a favor nuestro, cuando arremetieron las gentes contra nosotros,"
      },
      {
       "n": "3",
-      "t": "Tu esposa será como una parra fecunda en el recinto de tu casa: alrededor de tu mesa estarán tus hijos como pimpollos de olivos."
+      "t": "nos hubieran sin duda tragado vivos."
      },
      {
       "n": "4",
-      "t": "Tales serán las bendiciones del hombre que teme al Señor."
+      "t": "Hubiérannos infaliblemente sumergido las aguas, entonces que se inflamó su furor contra nosotros."
      },
      {
       "n": "5",
-      "t": "El Señor te bendiga desde Sion, para que contemples los bienes de Jerusalem, y disfrutes de ellos todos los días de tu vida."
-     }
-    ]
-   },
-   {
-    "tipo": "Segunda lectura",
-    "cita": "Colosenses 3, 12-21",
-    "texto": [
-     {
-      "n": "12",
-      "t": "Revestíos pues como escogidos que sois de Dios, santos, y amados, revestíos de entrañas de compasión, de benignidad, de humildad, de modestia, de paciencia:"
+      "t": "Pero ha vadeado nuestra alma el torrente. Seguramente no hubiera podido vadear unas aguas tan profundas."
      },
      {
-      "n": "13",
-      "t": "Sufriéndoos los unos a los otros, y perdonándoos mutuamente, si alguno tiene queja contra otro: así como el Señor os ha perdonado, así lo habéis de hacer también vosotros."
+      "n": "7b",
+      "t": "Fue roto el lazo, y nosotros quedamos libres."
      },
      {
-      "n": "14",
-      "t": "Pero sobre todo mantened la caridad, la cual es el vínculo de la perfección."
-     },
-     {
-      "n": "15",
-      "t": "Y la paz de Christo triunfe en vuestros corazones, paz divina a la cual fuisteis asimismo llamados para formar todos un solo cuerpo: y sed agradecidos a Dios por este y otros beneficios."
-     },
-     {
-      "n": "16",
-      "t": "La palabra de Christo o su doctrina en abundancia tenga su morada entre vosotros, con toda sabiduría, enseñándoos, y animándoos unos a otros, con salmos, con himnos, y cánticos espirituales, cantando de corazón con gracia o edificación las alabanzas a Dios."
-     },
-     {
-      "n": "17",
-      "t": "Todo cuanto hacéis sea de palabra, o de obra, hacedlo todo en nombre de nuestro Señor Jesu-Christo y a gloria suya, dando por medio de él gracias a Dios Padre."
-     },
-     {
-      "n": "18",
-      "t": "Mujeres, estad sujetas a los maridos, como es debido, en lo que es según el Señor."
-     },
-     {
-      "n": "19",
-      "t": "Maridos, amad a vuestras mujeres, y no las tratéis con aspereza."
-     },
-     {
-      "n": "20",
-      "t": "Hijos, obedeced a vuestros padres en todo: porque esto es agradable al Señor."
-     },
-     {
-      "n": "21",
-      "t": "Padres, no provoquéis a ira o no irritéis a vuestros hijos con excesiva severidad, para que no se hagan pusilánimes o apocados."
+      "n": "8",
+      "t": "Nuestro socorro viene del Nombre del Señor, criador del cielo y de la tierra."
      }
     ]
    },
    {
     "tipo": "Evangelio",
-    "cita": "Lucas 2, 22-40",
+    "cita": "Mateo 2, 13-18",
     "texto": [
      {
-      "n": "22",
-      "t": "Cumplido asimismo el tiempo de la purificación de la madre, según la Ley de Moysés, llevaron al niño a Jerusalem, para presentarle al Señor,"
+      "n": "13",
+      "t": "Después que ellos partieron, un Ángel del Señor apareció en sueños a Joseph, diciéndole: Levántate, toma al niño, y a su madre, y huye a Egypto, y estate allí hasta que yo te avise. Porque Herodes ha de buscar al niño para matarle."
      },
      {
-      "n": "23",
-      "t": "Como está escrito en la Ley del Señor: Todo varón que nazca el primero, será consagrado al Señor."
+      "n": "14",
+      "t": "Levantándose Joseph tomó al niño y a su madre de noche: y se retiró a Egypto."
      },
      {
-      "n": "24",
-      "t": "Y para presentar la ofrenda de un par de tórtolas, o dos palominos, como está también ordenado en la Ley del Señor."
+      "n": "15",
+      "t": "Donde se mantuvo hasta la muerte de Herodes; de suerte que se cumplió lo que dijo el Señor por boca del Profeta: Yo llamé de Egypto a mi hijo."
      },
      {
-      "n": "25",
-      "t": "Había a la sazón en Jerusalem un hombre justo, y temeroso de Dios, llamado Simeón, el cual esperaba de día en día la consolación de Israel o la venida del Mesías, y el […]"
+      "n": "16",
+      "t": "Entre tanto Herodes viéndose burlado de los Magos, se irritó sobremanera, y mandó matar a todos los niños, que había en Bethlehem, y en toda su comarca, de dos años abajo, conforme al tiempo de la aparición de la estrella que había averiguado de los Magos."
      },
      {
-      "n": "26",
-      "t": "El mismo Espíritu Santo le había revelado, que no había de morir antes de ver al Christo o ungido del Señor."
+      "n": "17",
+      "t": "Viose cumplido entonces lo que predijo el Profeta Jeremías diciendo:"
      },
      {
-      "n": "27",
-      "t": "Así vino inspirado de él al templo. Y al entrar con el niño Jesús sus padres, para practicar con él lo prescrito por la Ley,"
-     },
-     {
-      "n": "28",
-      "t": "Tomándole Simeón en sus brazos, bendijo a Dios, diciendo:"
-     },
-     {
-      "n": "29",
-      "t": "Ahora, Señor, ahora sí que sacas en paz de este mundo a tu siervo, según tu promesa."
-     },
-     {
-      "n": "30",
-      "t": "Porque ya mis ojos han visto al Salvador que nos has dado,"
-     },
-     {
-      "n": "31",
-      "t": "Al cual tienes destinado para que, expuesto a la vista de todos los pueblos,"
-     },
-     {
-      "n": "32",
-      "t": "Sea luz brillante que ilumine a los Gentiles, y la gloria de tu pueblo de Israel."
-     },
-     {
-      "n": "33",
-      "t": "Su padre y su madre escuchaban con admiración las cosas que de él se decían."
-     },
-     {
-      "n": "34",
-      "t": "Simeón bendijo a entrambos, y dijo a María su madre: Mira, este niño que ves, está destinado para ruina, y para resurrección de muchos en Israel; y para ser el blanco de la contradicción de los hombres:"
-     },
-     {
-      "n": "35",
-      "t": "Lo que será para ti misma una espada que traspasará tu alma, a fin de que sean descubiertos los pensamientos ocultos en los corazones de muchos."
-     },
-     {
-      "n": "36",
-      "t": "Vivía entonces una Profetisa llamada Anna, hija de Phanuel de la tribu de Aser: que era ya de edad muy avanzada; y la cual, casada desde la flor de ella, vivió con su marido siete años."
-     },
-     {
-      "n": "37",
-      "t": "Y habíase mantenido viuda hasta los ochenta y cuatro de su edad, no saliendo del templo, y sirviendo en él a Dios día y noche con ayunos y oraciones."
-     },
-     {
-      "n": "38",
-      "t": "Esta pues, sobreviniendo a la misma hora, alababa igualmente al Señor: y hablaba de él a todos los que esperaban la redención de Israel."
-     },
-     {
-      "n": "39",
-      "t": "Y María y Joseph con el niño Jesús, cumplidas todas las cosas ordenadas en la Ley del Señor, regresaron a Galilea a su ciudad de Nazareth."
-     },
-     {
-      "n": "40",
-      "t": "Entre tanto el niño iba creciendo, y fortaleciéndose, lleno de sabiduría: y la gracia de Dios estaba en él."
+      "n": "18",
+      "t": "Hasta en Ramá se oyeron las voces, muchos lloros y alaridos: Es Rachel que llora sus hijos, sin querer consolarse, porque ya no existen."
      }
-    ],
-    "aviso": "Faltan versículos en la fuente digital de esta traducción."
+    ]
    }
   ],
-  "cita": "Lucas 2, 22-40",
-  "frase": "Una casa donde se crece",
-  "titulo": "Una casa donde se crece",
-  "reflexion": "El domingo dentro de la octava de Navidad la Iglesia nos invita a mirar a Jesús, María y José, no en una escena de postal, sino en un momento muy concreto de su vida: unos padres jóvenes y pobres que suben al templo a cumplir lo que pide la Ley, con dos tórtolas como ofrenda. Allí se encuentran con dos ancianos, Simeón y Ana, que llevaban años esperando. La fiesta de la Sagrada Familia no nos propone un modelo inalcanzable, sino un hogar real, atravesado por la alegría, la sorpresa y también por el anuncio del dolor, donde el Hijo de Dios «iba creciendo». Para quienes vivimos el carisma de Don Bosco, es una buena ocasión para preguntarnos qué clase de casa ofrecemos a los jóvenes.",
-  "secciones": [
-   {
-    "titulo": "Lectio: ¿qué dice el texto?",
-    "texto": "Lucas narra la presentación de Jesús en el templo. María y José hacen lo que hacían las familias sencillas de Israel: consagran al primogénito y presentan la ofrenda de los pobres. No hay prodigios ni multitudes. Pero en ese gesto ordinario el Espíritu mueve a Simeón, un hombre justo que esperaba la consolación de Israel, y lo lleva al templo justo a tiempo. Toma al niño en brazos y bendice a Dios: ya puede irse en paz, porque ha visto la salvación, luz para todos los pueblos.\n\nLuego se dirige a María con palabras que no esconden la verdad: este niño será signo de contradicción, y a ella una espada le atravesará el alma. Aparece también Ana, viuda y anciana, que pasa los días en oración y se pone a hablar del niño a todos los que esperaban. El relato termina en Nazaret, con una frase sobria: el niño crecía, se fortalecía, se llenaba de sabiduría, y la gracia de Dios estaba con él. Las otras lecturas acompañan este cuadro: el Eclesiástico pide honrar a los padres y cuidarlos en la vejez; Pablo pide a los Colosenses revestirse de compasión, humildad y paciencia, perdonarse y vivir en la paz de Cristo."
-   },
-   {
-    "titulo": "Meditatio: ¿qué me dice a mí?",
-    "texto": "Me llama la atención que la luz del mundo se revele en brazos de un anciano. Jóvenes y mayores se encuentran en el templo, y cada uno recibe algo del otro: Simeón y Ana ven cumplida su esperanza; María y José reciben una palabra que los ayuda a entender a su hijo. En nuestras comunidades y familias a veces vivimos las generaciones como mundos separados. El evangelio me invita a crear espacios donde la experiencia de los mayores y la novedad de los jóvenes se toquen.\n\nPienso también en Mamá Margarita, que dejó su casa de I Becchi para ir a Valdocco y ser madre de muchachos que no tenían a nadie. Gracias a ella el Oratorio fue una casa y no solo una obra. Don Bosco entendió que los jóvenes crecen «en sabiduría y en gracia» cuando se sienten queridos, cuando hay razón que orienta, fe que da sentido y amabilidad que se nota. Pablo lo dice a su modo: compasión, paciencia, perdón, y sobre todo la caridad. Y a los padres les advierte que no exasperen a sus hijos, para que no se desanimen. ¿Qué tono tiene mi manera de corregir? ¿Hago crecer o hago encogerse a quienes me han sido confiados?"
-   },
-   {
-    "titulo": "Oratio: ¿qué le digo a Dios?",
-    "texto": "Señor Jesús, que quisiste crecer en una familia sencilla de Nazaret, bendice nuestros hogares y nuestras casas salesianas. Danos la fidelidad de José, la escucha de María, la paciencia de Simeón y la alegría de Ana. Enséñanos a acoger a los jóvenes como tú fuiste acogido, y a cuidar de los mayores como ellos cuidaron de nosotros. Que tu paz gobierne nuestros corazones, que sepamos perdonarnos y que en cada casa donde estemos se note que tú vives en medio. Amén."
-   },
-   {
-    "titulo": "Contemplatio y actio: ¿a qué me compromete?",
-    "texto": "Contemplo la escena en silencio: el niño pasa de los brazos de su madre a los de un anciano, y el anciano bendice a Dios lleno de gratitud. Me quedo con esa imagen de una salvación que se deja sostener, que necesita manos humanas para ser mostrada.\n\nEsta semana quiero hacer algo concreto para que mi casa, mi comunidad o mi grupo se parezca un poco más a la de Nazaret: llamar o visitar a una persona mayor de la familia o de la comunidad y escucharla sin prisa; y, con algún joven, cambiar una corrección áspera por una palabra que anime. Así, sin grandes gestos, también nosotros ayudamos a que alguien crezca en sabiduría y en gracia."
-   }
-  ],
-  "preguntas": [
-   "¿Qué rasgos de la familia de Nazaret echo de menos en mi hogar o en mi comunidad?",
-   "Simeón y Ana esperaron durante años. ¿Qué espero yo de Dios, y cómo cuido esa esperanza?",
-   "¿Qué espacios tenemos para que jóvenes y mayores se encuentren y aprendan unos de otros?",
-   "De las actitudes que propone Pablo (compasión, humildad, paciencia, perdón), ¿cuál me cuesta más vivir y por qué?",
-   "¿Cómo puede nuestra obra salesiana ser hoy, para algún joven, una casa como la que Mamá Margarita hizo en Valdocco?"
-  ],
+  "cita": "Mateo 2, 13-18",
+  "frase": "Custodios de los más pequeños",
+  "titulo": "Custodios de los más pequeños",
+  "reflexion": "En plena alegría de la Navidad, la liturgia nos pone delante una escena dura: Herodes, temeroso de perder su poder, manda matar a los niños de Belén. El Evangelio no esconde el dolor; deja oír el llanto de Raquel, que no quiere consuelo. Pero en medio de la noche aparece también José, que se levanta, toma al niño y a su madre y se pone en camino. No discute ni se paraliza: escucha y protege. Así, el Niño que vino a salvarnos fue primero un niño salvado por el cuidado de un hombre sencillo.\n\nDon Bosco entendió su vida desde esa misma urgencia. Vio a los muchachos de Turín expuestos al abandono, a la explotación y a la calle, y decidió llegar antes de que el mal los alcanzara. Eso es, en el fondo, el Sistema Preventivo: no esperar a que el joven caiga para correr a levantarlo, sino rodearlo a tiempo de razón, de fe y de un afecto que se nota. También hoy hay muchos inocentes amenazados: niños sin escuela, jóvenes atrapados por la violencia o por soledades que nadie ve. La primera lectura nos recuerda que caminar en la luz no es un sentimiento, sino una manera concreta de vivir, que incluye reconocer nuestras omisiones.\n\nLos Santos Inocentes no pronunciaron discursos; dieron testimonio con su sola vida. Ellos nos piden que no nos acostumbremos al sufrimiento de los pequeños. Como José, cada educador, cada animador, cada familia y cada comunidad puede ser un lugar donde un joven encuentre refugio. Hoy, fíjate en algún niño o joven cercano que esté pasando por un momento difícil y dedícale un gesto concreto de cuidado: una conversación sin prisa, una ayuda práctica o una palabra que le haga sentir que no está solo.",
   "horas": {
    "tiempo": "TIEMPO DE NAVIDAD",
-   "dia": "LA SAGRADA FAMILIA DE JESÚS MARÍA Y JOSÉ. (FIESTA).",
-   "propio": "De la Fiesta.",
-   "celebracion": "",
+   "dia": "LUNES - INFRAOCTAVA DE NAVIDAD",
+   "propio": "Del Propio de la Fiesta.",
+   "celebracion": "LOS SANTOS INOCENTES, mártires. (FIESTA)",
    "grado": ""
   },
   "nota": "Reflexión preparada con apoyo de IA para Salesianos COM.",
   "generadoPor": "tarea-evangelio",
-  "updatedAt": "2026-12-27T09:25:30Z",
-  "id": "2026-12-27"
+  "updatedAt": "2026-12-28T09:22:30Z",
+  "id": "2026-12-28"
  }
 ]
