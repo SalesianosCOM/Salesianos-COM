@@ -1,122 +1,160 @@
 [
  {
-  "fecha": "2026-12-28",
-  "dia": "Santos Inocentes, mártires (Octava de Navidad)",
+  "fecha": "2026-12-29",
+  "dia": "V día de la Octava de Navidad",
   "tipo": "diaria",
   "lecturas": [
    {
     "tipo": "Primera lectura",
-    "cita": "1 Juan 1, 5 – 2, 2",
+    "cita": "1 Juan 2,3-11",
     "texto": [
      {
-      "n": "1,5",
-      "t": "Y la nueva, que oímos del mismo Jesu-Christo, y os anunciamos es: Que Dios es luz, y en él no hay tinieblas ningunas."
+      "n": "3",
+      "t": "Y si guardamos sus mandamientos, con eso sabemos que verdaderamente le hemos conocido."
+     },
+     {
+      "n": "4",
+      "t": "Quien dice que le conoce, y no guarda sus mandamientos, es un mentiroso, y la verdad no está en él."
+     },
+     {
+      "n": "5",
+      "t": "Pero quien guarda sus mandamientos, en ese verdaderamente la caridad de Dios es perfecta: y por esto conocemos que estamos en él, esto es, en Jesu-Christo."
      },
      {
       "n": "6",
-      "t": "Si dijéremos que tenemos unión con él, y andamos entre las tinieblas del pecado, mentimos, y no tratamos verdad."
+      "t": "Quien dice que mora en él, debe seguir el mismo camino que él siguió."
      },
      {
       "n": "7",
-      "t": "Pero si caminamos a la luz de la fe y santidad, como él está asimismo en la luz; síguese de ahí que tenemos nosotros una común y mutua unión, y la sangre de Jesu-Christo, su Hijo, nos purifica de todo pecado."
+      "t": "Carísimos, no voy a escribiros un mandamiento nuevo, sino un mandamiento antiguo, el cual recibisteis desde el principio: el mandamiento antiguo es la palabra divina que oísteis."
      },
      {
       "n": "8",
-      "t": "Si dijéremos que no tenemos pecado; nosotros mismos nos engañamos, y no hay verdad en nosotros."
+      "t": "Y no obstante yo os digo que el mandamiento de que os hablo, que es el de la caridad, es un mandamiento nuevo, el cual es verdadero en sí mismo, y en vosotros: porque las tinieblas desaparecieron, y luce ya la luz verdadera."
      },
      {
       "n": "9",
-      "t": "Pero si confesamos humildemente nuestros pecados; fiel, y justo es él, para perdonárnoslos, y lavarnos de toda iniquidad según su promesa."
+      "t": "Quien dice estar en la luz, aborreciendo a su hermano o al prójimo, en tinieblas está todavía."
      },
      {
       "n": "10",
-      "t": "Si dijéremos que no hemos pecado; le hacemos a él mentiroso, y su palabra no está en nosotros."
+      "t": "Quien ama a su hermano, en la luz mora, y en él no hay escándalo."
      },
      {
-      "n": "2,1",
-      "t": "Hijos míos, estas cosas os escribo, a fin de que no pequéis. Pero aun cuando alguno por desgracia pecare, no desespere, pues tenemos por abogado para con el Padre, a Jesu-Christo justo y santo."
-     },
-     {
-      "n": "2",
-      "t": "Y él mismo es la víctima de propiciación por nuestros pecados; y no tan solo por los nuestros, sino también por los de todo el mundo."
+      "n": "11",
+      "t": "Mas el que aborrece a su hermano, en tinieblas está, y en tinieblas anda, y no sabe a dónde va: porque las tinieblas le han cegado los ojos."
      }
     ]
    },
    {
     "tipo": "Salmo",
-    "cita": "Salmo 123, 2-3. 4-5. 7b-8",
+    "cita": "Salmo 95,1-2a.2b-3.5b-6",
     "texto": [
      {
-      "n": "2",
-      "t": "A no haber estado el Señor a favor nuestro, cuando arremetieron las gentes contra nosotros,"
+      "n": "1",
+      "t": "Cantad al Señor un cántico nuevo: regiones todas de la tierra, cantad al Señor."
+     },
+     {
+      "n": "2a",
+      "t": "Cantad al Señor, y bendecid su Nombre:"
+     },
+     {
+      "n": "2b",
+      "t": "anunciad todos los días la salvación que de él viene."
      },
      {
       "n": "3",
-      "t": "nos hubieran sin duda tragado vivos."
+      "t": "Predicad entre las naciones su gloria, y sus maravillas en todos los pueblos."
      },
      {
-      "n": "4",
-      "t": "Hubiérannos infaliblemente sumergido las aguas, entonces que se inflamó su furor contra nosotros."
+      "n": "5b",
+      "t": "[…]"
      },
      {
-      "n": "5",
-      "t": "Pero ha vadeado nuestra alma el torrente. Seguramente no hubiera podido vadear unas aguas tan profundas."
-     },
-     {
-      "n": "7b",
-      "t": "Fue roto el lazo, y nosotros quedamos libres."
-     },
-     {
-      "n": "8",
-      "t": "Nuestro socorro viene del Nombre del Señor, criador del cielo y de la tierra."
+      "n": "6",
+      "t": "La gloria y el esplendor están al rededor de él: brillan en su Santuario la santidad y la magnificencia."
      }
-    ]
+    ],
+    "aviso": "Faltan versículos en la fuente digital de esta traducción."
    },
    {
     "tipo": "Evangelio",
-    "cita": "Mateo 2, 13-18",
+    "cita": "Lucas 2,22-35",
     "texto": [
      {
-      "n": "13",
-      "t": "Después que ellos partieron, un Ángel del Señor apareció en sueños a Joseph, diciéndole: Levántate, toma al niño, y a su madre, y huye a Egypto, y estate allí hasta que yo te avise. Porque Herodes ha de buscar al niño para matarle."
+      "n": "22",
+      "t": "Cumplido asimismo el tiempo de la purificación de la madre, según la Ley de Moysés, llevaron al niño a Jerusalem, para presentarle al Señor,"
      },
      {
-      "n": "14",
-      "t": "Levantándose Joseph tomó al niño y a su madre de noche: y se retiró a Egypto."
+      "n": "23",
+      "t": "como está escrito en la Ley del Señor: Todo varón que nazca el primero, será consagrado al Señor;"
      },
      {
-      "n": "15",
-      "t": "Donde se mantuvo hasta la muerte de Herodes; de suerte que se cumplió lo que dijo el Señor por boca del Profeta: Yo llamé de Egypto a mi hijo."
+      "n": "24",
+      "t": "y para presentar la ofrenda de un par de tórtolas, o dos palominos, como está también ordenado en la Ley del Señor."
      },
      {
-      "n": "16",
-      "t": "Entre tanto Herodes viéndose burlado de los Magos, se irritó sobremanera, y mandó matar a todos los niños, que había en Bethlehem, y en toda su comarca, de dos años abajo, conforme al tiempo de la aparición de la estrella que había averiguado de los Magos."
+      "n": "25",
+      "t": "Había a la sazón en Jerusalem un hombre justo, y temeroso de Dios, llamado Simeón, el cual esperaba de día en día la consolación de Israel o la venida del Mesías, y el […]"
      },
      {
-      "n": "17",
-      "t": "Viose cumplido entonces lo que predijo el Profeta Jeremías diciendo:"
+      "n": "26",
+      "t": "El mismo Espíritu Santo le había revelado que no había de morir antes de ver al Christo o ungido del Señor."
      },
      {
-      "n": "18",
-      "t": "Hasta en Ramá se oyeron las voces, muchos lloros y alaridos: Es Rachel que llora sus hijos, sin querer consolarse, porque ya no existen."
+      "n": "27",
+      "t": "Así vino inspirado de él al templo. Y al entrar con el niño Jesús sus padres, para practicar con él lo prescrito por la Ley,"
+     },
+     {
+      "n": "28",
+      "t": "tomándole Simeón en sus brazos, bendijo a Dios, diciendo:"
+     },
+     {
+      "n": "29",
+      "t": "Ahora, Señor, ahora sí que sacas en paz de este mundo a tu siervo, según tu promesa."
+     },
+     {
+      "n": "30",
+      "t": "Porque ya mis ojos han visto al Salvador que nos has dado,"
+     },
+     {
+      "n": "31",
+      "t": "al cual tienes destinado para que, expuesto a la vista de todos los pueblos,"
+     },
+     {
+      "n": "32",
+      "t": "sea luz brillante que ilumine a los Gentiles, y la gloria de tu pueblo de Israel."
+     },
+     {
+      "n": "33",
+      "t": "Su padre y su madre escuchaban con admiración las cosas que de él se decían."
+     },
+     {
+      "n": "34",
+      "t": "Simeón bendijo a entrambos, y dijo a María su madre: Mira, este niño que ves, está destinado para ruina, y para resurrección de muchos en Israel; y para ser el blanco de la contradicción de los hombres;"
+     },
+     {
+      "n": "35",
+      "t": "lo que será para ti misma una espada que traspasará tu alma, a fin de que sean descubiertos los pensamientos ocultos en los corazones de muchos."
      }
-    ]
+    ],
+    "aviso": "Faltan versículos en la fuente digital de esta traducción."
    }
   ],
-  "cita": "Mateo 2, 13-18",
-  "frase": "Custodios de los más pequeños",
-  "titulo": "Custodios de los más pequeños",
-  "reflexion": "En plena alegría de la Navidad, la liturgia nos pone delante una escena dura: Herodes, temeroso de perder su poder, manda matar a los niños de Belén. El Evangelio no esconde el dolor; deja oír el llanto de Raquel, que no quiere consuelo. Pero en medio de la noche aparece también José, que se levanta, toma al niño y a su madre y se pone en camino. No discute ni se paraliza: escucha y protege. Así, el Niño que vino a salvarnos fue primero un niño salvado por el cuidado de un hombre sencillo.\n\nDon Bosco entendió su vida desde esa misma urgencia. Vio a los muchachos de Turín expuestos al abandono, a la explotación y a la calle, y decidió llegar antes de que el mal los alcanzara. Eso es, en el fondo, el Sistema Preventivo: no esperar a que el joven caiga para correr a levantarlo, sino rodearlo a tiempo de razón, de fe y de un afecto que se nota. También hoy hay muchos inocentes amenazados: niños sin escuela, jóvenes atrapados por la violencia o por soledades que nadie ve. La primera lectura nos recuerda que caminar en la luz no es un sentimiento, sino una manera concreta de vivir, que incluye reconocer nuestras omisiones.\n\nLos Santos Inocentes no pronunciaron discursos; dieron testimonio con su sola vida. Ellos nos piden que no nos acostumbremos al sufrimiento de los pequeños. Como José, cada educador, cada animador, cada familia y cada comunidad puede ser un lugar donde un joven encuentre refugio. Hoy, fíjate en algún niño o joven cercano que esté pasando por un momento difícil y dedícale un gesto concreto de cuidado: una conversación sin prisa, una ayuda práctica o una palabra que le haga sentir que no está solo.",
+  "cita": "Lucas 2,22-35",
+  "frase": "Ojos que saben esperar",
+  "titulo": "Ojos que saben esperar",
+  "reflexion": "Simeón no era sacerdote ni tenía un cargo en el templo. Era un hombre justo que esperaba \"de día en día\". Su vida entera fue una vigilancia paciente, sostenida por el Espíritu. Por eso, cuando entran unos padres pobres con un niño en brazos y la ofrenda más humilde, dos tórtolas, él reconoce lo que otros pasan por alto: ahí está la luz de las naciones. En esta octava de Navidad, la Iglesia nos pone delante a este anciano para recordarnos que a Dios se le reconoce con ojos acostumbrados a esperar.\n\nDon Bosco tenía esa mirada. Donde otros veían muchachos sin oficio, ruidosos o perdidos, él veía la presencia de Dios en camino. El Sistema Preventivo nace de ahí: de creer que en cada joven hay un punto accesible al bien, y de tener la paciencia de acompañar hasta que aparezca. Simeón también habla con verdad a María: este niño será signo de contradicción, y una espada atravesará su alma. Educar con amor no ahorra el dolor; quien acompaña a jóvenes lo sabe. Pero es un dolor fecundo, que deja al descubierto lo que hay en los corazones.\n\nSan Juan, en la primera lectura, pone el criterio para no engañarnos: quien dice estar en la luz y desprecia a su hermano, sigue en tinieblas. Conocer a Jesús no es un sentimiento navideño, es guardar su mandamiento del amor en lo cotidiano: en la comunidad, en el aula, en el patio, en la casa. Hoy te propongo un ejercicio sencillo: elige a una persona, joven o adulta, a la que sueles mirar con prisa o con prejuicio, y dedícale un momento de atención real. Pregúntale cómo está y escucha la respuesta. Tal vez ahí, como Simeón, tus ojos vean la salvación.",
   "horas": {
    "tiempo": "TIEMPO DE NAVIDAD",
-   "dia": "LUNES - INFRAOCTAVA DE NAVIDAD",
+   "dia": "MARTES - DIA V INFRAOCTAVA DE NAVIDAD",
    "propio": "Del Propio de la Fiesta.",
-   "celebracion": "LOS SANTOS INOCENTES, mártires. (FIESTA)",
+   "celebracion": "",
    "grado": ""
   },
   "nota": "Reflexión preparada con apoyo de IA para Salesianos COM.",
   "generadoPor": "tarea-evangelio",
-  "updatedAt": "2026-12-28T09:22:30Z",
-  "id": "2026-12-28"
+  "updatedAt": "2026-12-29T09:22:31Z",
+  "id": "2026-12-29"
  }
 ]
