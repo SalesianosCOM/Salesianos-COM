@@ -1,106 +1,150 @@
 [
  {
-  "fecha": "2026-12-30",
-  "dia": "VI día de la Octava de Navidad",
+  "fecha": "2026-12-31",
+  "dia": "VII día de la Octava de Navidad",
   "tipo": "diaria",
   "lecturas": [
    {
     "tipo": "Primera lectura",
-    "cita": "1 Juan 2, 12-17",
+    "cita": "1 Juan 2, 18-21",
     "texto": [
      {
-      "n": "12",
-      "t": "Os escribo a vosotros, hijitos, porque vuestros pecados están perdonados por el nombre de Jesús."
+      "n": "18",
+      "t": "Hijitos míos, esta es ya la última hora o edad del mundo: y así como habéis oído que viene el Antechristo, así ahora muchos se han hecho Antechristos: por donde echamos de ver, que ya es la última hora."
      },
      {
-      "n": "13",
-      "t": "A vosotros, padres de familia, os escribo, porque habéis conocido al que existía desde el principio. Os escribo a vosotros, mozos, porque habéis vencido al maligno espíritu."
+      "n": "19",
+      "t": "De entre nosotros o de la Iglesia han salido, mas no eran de los nuestros: que si de los nuestros fueran, con nosotros sin duda hubieran perseverado en la fe: pero ellos se apartaron de la Iglesia para que se vea claro que no todos son de los nuestros."
      },
      {
-      "n": "14",
-      "t": "Os escribo a vosotros, niños, porque habéis conocido al Padre. A vosotros, jóvenes, os escribo, porque sois valerosos, y la palabra de Dios permanece en vosotros, y vencisteis al maligno espíritu."
+      "n": "20",
+      "t": "Pero vosotros habéis recibido la unción del Espíritu Santo, y de todo estáis instruidos."
      },
      {
-      "n": "15",
-      "t": "Ved pues lo que os escribo a todos: No queráis amar al mundo, ni las cosas mundanas. Si alguno ama al mundo, no habita en él la caridad o amor del Padre."
-     },
-     {
-      "n": "16",
-      "t": "Porque todo lo que hay en el mundo, es concupiscencia de la carne, concupiscencia de los ojos, y soberbia u orgullo de la vida: lo cual no nace del Padre, sino del mundo."
-     },
-     {
-      "n": "17",
-      "t": "El mundo pasa, y pasa también con él su concupiscencia. Mas el que hace la voluntad de Dios, permanece eternamente."
+      "n": "21",
+      "t": "No os he escrito como a ignorantes de la verdad, sino como a los que la conocen y la saben: porque ninguna mentira procede de la verdad que es Jesu-Christo."
      }
     ]
    },
    {
     "tipo": "Salmo",
-    "cita": "Salmo 95, 7-8a. 8b-9. 10",
+    "cita": "Salmo 95, 1-2. 11-12. 13",
     "texto": [
      {
-      "n": "7",
-      "t": "Oh vosotras familias de las naciones, venid a ofrecer al Señor; venid a ofrecerle honra y gloria."
+      "n": "1",
+      "t": "Cantad al Señor un cántico nuevo: regiones todas de la tierra, cantad al Señor."
      },
      {
-      "n": "8a",
-      "t": "Tributad al Señor la gloria debida a su Nombre."
+      "n": "2",
+      "t": "Cantad al Señor, y bendecid su Nombre: anunciad todos los días la salvación que de él viene."
      },
      {
-      "n": "8b",
-      "t": "Llevad ofrendas, y entrad en sus atrios."
+      "n": "11",
+      "t": "Alégrense los cielos, y salte de gozo la tierra, conmuévase el mar, y cuanto en sí contiene."
      },
      {
-      "n": "9",
-      "t": "Adorad al Señor en su santa morada. Conmuévase a su vista toda la tierra."
+      "n": "12",
+      "t": "Muestren su júbilo los campos, y todas las cosas que hay en ellos. Los árboles todos de las selvas manifiesten su alborozo"
      },
      {
-      "n": "10",
-      "t": "Publicad entre las naciones que ya reina el Señor. Porque él afirmó el orbe, el cual jamás se ladeará: juzgará a los pueblos con equidad."
+      "n": "13",
+      "t": "a la vista del Señor, porque viene: viene, sí, a gobernar la tierra. Gobernará la redondez de la tierra con justicia: gobernará a los pueblos con su verdad."
      }
     ]
    },
    {
     "tipo": "Evangelio",
-    "cita": "Lucas 2, 36-40",
+    "cita": "Juan 1, 1-18",
     "texto": [
      {
-      "n": "36",
-      "t": "Vivía entonces una Profetisa llamada Anna, hija de Phanuel de la tribu de Aser: que era ya de edad muy avanzada; y la cual, casada desde la flor de ella, vivió con su marido siete años."
+      "n": "1",
+      "t": "En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios."
      },
      {
-      "n": "37",
-      "t": "Y habíase mantenido viuda hasta los ochenta y cuatro de su edad, no saliendo del templo, y sirviendo en él a Dios día y noche con ayunos y oraciones."
+      "n": "2",
+      "t": "Él estaba en el principio en Dios."
      },
      {
-      "n": "38",
-      "t": "Esta pues, sobreviniendo a la misma hora, alababa igualmente al Señor: y hablaba de él a todos los que esperaban la redención de Israel."
+      "n": "3",
+      "t": "Por él fueron hechas todas las cosas: y sin él no se ha hecho cosa alguna de cuantas han sido hechas."
      },
      {
-      "n": "39",
-      "t": "Y María y Joseph con el niño Jesús, cumplidas todas las cosas ordenadas en la Ley del Señor, regresaron a Galilea a su ciudad de Nazareth."
+      "n": "4",
+      "t": "En él estaba la vida, y la vida era la luz de los hombres."
      },
      {
-      "n": "40",
-      "t": "Entre tanto el niño iba creciendo, y fortaleciéndose, lleno de sabiduría: y la gracia de Dios estaba en él."
+      "n": "5",
+      "t": "Y esta luz resplandece en medio de las tinieblas, y las tinieblas no la han recibido."
+     },
+     {
+      "n": "6",
+      "t": "Hubo un hombre enviado de Dios, que se llamaba Juan."
+     },
+     {
+      "n": "7",
+      "t": "Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen."
+     },
+     {
+      "n": "8",
+      "t": "No era él la luz, sino enviado para dar testimonio de aquel que era la luz."
+     },
+     {
+      "n": "9",
+      "t": "El Verbo era la luz verdadera, que en cuanto es de sí alumbra a todo hombre que viene a este mundo."
+     },
+     {
+      "n": "10",
+      "t": "En el mundo estaba, y el mundo fue por él hecho, y con todo el mundo no le conoció."
+     },
+     {
+      "n": "11",
+      "t": "Vino a su propia casa, y los suyos no le recibieron."
+     },
+     {
+      "n": "12",
+      "t": "Pero a todos los que le recibieron, que son los que creen en su nombre, dioles poder de llegar a ser hijos de Dios."
+     },
+     {
+      "n": "13",
+      "t": "Los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios por la gracia."
+     },
+     {
+      "n": "14",
+      "t": "Y para eso el Verbo se hizo carne, y habitó en medio de nosotros: y nosotros hemos visto su gloria, gloria cual el Unigénito debía recibir del Padre, lleno de gracia y de verdad."
+     },
+     {
+      "n": "15",
+      "t": "De él da testimonio Juan, y clama, diciendo: He aquí aquel de quien yo os decía: El que ha de venir después de mí, ha sido preferido a mí: por cuanto era antes que yo."
+     },
+     {
+      "n": "16",
+      "t": "De la plenitud de este hemos participado todos nosotros, y recibido una gracia por otra gracia."
+     },
+     {
+      "n": "17",
+      "t": "Porque la Ley fue dada por Moysés, mas la gracia, y la verdad fue traída por Jesu-Christo."
+     },
+     {
+      "n": "18",
+      "t": "A Dios nadie le ha visto jamás: el Hijo unigénito, existente ab eterno en el seno del Padre, él mismo en persona es quien le ha hecho conocer a los hombres."
      }
     ]
    }
   ],
-  "cita": "Lucas 2, 36-40",
-  "frase": "Crecer con la gracia de Dios",
-  "titulo": "Crecer con la gracia de Dios",
-  "reflexion": "En estos días de Navidad, el evangelio nos presenta a Ana, una mujer anciana que lleva toda una vida en el templo, orando y esperando. No tiene un cargo importante ni una voz que todos escuchen, pero tiene algo más valioso: una mirada capaz de reconocer a Dios en un niño pequeño. Y cuando lo reconoce, no se queda la alegría para sí: habla de él a todos los que esperaban. La fidelidad de muchos años, vivida en lo sencillo, la ha preparado para ese encuentro.\n\nLuego el texto nos lleva a Nazaret, donde Jesús crece en una familia normal, entre el trabajo de José y los cuidados de María, \"lleno de sabiduría\" y con la gracia de Dios en él. Don Bosco entendió bien que Dios actúa en ese crecer paciente de cada día. Por eso quiso que sus casas fueran hogar, escuela, parroquia y patio: lugares donde los jóvenes pudieran madurar en lo humano y en la fe al mismo tiempo. Ana y la Sagrada Familia nos recuerdan que educar es acompañar procesos, no exigir resultados inmediatos, y que los mayores tienen mucho que transmitir cuando saben mirar con esperanza a los más jóvenes. San Juan, en la primera lectura, lo dice con confianza: \"os escribo, jóvenes, porque sois valerosos\".\n\nCuando el año está por terminar, esta Palabra nos invita a dar gracias por lo que Dios ha hecho crecer en nosotros y en quienes acompañamos, aunque a veces no lo hayamos notado. Hoy busca un momento para hablar con un joven, un compañero o un familiar, y dile concretamente qué bien has visto crecer en él durante este año. Como Ana, sé tú quien anuncia con alegría lo que Dios está haciendo.",
+  "cita": "Juan 1, 1-18",
+  "frase": "La luz que no se apaga al cerrar el año",
+  "titulo": "La luz que no se apaga al cerrar el año",
+  "reflexion": "El último día del año la Iglesia no nos propone un balance, sino un comienzo: «En el principio era ya el Verbo». Mientras nosotros contamos meses, logros y pendientes, el Evangelio nos recuerda que nuestra historia está sostenida por Alguien que existía antes de todo y que quiso entrar en ella. En plena Octava de Navidad, Juan nos ayuda a mirar el pesebre con hondura: ese Niño frágil es la Palabra por la que todo fue hecho, la luz que alumbra a todo hombre, también en los días que salieron torcidos.\n\n«Vino a su propia casa, y los suyos no le recibieron.» Esta frase puede servirnos de examen sereno. ¿Cuántas veces este año Jesús llegó a nuestra casa en forma de un joven inquieto, de un compañero cansado, de una tarea poco vistosa, y no supimos abrirle? Don Bosco aprendió a reconocerlo en los muchachos que nadie quería en Turín, y por eso su casa nunca tuvo la puerta cerrada. El Sistema Preventivo nace de esta certeza: si el Verbo se hizo carne, cada persona merece ser acogida con razón, con fe y con un afecto que se note. Y a quienes lo reciben, el Señor les da algo más grande que un buen año: «poder de llegar a ser hijos de Dios».\n\nCerremos el año con gratitud y sin miedo. De su plenitud hemos recibido «gracia por gracia»: personas, oportunidades, perdones, alegrías pequeñas de comunidad y de patio. Hoy, antes de que termine el día, toma unos minutos para escribir tres gracias concretas de este año y una puerta que quieres abrirle a Jesús en 2027; si puedes, compártelas con alguien de tu comunidad o de tu familia.",
   "horas": {
    "tiempo": "TIEMPO DE NAVIDAD",
-   "dia": "MIÉRCOLES - DIA VI INFRAOCTAVA DE NAVIDAD",
+   "dia": "JUEVES - DIA VII INFRAOCTAVA DE NAVIDAD",
    "propio": "Del Propio de la Fiesta.",
    "celebracion": "",
    "grado": ""
   },
   "nota": "Reflexión preparada con apoyo de IA para Salesianos COM.",
   "generadoPor": "tarea-evangelio",
-  "updatedAt": "2026-12-30T09:22:32Z",
-  "id": "2026-12-30"
+  "updatedAt": "2026-12-31T09:22:38Z",
+  "id": "2026-12-31"
  }
 ]
