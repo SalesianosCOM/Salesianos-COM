@@ -1,150 +1,132 @@
 [
  {
-  "fecha": "2026-12-31",
-  "dia": "VII día de la Octava de Navidad",
+  "fecha": "2027-01-01",
+  "dia": "Santa María, Madre de Dios (Octava de Navidad)",
   "tipo": "diaria",
   "lecturas": [
    {
     "tipo": "Primera lectura",
-    "cita": "1 Juan 2, 18-21",
+    "cita": "Números 6, 22-27",
     "texto": [
      {
-      "n": "18",
-      "t": "Hijitos míos, esta es ya la última hora o edad del mundo: y así como habéis oído que viene el Antechristo, así ahora muchos se han hecho Antechristos: por donde echamos de ver, que ya es la última hora."
+      "n": "22",
+      "t": "Habló también el Señor a Moysés, diciendo:"
      },
      {
-      "n": "19",
-      "t": "De entre nosotros o de la Iglesia han salido, mas no eran de los nuestros: que si de los nuestros fueran, con nosotros sin duda hubieran perseverado en la fe: pero ellos se apartaron de la Iglesia para que se vea claro que no todos son de los nuestros."
+      "n": "23",
+      "t": "Di a Aarón y a sus hijos: De esta suerte daréis la bendición a los hijos de Israel, diciéndoles:"
      },
      {
-      "n": "20",
-      "t": "Pero vosotros habéis recibido la unción del Espíritu Santo, y de todo estáis instruidos."
+      "n": "24",
+      "t": "El Señor te bendiga y te guarde."
      },
      {
-      "n": "21",
-      "t": "No os he escrito como a ignorantes de la verdad, sino como a los que la conocen y la saben: porque ninguna mentira procede de la verdad que es Jesu-Christo."
+      "n": "25",
+      "t": "El Señor te muestre apacible su rostro, y haya misericordia de ti."
+     },
+     {
+      "n": "26",
+      "t": "Vuelva el Señor su rostro hacia ti, y te conceda la paz."
+     },
+     {
+      "n": "27",
+      "t": "Así invocarán mi nombre sobre los hijos de Israel, y yo les echaré mi bendición."
      }
     ]
    },
    {
     "tipo": "Salmo",
-    "cita": "Salmo 95, 1-2. 11-12. 13",
+    "cita": "Salmo 66, 2-3. 5. 6 y 8",
     "texto": [
      {
-      "n": "1",
-      "t": "Cantad al Señor un cántico nuevo: regiones todas de la tierra, cantad al Señor."
-     },
-     {
       "n": "2",
-      "t": "Cantad al Señor, y bendecid su Nombre: anunciad todos los días la salvación que de él viene."
+      "t": "Dios tenga misericordia de nosotros y nos bendiga: haga resplandecer sobre nosotros la luz de su rostro, y nos mire compasivo."
      },
      {
-      "n": "11",
-      "t": "Alégrense los cielos, y salte de gozo la tierra, conmuévase el mar, y cuanto en sí contiene."
+      "n": "3",
+      "t": "Para que conozcamos, oh Señor, en la tierra tu camino; y todas las naciones tu salvación."
      },
      {
-      "n": "12",
-      "t": "Muestren su júbilo los campos, y todas las cosas que hay en ellos. Los árboles todos de las selvas manifiesten su alborozo"
+      "n": "5",
+      "t": "Regocíjense, salten de gozo las naciones: porque tú juzgas a los pueblos con justicia, y diriges las naciones sobre la tierra."
      },
      {
-      "n": "13",
-      "t": "a la vista del Señor, porque viene: viene, sí, a gobernar la tierra. Gobernará la redondez de la tierra con justicia: gobernará a los pueblos con su verdad."
+      "n": "6",
+      "t": "Alábente, oh Dios mío, los pueblos; publiquen todos los pueblos tus alabanzas."
+     },
+     {
+      "n": "8",
+      "t": "Bendíganos Dios, y sea temido en todos los términos de la tierra."
+     }
+    ]
+   },
+   {
+    "tipo": "Segunda lectura",
+    "cita": "Gálatas 4, 4-7",
+    "texto": [
+     {
+      "n": "4",
+      "t": "Mas cumplido que fue el tiempo, envió Dios a su Hijo, formado de una mujer, y sujeto a la Ley,"
+     },
+     {
+      "n": "5",
+      "t": "Para redimir a los que estaban debajo de la Ley, y a fin de que recibiésemos la adopción de hijos."
+     },
+     {
+      "n": "6",
+      "t": "Y por cuanto vosotros sois hijos, envió Dios a vuestros corazones el Espíritu de su Hijo, el cual nos hace clamar: Abba, esto es, Padre mío."
+     },
+     {
+      "n": "7",
+      "t": "Y así ninguno de vosotros es ya siervo, sino hijo. Y siendo hijo, es también heredero de Dios por Christo."
      }
     ]
    },
    {
     "tipo": "Evangelio",
-    "cita": "Juan 1, 1-18",
+    "cita": "Lucas 2, 16-21",
     "texto": [
      {
-      "n": "1",
-      "t": "En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios."
-     },
-     {
-      "n": "2",
-      "t": "Él estaba en el principio en Dios."
-     },
-     {
-      "n": "3",
-      "t": "Por él fueron hechas todas las cosas: y sin él no se ha hecho cosa alguna de cuantas han sido hechas."
-     },
-     {
-      "n": "4",
-      "t": "En él estaba la vida, y la vida era la luz de los hombres."
-     },
-     {
-      "n": "5",
-      "t": "Y esta luz resplandece en medio de las tinieblas, y las tinieblas no la han recibido."
-     },
-     {
-      "n": "6",
-      "t": "Hubo un hombre enviado de Dios, que se llamaba Juan."
-     },
-     {
-      "n": "7",
-      "t": "Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen."
-     },
-     {
-      "n": "8",
-      "t": "No era él la luz, sino enviado para dar testimonio de aquel que era la luz."
-     },
-     {
-      "n": "9",
-      "t": "El Verbo era la luz verdadera, que en cuanto es de sí alumbra a todo hombre que viene a este mundo."
-     },
-     {
-      "n": "10",
-      "t": "En el mundo estaba, y el mundo fue por él hecho, y con todo el mundo no le conoció."
-     },
-     {
-      "n": "11",
-      "t": "Vino a su propia casa, y los suyos no le recibieron."
-     },
-     {
-      "n": "12",
-      "t": "Pero a todos los que le recibieron, que son los que creen en su nombre, dioles poder de llegar a ser hijos de Dios."
-     },
-     {
-      "n": "13",
-      "t": "Los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios por la gracia."
-     },
-     {
-      "n": "14",
-      "t": "Y para eso el Verbo se hizo carne, y habitó en medio de nosotros: y nosotros hemos visto su gloria, gloria cual el Unigénito debía recibir del Padre, lleno de gracia y de verdad."
-     },
-     {
-      "n": "15",
-      "t": "De él da testimonio Juan, y clama, diciendo: He aquí aquel de quien yo os decía: El que ha de venir después de mí, ha sido preferido a mí: por cuanto era antes que yo."
-     },
-     {
       "n": "16",
-      "t": "De la plenitud de este hemos participado todos nosotros, y recibido una gracia por otra gracia."
+      "t": "Vinieron pues a toda priesa, y hallaron a María, y a Joseph, y al niño reclinado en el pesebre."
      },
      {
       "n": "17",
-      "t": "Porque la Ley fue dada por Moysés, mas la gracia, y la verdad fue traída por Jesu-Christo."
+      "t": "Y viéndole, se certificaron de cuanto se les había dicho de este niño."
      },
      {
       "n": "18",
-      "t": "A Dios nadie le ha visto jamás: el Hijo unigénito, existente ab eterno en el seno del Padre, él mismo en persona es quien le ha hecho conocer a los hombres."
+      "t": "Y todos los que supieron el suceso, se maravillaron igualmente de lo que los pastores les habían contado."
+     },
+     {
+      "n": "19",
+      "t": "María empero conservaba todas estas cosas dentro de sí, ponderándolas en su corazón."
+     },
+     {
+      "n": "20",
+      "t": "En fin los pastores se volvieron, no cesando de alabar y glorificar a Dios por todas las cosas que habían oído y visto, según se les había anunciado por el Ángel."
+     },
+     {
+      "n": "21",
+      "t": "Llegado el día octavo en que debía ser circuncidado el niño, le fue puesto por nombre JESÚS, nombre que le puso el Ángel antes que fuese concebido."
      }
     ]
    }
   ],
-  "cita": "Juan 1, 1-18",
-  "frase": "La luz que no se apaga al cerrar el año",
-  "titulo": "La luz que no se apaga al cerrar el año",
-  "reflexion": "El último día del año la Iglesia no nos propone un balance, sino un comienzo: «En el principio era ya el Verbo». Mientras nosotros contamos meses, logros y pendientes, el Evangelio nos recuerda que nuestra historia está sostenida por Alguien que existía antes de todo y que quiso entrar en ella. En plena Octava de Navidad, Juan nos ayuda a mirar el pesebre con hondura: ese Niño frágil es la Palabra por la que todo fue hecho, la luz que alumbra a todo hombre, también en los días que salieron torcidos.\n\n«Vino a su propia casa, y los suyos no le recibieron.» Esta frase puede servirnos de examen sereno. ¿Cuántas veces este año Jesús llegó a nuestra casa en forma de un joven inquieto, de un compañero cansado, de una tarea poco vistosa, y no supimos abrirle? Don Bosco aprendió a reconocerlo en los muchachos que nadie quería en Turín, y por eso su casa nunca tuvo la puerta cerrada. El Sistema Preventivo nace de esta certeza: si el Verbo se hizo carne, cada persona merece ser acogida con razón, con fe y con un afecto que se note. Y a quienes lo reciben, el Señor les da algo más grande que un buen año: «poder de llegar a ser hijos de Dios».\n\nCerremos el año con gratitud y sin miedo. De su plenitud hemos recibido «gracia por gracia»: personas, oportunidades, perdones, alegrías pequeñas de comunidad y de patio. Hoy, antes de que termine el día, toma unos minutos para escribir tres gracias concretas de este año y una puerta que quieres abrirle a Jesús en 2027; si puedes, compártelas con alguien de tu comunidad o de tu familia.",
+  "cita": "Lucas 2, 16-21",
+  "frase": "Empezar el año en las manos de María",
+  "titulo": "Empezar el año en las manos de María",
+  "reflexion": "El año comienza con una escena sencilla: unos pastores que llegan corriendo, un niño en el pesebre y una madre que guarda todo en su corazón. Antes que cualquier propósito o balance, la Iglesia nos pone frente a María, Madre de Dios. Ella no explica lo que está pasando; lo acoge, lo medita y lo deja madurar. En medio de la prisa de los pastores y el asombro de la gente, su silencio no es vacío: es el lugar donde la Palabra echa raíces.\n\nDon Bosco aprendió esto desde niño. En el sueño de los nueve años, Jesús le dio una Maestra, y toda su vida repitió que María lo había hecho todo. Por eso en nuestras casas salesianas empezar algo nuevo es ponerlo bajo su mirada. Con los jóvenes pasa igual: no basta con llenar el calendario de actividades; hace falta un corazón que escuche, que recuerde sus nombres, que sepa esperar sus procesos sin forzarlos. La bendición de Números lo dice con ternura: que el Señor te muestre su rostro y te conceda la paz. Hoy, Jornada Mundial de la Paz, pedimos esa paz que nace de sentirse hijo, como recuerda Pablo, y no esclavo del miedo o de la prisa.\n\nTe invito a comenzar el año con un gesto concreto: antes de escribir propósitos, guarda cinco minutos de silencio y mira el año pasado como lo haría María, con gratitud y sin reproches. Después, elige a una persona, quizá un joven o alguien de tu comunidad, y dale hoy la bendición de Números con tus propias palabras: un mensaje, una visita, una palabra de paz. Que el primer día del año lleve ya el sello de la amabilidad.",
   "horas": {
    "tiempo": "TIEMPO DE NAVIDAD",
-   "dia": "JUEVES - DIA VII INFRAOCTAVA DE NAVIDAD",
-   "propio": "Del Propio de la Fiesta.",
-   "celebracion": "",
-   "grado": ""
+   "dia": "VIERNES - OCTAVA DE LA NATIVIDAD DEL SEÑOR",
+   "propio": "De la solemnidad. Jornada mundial se la paz. Día de Precepto",
+   "celebracion": "SANTA MARÍA, MADRE DE DIOS",
+   "grado": "Solemnidad"
   },
   "nota": "Reflexión preparada con apoyo de IA para Salesianos COM.",
   "generadoPor": "tarea-evangelio",
-  "updatedAt": "2026-12-31T09:22:38Z",
-  "id": "2026-12-31"
+  "updatedAt": "2027-01-01T09:22:55Z",
+  "id": "2027-01-01"
  }
 ]
