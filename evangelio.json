@@ -1,132 +1,131 @@
 [
  {
-  "fecha": "2027-01-01",
-  "dia": "Santa María, Madre de Dios (Octava de Navidad)",
+  "fecha": "2027-01-02",
+  "dia": "Sábado de la semana I de Navidad – Santos Basilio Magno y Gregorio Nacianceno, obispos y doctores de la Iglesia (memoria)",
   "tipo": "diaria",
   "lecturas": [
    {
     "tipo": "Primera lectura",
-    "cita": "Números 6, 22-27",
+    "cita": "1 Juan 2, 22-28",
     "texto": [
      {
       "n": "22",
-      "t": "Habló también el Señor a Moysés, diciendo:"
+      "t": "¿Quién es mentiroso, sino aquel que niega que Jesús es el Christo o Mesías? Este tal es un Antechristo, que niega al Padre y al Hijo."
      },
      {
       "n": "23",
-      "t": "Di a Aarón y a sus hijos: De esta suerte daréis la bendición a los hijos de Israel, diciéndoles:"
+      "t": "Cualquiera que niega al Hijo, tampoco reconoce al Padre: quien confiesa al Hijo, también al Padre confiesa o reconoce."
      },
      {
       "n": "24",
-      "t": "El Señor te bendiga y te guarde."
+      "t": "Vosotros estad firmes en la doctrina que desde el principio habéis oído: si os mantenéis en lo que oísteis al principio, también os mantendréis en el Hijo y en el Padre."
      },
      {
       "n": "25",
-      "t": "El Señor te muestre apacible su rostro, y haya misericordia de ti."
+      "t": "Y esta es la promesa que nos hizo él mismo, la vida eterna."
      },
      {
       "n": "26",
-      "t": "Vuelva el Señor su rostro hacia ti, y te conceda la paz."
+      "t": "Esto os he escrito en orden a los impostores que os seducen."
      },
      {
       "n": "27",
-      "t": "Así invocarán mi nombre sobre los hijos de Israel, y yo les echaré mi bendición."
+      "t": "Mantened en vosotros la unción divina que de él recibisteis. Con eso no tenéis necesidad que nadie os enseñe: sino que conforme a lo que la unción del Señor os enseña en todas las cosas, así es verdad, y no mentira. Por tanto, estad firmes en eso mismo que os ha enseñado."
+     },
+     {
+      "n": "28",
+      "t": "En fin, hijitos míos, permaneced en él: para que cuando venga, estemos confiados, y que al contrario no nos hallemos confundidos por él en su venida."
      }
     ]
    },
    {
     "tipo": "Salmo",
-    "cita": "Salmo 66, 2-3. 5. 6 y 8",
+    "cita": "Salmo 97, 1bcde. 2-3ab. 3cd-4",
     "texto": [
+     {
+      "n": "1bcde",
+      "t": "Cantad al Señor un cántico nuevo, porque ha hecho maravillas. Su diestra misma y su santo brazo han obrado su salvación."
+     },
      {
       "n": "2",
-      "t": "Dios tenga misericordia de nosotros y nos bendiga: haga resplandecer sobre nosotros la luz de su rostro, y nos mire compasivo."
+      "t": "El Señor ha hecho conocer su Salvador: ha manifestado su justicia a los ojos de las naciones."
      },
      {
-      "n": "3",
-      "t": "Para que conozcamos, oh Señor, en la tierra tu camino; y todas las naciones tu salvación."
+      "n": "3ab",
+      "t": "Ha tenido presente su misericordia y la verdad de sus promesas a favor de la casa de Israel."
      },
      {
-      "n": "5",
-      "t": "Regocíjense, salten de gozo las naciones: porque tú juzgas a los pueblos con justicia, y diriges las naciones sobre la tierra."
+      "n": "3cd",
+      "t": "Todos los términos de la tierra han visto la salvación que nuestro Dios nos ha enviado."
      },
-     {
-      "n": "6",
-      "t": "Alábente, oh Dios mío, los pueblos; publiquen todos los pueblos tus alabanzas."
-     },
-     {
-      "n": "8",
-      "t": "Bendíganos Dios, y sea temido en todos los términos de la tierra."
-     }
-    ]
-   },
-   {
-    "tipo": "Segunda lectura",
-    "cita": "Gálatas 4, 4-7",
-    "texto": [
      {
       "n": "4",
-      "t": "Mas cumplido que fue el tiempo, envió Dios a su Hijo, formado de una mujer, y sujeto a la Ley,"
-     },
-     {
-      "n": "5",
-      "t": "Para redimir a los que estaban debajo de la Ley, y a fin de que recibiésemos la adopción de hijos."
-     },
-     {
-      "n": "6",
-      "t": "Y por cuanto vosotros sois hijos, envió Dios a vuestros corazones el Espíritu de su Hijo, el cual nos hace clamar: Abba, esto es, Padre mío."
-     },
-     {
-      "n": "7",
-      "t": "Y así ninguno de vosotros es ya siervo, sino hijo. Y siendo hijo, es también heredero de Dios por Christo."
+      "t": "Cantad, pues, festivos himnos a Dios todas las regiones de la tierra: cantad y saltad de alegría, y salmead."
      }
     ]
    },
    {
     "tipo": "Evangelio",
-    "cita": "Lucas 2, 16-21",
+    "cita": "Juan 1, 19-28",
     "texto": [
      {
-      "n": "16",
-      "t": "Vinieron pues a toda priesa, y hallaron a María, y a Joseph, y al niño reclinado en el pesebre."
-     },
-     {
-      "n": "17",
-      "t": "Y viéndole, se certificaron de cuanto se les había dicho de este niño."
-     },
-     {
-      "n": "18",
-      "t": "Y todos los que supieron el suceso, se maravillaron igualmente de lo que los pastores les habían contado."
-     },
-     {
       "n": "19",
-      "t": "María empero conservaba todas estas cosas dentro de sí, ponderándolas en su corazón."
+      "t": "Y he aquí el testimonio que dio Juan a favor de Jesús, cuando los judíos le enviaron de Jerusalem sacerdotes y levitas para preguntarle: ¿Tú quién eres?"
      },
      {
       "n": "20",
-      "t": "En fin los pastores se volvieron, no cesando de alabar y glorificar a Dios por todas las cosas que habían oído y visto, según se les había anunciado por el Ángel."
+      "t": "Él confesó la verdad, y no la negó; antes protestó claramente: Yo no soy el Christo."
      },
      {
       "n": "21",
-      "t": "Llegado el día octavo en que debía ser circuncidado el niño, le fue puesto por nombre JESÚS, nombre que le puso el Ángel antes que fuese concebido."
+      "t": "[…] No lo soy. ¿Eres tú el Profeta? Respondió: No."
+     },
+     {
+      "n": "22",
+      "t": "¿Pues quién eres tú, le dijeron, para que podamos dar alguna respuesta a los que nos han enviado? ¿Qué dices de ti mismo?"
+     },
+     {
+      "n": "23",
+      "t": "Yo soy, dijo entonces, la voz del que clama en el desierto: Enderezad el camino del Señor, como lo tiene dicho el profeta Isaías."
+     },
+     {
+      "n": "24",
+      "t": "Es de saber que los enviados eran de la secta de los phariséos."
+     },
+     {
+      "n": "25",
+      "t": "Y le preguntaron de nuevo, diciendo: ¿Pues cómo bautizas, si tú no eres el Christo, ni Elías, ni el Profeta?"
+     },
+     {
+      "n": "26",
+      "t": "Respondioles Juan, diciendo: Yo bautizo con agua; pero en medio de vosotros está uno a quien no conocéis."
+     },
+     {
+      "n": "27",
+      "t": "Él es el que ha de venir después de mí, el cual ha sido preferido a mí, y a quien yo no soy digno de desatar la correa de su zapato."
+     },
+     {
+      "n": "28",
+      "t": "Todo esto sucedió en Bethania, la que está a la otra parte del Jordán, donde Juan estaba bautizando."
      }
-    ]
+    ],
+    "aviso": "Faltan versículos en la fuente digital de esta traducción."
    }
   ],
-  "cita": "Lucas 2, 16-21",
-  "frase": "Empezar el año en las manos de María",
-  "titulo": "Empezar el año en las manos de María",
-  "reflexion": "El año comienza con una escena sencilla: unos pastores que llegan corriendo, un niño en el pesebre y una madre que guarda todo en su corazón. Antes que cualquier propósito o balance, la Iglesia nos pone frente a María, Madre de Dios. Ella no explica lo que está pasando; lo acoge, lo medita y lo deja madurar. En medio de la prisa de los pastores y el asombro de la gente, su silencio no es vacío: es el lugar donde la Palabra echa raíces.\n\nDon Bosco aprendió esto desde niño. En el sueño de los nueve años, Jesús le dio una Maestra, y toda su vida repitió que María lo había hecho todo. Por eso en nuestras casas salesianas empezar algo nuevo es ponerlo bajo su mirada. Con los jóvenes pasa igual: no basta con llenar el calendario de actividades; hace falta un corazón que escuche, que recuerde sus nombres, que sepa esperar sus procesos sin forzarlos. La bendición de Números lo dice con ternura: que el Señor te muestre su rostro y te conceda la paz. Hoy, Jornada Mundial de la Paz, pedimos esa paz que nace de sentirse hijo, como recuerda Pablo, y no esclavo del miedo o de la prisa.\n\nTe invito a comenzar el año con un gesto concreto: antes de escribir propósitos, guarda cinco minutos de silencio y mira el año pasado como lo haría María, con gratitud y sin reproches. Después, elige a una persona, quizá un joven o alguien de tu comunidad, y dale hoy la bendición de Números con tus propias palabras: un mensaje, una visita, una palabra de paz. Que el primer día del año lleve ya el sello de la amabilidad.",
+  "cita": "Juan 1, 19-28",
+  "frase": "Una voz que señala a Otro",
+  "titulo": "Una voz que señala a Otro",
+  "reflexion": "En plena Navidad, el evangelio nos pone delante a Juan el Bautista interrogado por sacerdotes y levitas. Le preguntan quién es, y él responde casi siempre con un “no”: no soy el Mesías, no soy Elías, no soy el Profeta. Solo al final se define como “la voz”. Juan no necesita ocupar el centro; su alegría está en preparar el camino y en anunciar que “en medio de vosotros está uno a quien no conocéis”. El Niño que contemplamos en el pesebre ya está entre nosotros, aunque a veces pase desapercibido.\n\nEsta es la actitud de todo buen educador. Don Bosco no quería que los jóvenes quedaran atados a él, sino que encontraran a Jesús y se abrieran a la vida con libertad. En el Sistema Preventivo, la amabilidad y la cercanía no buscan aplausos: son un camino para que cada muchacho descubra que Dios lo ama. Hoy celebramos además a san Basilio y san Gregorio Nacianceno, dos amigos que estudiaron juntos y se ayudaron a crecer en la fe. Su amistad nos recuerda que la comunidad, el patio compartido y el trabajo en equipo también son lugares donde Cristo se hace presente.\n\nAl comenzar este año, la primera carta de Juan nos anima a “permanecer en él”. No se trata de grandes gestos, sino de fidelidad en lo cotidiano: escuchar, acompañar, hacer bien lo que nos toca. Como Juan, podemos ser voz que orienta hacia el Señor con palabras sencillas y, sobre todo, con la vida. La invitación para hoy: piensa en un joven, un compañero o un amigo que esté buscando sentido, y dedícale un rato de escucha atenta, sin juzgar; al final del día, da gracias a Dios por las amistades que te han acercado a él.",
   "horas": {
    "tiempo": "TIEMPO DE NAVIDAD",
-   "dia": "VIERNES - OCTAVA DE LA NATIVIDAD DEL SEÑOR",
-   "propio": "De la solemnidad. Jornada mundial se la paz. Día de Precepto",
-   "celebracion": "SANTA MARÍA, MADRE DE DIOS",
-   "grado": "Solemnidad"
+   "dia": "SÁBADO DE LA SEMANA I",
+   "propio": "Del común de doctores de la Iglesia. Salterio I",
+   "celebracion": "SANTOS BASILIO MAGNO Y GREGORIO NACIANZO, obispos y doctores de la Iglesia",
+   "grado": "Memoria"
   },
   "nota": "Reflexión preparada con apoyo de IA para Salesianos COM.",
   "generadoPor": "tarea-evangelio",
-  "updatedAt": "2027-01-01T09:22:55Z",
-  "id": "2027-01-01"
+  "updatedAt": "2027-01-02T09:22:21Z",
+  "id": "2027-01-02"
  }
 ]
